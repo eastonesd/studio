@@ -39,6 +39,7 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       KLING_API_KEY: ${{ secrets.KLING_API_KEY }}
+      HYPERFRAMES_NO_TELEMETRY: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -48,6 +49,13 @@ jobs:
       - name: 安裝 FFmpeg 與字型
         timeout-minutes: 15
         run: scripts/setup_media.sh
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 預載 HyperFrames
+        env:
+          HYPERFRAMES_NO_TELEMETRY: "1"
+        run: npx --yes hyperframes@0.10.39 doctor --json > /dev/null || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

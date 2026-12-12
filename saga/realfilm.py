@@ -671,6 +671,22 @@ def stage_assemble(st: Store, slug: str, ep: int, script: dict) -> Path:
     return out
 
 
+def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
+    """剪輯：預設 HyperFrames（逐字字幕、片頭片尾）；失敗或設定 RF_EDITOR=ffmpeg 時退回 FFmpeg 合成"""
+    if os.environ.get("RF_EDITOR", "hyperframes") != "ffmpeg":
+        try:
+            from . import hframes
+            t0 = time.time()
+            proj = hframes.build(st, slug, ep, script, st.dir / f"hf{ep:02d}")
+            out = hframes.render(proj, st.dir / f"{slug}-en-ep{ep:02d}.mp4")
+            st.put(out)
+            log(f"▶ 成片（HyperFrames）{out.name}：{dur(out):.1f} 秒，剪輯 {(time.time() - t0) / 60:.1f} 分")
+            return out
+        except Exception as e:
+            log(f"   ⚠️ HyperFrames 剪輯失敗，退回 FFmpeg：{str(e)[:300]}")
+    return stage_assemble(st, slug, ep, script)
+
+
 # ── 主流程 ─────────────────────────────────────────────────────
 def main(argv=None):
     ap = argparse.ArgumentParser()
@@ -699,7 +715,7 @@ def main(argv=None):
         if "lipsync" in stages:
             report.setdefault("lipsync", {}).update(stage_lipsync(st, a.ep, script, cast, redo))
         if "assemble" in stages:
-            report["final"] = stage_assemble(st, a.slug, a.ep, script).name
+            report["final"] = finish(st, a.slug, a.ep, script).name
     finally:
         report.setdefault("runs", []).append({"stages": stages, "redo": sorted(redo), "min": round((time.time() - t0) / 60, 1)})
         p = st.dir / rep_name
