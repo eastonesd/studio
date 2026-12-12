@@ -1,20 +1,31 @@
-▶ 對嘴 s04（lin_su）送出
-▶ 對嘴 s06（chen_feng）送出
-▶ 對嘴 s03（zhao_meiling）送出
-▶ 對嘴 s07（lin_su）送出
-   ✗ s03 對嘴失敗，沿用原片：('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-▶ 對嘴 s08（chen_feng）送出
-   ✓ s07 對嘴完成（扣 0.55 點）
-   ✓ s06 對嘴完成（扣 1.05 點）
-▶ 對嘴 s09（zhao_meiling）送出
-▶ 對嘴 s10（zhao_meiling）送出
-   ✓ s04 對嘴完成（扣 0.55 點）
-   ✓ s08 對嘴完成（扣 1.05 點）
-▶ 對嘴 s11（chen_feng）送出
-▶ 對嘴 s12（zhao_tianhao）送出
-   ✓ s10 對嘴完成（扣 1.05 點）
-   ✓ s09 對嘴完成（扣 0.55 點）
-   ✓ s11 對嘴完成（扣 1.05 點）
-   ✓ s12 對嘴完成（扣 1.05 點）
-▶ 成片 s1-en-ep02.mp4：64.0 秒
-▶ 本集累計可靈扣點：6.95；耗時 12.2 分
+   HyperFrames 檢查： e,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "c61f2caf-4ecb-44ab-a96e-c82429aadf65",
+    "revision": null,
+    "report": "/home/runner/work/studio/studio/build/rf/s1/hf02/.hyperframes/artifacts/checks/c61f2caf-4ecb-44ab-a96e-c82429aadf65.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.39",
+    "updateAvailable": false
+  }
+}
+
+   102.4 MB · 1m 6.9s video · rendered in 3m 49.7s
+▶ 成片（HyperFrames）s1-en-ep02.mp4：66.9 秒，剪輯 7.5 分
+▶ 本集累計可靈扣點：6.95；耗時 7.6 分
