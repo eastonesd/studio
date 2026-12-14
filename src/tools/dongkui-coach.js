@@ -107,4 +107,16 @@ ${all.map((p) => `${p.kind}｜views ${p.m?.views ?? 0} likes ${p.m?.likes ?? 0} 
   ].filter(Boolean).join("\n"));
 }
 
-await (MODE === "weekly" ? weekly() : scout());
+// MODE=probe：只檢查關鍵字搜尋權限，日誌只印數量（repo 公開，不印別人的貼文）
+async function probe() {
+  const since = Math.floor(Date.now() / 1000) - 36 * 3600;
+  for (const kw of KEYWORDS.slice(0, 4)) {
+    try {
+      const rows = await th.search(kw, { since, limit: 25 });
+      console.log(`[probe] ${kw}: ${rows.length} 筆，其中別人的 ${rows.filter((r) => r.username !== me).length} 筆`);
+    } catch (e) { console.log(`[probe] ${kw}: 錯誤 ${String(e.message).slice(0, 160)}`); }
+    await sleep(800);
+  }
+}
+
+await (MODE === "weekly" ? weekly() : MODE === "probe" ? probe() : scout());
