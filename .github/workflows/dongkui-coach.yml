@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "scout＝回覆候選／weekly＝本週成效／probe＝只檢查搜尋權限"
+        description: "scout＝回覆候選／weekly＝本週成效／probe＝只檢查搜尋權限／demo＝送審錄影用（含自己的貼文）"
         default: "scout"
 
 concurrency: dongkui-coach

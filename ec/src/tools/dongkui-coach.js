@@ -35,8 +35,9 @@ ${p.text}
 
 只輸出回覆本文（或 SKIP）。`;
 
-async function scout() {
-  const since = Math.floor(Date.now() / 1000) - 36 * 3600;
+// demo=true：給 Meta 審核錄影用（MODE=demo）。審核通過前只搜得到自己的貼文，所以自己的貼文也列入、時間放寬到 30 天，標題中英對照
+async function scout(demo = false) {
+  const since = Math.floor(Date.now() / 1000) - (demo ? 30 * 86400 : 36 * 3600);
   const seen = new Set(), found = [];
   let ownOnly = true, errors = 0;
   for (const kw of KEYWORDS) {
@@ -44,7 +45,7 @@ async function scout() {
       const rows = await th.search(kw, { since, limit: 25 });
       for (const r of rows) {
         if (r.username !== me) ownOnly = false;
-        if (seen.has(r.id) || r.username === me || r.is_reply || (r.text || "").length < 30) continue;
+        if (seen.has(r.id) || (!demo && r.username === me) || r.is_reply || (r.text || "").length < 30) continue;
         seen.add(r.id);
         found.push({ ...r, kw });
       }
@@ -74,6 +75,7 @@ async function scout() {
   if (!picks.length) return relay("🧭 **dongkui.c 今日回覆候選**\n找到的串文都不適合回（廣告、離題或敏感話題），今天休息。");
   const blocks = picks.map((p, i) =>
     `**${i + 1}. @${p.username}**（關鍵字：${p.kw}）\n> ${(p.text || "").replace(/\s+/g, " ").slice(0, 120)}…\n${p.permalink}\n✏️ 草稿：\n${p.draft}${p.warn ? `\n🛡️ 合規提醒：\n${p.warn}` : ""}`);
+  if (demo) return relay(`🧭 **Reply candidates for @${me} / 今日回覆候選**（${picks.length}）\nFound by threads_keyword_search. The owner reads each post and, if useful, replies manually in the Threads app. Nothing is posted automatically.\n找到的串文由本人閱讀後，自行在 Threads 手動回覆；系統不會自動留言。\n\n${blocks.join("\n\n")}`);
   await relay(`🧭 **dongkui.c 今日回覆候選**（${picks.length} 篇）\n挑 3 篇以上，用自己的話改一改再去回，別整段照貼。\n\n${blocks.join("\n\n")}`);
 }
 
@@ -119,4 +121,4 @@ async function probe() {
   }
 }
 
-await (MODE === "weekly" ? weekly() : MODE === "probe" ? probe() : scout());
+await (MODE === "weekly" ? weekly() : MODE === "probe" ? probe() : MODE === "demo" ? scout(true) : scout());
