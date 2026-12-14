@@ -1,0 +1,46 @@
+name: 配音試聽（IndexTTS vs CosyVoice3）
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 劇代號
+        default: s1
+      ep:
+        description: 第幾集
+        default: "1"
+      n:
+        description: 幾句
+        default: "14"
+
+concurrency:
+  group: saga-kaggle   # 跟正式生產共用，Kaggle 一次只跑一個
+  cancel-in-progress: false
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: pip install -r requirements.txt kaggle
+      - name: 試錄
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python -m saga.voice_trial "${{ inputs.slug }}" "${{ inputs.ep }}" "${{ inputs.n }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-trial
+          path: |
+            build/voice-trial/*.mp3
+            build/voice-trial/*.txt
+            build/voice-trial/result.json
+          if-no-files-found: ignore
