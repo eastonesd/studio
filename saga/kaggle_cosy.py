@@ -52,7 +52,7 @@ try:
         f.writelines(req)
     env = dict(os.environ, UV_LINK_MODE="copy")
     sh("uv venv --python 3.10 -q .venv", cwd=REPO, env=env)
-    sh("uv pip install -q --python .venv/bin/python -r req_saga.txt huggingface_hub", cwd=REPO, env=env)
+    sh("uv pip install -q --index-strategy unsafe-best-match --python .venv/bin/python -r req_saga.txt huggingface_hub", cwd=REPO, env=env)
     from huggingface_hub import snapshot_download  # noqa: E402
 
     snapshot_download("FunAudioLLM/Fun-CosyVoice3-0.5B-2512", local_dir=f"{REPO}/pretrained_models/Fun-CosyVoice3-0.5B",
