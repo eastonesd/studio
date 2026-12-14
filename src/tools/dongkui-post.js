@@ -31,7 +31,7 @@ for (const p of due) {
     continue;
   }
   if (cc.warns.length) await relay(`🛡️ **dongkui.c 合規提醒**：${p.id} 照常發出，但有灰色地帶：\n${describe(cc)}`);
-  const id = await th.publishText(p.text);
+  const id = await th.publishText(p.text, null, { topic: p.topic });
   posted[p.id] = { id, at: new Date().toISOString(), url: await th.permalink(id) };
   console.log(`✓ ${p.id} 已發：${posted[p.id].url}`);
 }
