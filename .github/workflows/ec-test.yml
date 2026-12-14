@@ -1,0 +1,18 @@
+name: ec-test
+on:
+  push:
+    paths: ["ec/src/**", "ec/tests/**", "ec/config.yaml", "ec/package.json", "ec/content/**"]
+defaults:
+  run:
+    working-directory: ec
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: ec/package-lock.json }
+      - run: npm ci || npm install
+        working-directory: ec
+      - run: npm test

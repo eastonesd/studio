@@ -3,9 +3,9 @@ name: dongkui-post
 # dongkui.c 排程發文：週三、週日 20:00，另外每天 12:00 檢查一次（給特別貼文用；沒到期就不發）。GitHub 排程可能晚幾分鐘。
 # 貼文內容在 content/dongkui/queue.json；發過的記在 posted.json。
 on:
-  schedule:
-    - cron: "0 12 * * 0,3"
-    - cron: "0 4 * * *"
+  #SWITCH schedule:
+  #SWITCH   - cron: "0 12 * * 0,3"
+  #SWITCH   - cron: "0 4 * * *"
   workflow_dispatch:
     inputs:
       check:
@@ -13,6 +13,10 @@ on:
         default: "0"
 
 concurrency: dongkui-post
+
+defaults:
+  run:
+    working-directory: ec
 
 jobs:
   post:
@@ -25,6 +29,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci || npm install
+        working-directory: ec
       - name: Publish due posts
         env:
           DONGKUI_THREADS_TOKEN: ${{ secrets.DONGKUI_THREADS_TOKEN }}

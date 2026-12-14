@@ -615,8 +615,8 @@ async function renderHome() {
     <div class="acts"><a class="go" href="#/s/${cur.number}">繼續製作</a><a href="#/new">丟新靈感</a></div>`;
 }
 
-// ── 分潤線（東石電商 eastonesd/ec，公開 repo 的儀表板資料，唯讀；115/12/11 整頁搬進工坊） ──
-const EC_RAW = "https://raw.githubusercontent.com/eastonesd/ec/main/dashboard/data/";
+// ── 分潤線（東石電商，115/12/14 程式也併入工坊 ec/；儀表板資料，唯讀；115/12/11 整頁搬進工坊） ──
+const EC_RAW = "https://raw.githubusercontent.com/eastonesd/studio/main/ec/dashboard/data/";
 const ecGet = (f) => fetch(EC_RAW + f, { cache: "no-store" }).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
 const nf = (v) => Number(v || 0).toLocaleString("zh-TW");
 const roc = (iso) => { const d = new Date(iso); return `${d.getFullYear() - 1911}.${d.getMonth() + 1}.${d.getDate()}`; };
@@ -627,7 +627,7 @@ const PATROL_NOTE = {
 };
 const PATROL_LABEL = { not_approved: "待核准", no_permission: "沒有權限", no_results: "正常", ok: "正常" };
 const REPLY_NOTE = { no_permission: "權杖缺少「讀取留言」權限，要重新授權", no_ai: "沒有設定 AI 金鑰，自動回覆暫停" };
-const EC_AUTH = "https://eastonesd.github.io/ec/token.html";
+const EC_AUTH = "https://eastonesd.github.io/studio/ec/token.html";
 
 function setTodo(items) {
   const box = $("#todo"); if (!box) return;

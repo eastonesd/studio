@@ -1,14 +1,14 @@
-name: bot
+name: ec-bot
 
 on:
-  schedule:
-    - cron: "0 4 * * *"    # 台北 12:00 午休
-    - cron: "0 11 * * *"   # 台北 19:00 下班通勤
-    - cron: "0 14 * * *"   # 台北 22:00 睡前滑手機
-    - cron: "37 */6 * * *" # 每 6 小時同步一次成效
-  push:
-    branches: [main]
-    paths: ["queue.yaml", "config.yaml"] # 改了商品佇列就立刻產生草稿
+  #SWITCH schedule:
+  #SWITCH   - cron: "0 4 * * *"    # 台北 12:00 午休
+  #SWITCH   - cron: "0 11 * * *"   # 台北 19:00 下班通勤
+  #SWITCH   - cron: "0 14 * * *"   # 台北 22:00 睡前滑手機
+  #SWITCH   - cron: "37 */6 * * *" # 每 6 小時同步一次成效
+  #SWITCH push:
+  #SWITCH   branches: [main]
+  #SWITCH   paths: ["ec/queue.yaml", "ec/config.yaml"] # 改了商品佇列就立刻產生草稿
   workflow_dispatch:
     inputs:
       cmd:
@@ -19,8 +19,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: bot
+  group: ec-bot
   cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: ec
 
 jobs:
   run:
@@ -33,7 +37,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: ec/package-lock.json
       - run: npm ci || npm install
+        working-directory: ec
       - name: Run bot
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
@@ -51,7 +57,7 @@ jobs:
           fi
           node src/main.js "$CMD"
       - name: Renew Threads token in Secrets
-        if: hashFiles('.threads-token') != ''
+        if: hashFiles('ec/.threads-token') != ''
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |

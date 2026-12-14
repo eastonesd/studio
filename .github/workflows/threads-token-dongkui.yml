@@ -9,6 +9,10 @@ on:
         description: "token.html 顯示的授權碼"
         required: true
 
+defaults:
+  run:
+    working-directory: ec
+
 jobs:
   exchange:
     runs-on: ubuntu-latest
@@ -17,6 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci || npm install
+        working-directory: ec
       - name: Exchange code → long-lived token
         env:
           THREADS_APP_ID: ${{ secrets.THREADS_APP_ID }}

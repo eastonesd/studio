@@ -10,7 +10,7 @@ import { ROOT } from "./config.js";
 
 const DIR = path.join(ROOT, "memes");
 const IMG = /\.(jpe?g|png|webp)$/i;
-const RAW = "https://raw.githubusercontent.com/eastonesd/ec/main/memes/";
+const RAW = "https://raw.githubusercontent.com/eastonesd/studio/main/ec/memes/";
 
 /** 讀圖庫：{ 情緒: [相對路徑, …] } */
 export function loadMemes(dir = DIR) {

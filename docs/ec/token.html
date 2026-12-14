@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>東石電商 · Threads 授權</title>
-<link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="theme-color" content="#1B2A4A">
@@ -45,7 +44,7 @@ ol{padding-left:20px;margin:8px 0}
     <button id="copy">複製授權碼</button>
     <p style="margin-top:16px"><b>擇一把它換成長效 token：</b></p>
     <ol>
-      <li><b>GitHub 上（推薦）</b>：repo → Actions → <b>threads-token</b> → Run workflow → 貼上授權碼。token 會自動寫進 Secrets。</li>
+      <li><b>GitHub 上（推薦）</b>：studio repo → Actions → <b>threads-token</b> → Run workflow → 貼上授權碼。token 會自動寫進 Secrets。</li>
       <li><b>自己的電腦</b>：<code>npm run token -- 授權碼</code></li>
     </ol>
   </section>
@@ -54,7 +53,8 @@ ol{padding-left:20px;margin:8px 0}
 </main>
 <script>
 const SCOPES = "threads_basic,threads_content_publish,threads_manage_replies,threads_read_replies,threads_manage_insights,threads_keyword_search";
-const redirect = location.origin + location.pathname;
+// Meta 後台登記的回呼網址是舊的 /ec/token.html（ec 倉庫刪除後由 eastonesd.github.io 的 404 轉到這裡，?code 會保留）
+const redirect = "https://eastonesd.github.io/ec/token.html";
 const $ = id => document.getElementById(id);
 $("redirect").textContent = redirect;
 try{ $("appid").value = localStorage.getItem("threads-app-id") || ""; }catch{}

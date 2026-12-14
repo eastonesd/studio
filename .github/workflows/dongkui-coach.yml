@@ -12,6 +12,10 @@ on:
 
 concurrency: dongkui-coach
 
+defaults:
+  run:
+    working-directory: ec
+
 jobs:
   coach:
     runs-on: ubuntu-latest
@@ -23,6 +27,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm ci || npm install
+        working-directory: ec
       - name: Run coach
         env:
           DONGKUI_THREADS_TOKEN: ${{ secrets.DONGKUI_THREADS_TOKEN }}
