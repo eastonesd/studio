@@ -1,0 +1,40 @@
+{
+  "updated_at": "2026-12-06T21:33:35.255Z",
+  "pool_size": 2,
+  "top": [
+    {
+      "item_id": "q-4qH5tkNNNz",
+      "name": "SL光速頂級無塵艙滿版玻璃保護貼 iPhone Duo 18 17 16 15 14 13 Pro Max防窺霧面抗藍光",
+      "shop": "",
+      "price": 189,
+      "discount": 0,
+      "commission_rate": 0.1,
+      "commission": 18.900000000000002,
+      "sales": 10000,
+      "rating": 4.9,
+      "note": "頂級無塵艙",
+      "keyword": "保護貼",
+      "link": "https://s.shopee.tw/4qH5tkNNNz",
+      "manual": true,
+      "expected_commission": 0.57,
+      "score": 0.3907
+    },
+    {
+      "item_id": "q-2LZl2tIlgv",
+      "name": "橘子工坊洗碗精",
+      "shop": "",
+      "price": 107,
+      "discount": 0,
+      "commission_rate": 0.035,
+      "commission": 3.7450000000000006,
+      "sales": 0,
+      "rating": 0,
+      "note": "又香又不傷手，清潔力也是妥妥的，婆婆媽媽們一定不要忘記愛護自己的手><",
+      "keyword": "居家生活",
+      "link": "https://s.shopee.tw/2LZl2tIlgv",
+      "manual": true,
+      "expected_commission": 0.11,
+      "score": 0.0761
+    }
+  ]
+}

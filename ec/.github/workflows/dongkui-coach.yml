@@ -1,0 +1,31 @@
+name: dongkui-coach
+
+# dongkui.c 經營教練：每天早上「回覆候選＋草稿」、每週日晚上「本週成效」，都私訊到主人的 Discord。
+# 由 Supabase 排程經 gh-dispatch 觸發（GitHub 自己的排程常常不準，所以不設 schedule，避免重複私訊）。
+# 結果不寫進 repo（repo 公開），用 GitHub OIDC 交給 Supabase gh-relay 轉私訊，不需要額外的密鑰。
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scout＝回覆候選／weekly＝本週成效／probe＝只檢查搜尋權限"
+        default: "scout"
+
+concurrency: dongkui-coach
+
+jobs:
+  coach:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci || npm install
+      - name: Run coach
+        env:
+          DONGKUI_THREADS_TOKEN: ${{ secrets.DONGKUI_THREADS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODE: ${{ github.event.inputs.mode || 'scout' }}
+        run: node src/tools/dongkui-coach.js

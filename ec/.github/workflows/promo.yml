@@ -1,0 +1,55 @@
+name: 帶貨片發布
+
+# 亞瑟整理、葉里克先生核准的發布包（promo/<slug>.json）→ Threads 影片貼文＋留言連結
+on:
+  # 發布時段由 Supabase 排程準時寫入 promo/.tick 觸發（GitHub 自己的定時器常延誤），下面的 schedule 只當備援
+  push:
+    branches: [main]
+    paths: ["promo/.tick"]
+  schedule:
+    - cron: "35 4 * * *"    # 台北 12:35（發布時段 12:30）
+    - cron: "35 12 * * *"   # 台北 20:35（發布時段 20:30）
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 發布包代號（promo/<slug>.json）；留空＝發下一則到時間的
+        required: false
+      dry:
+        description: 只試跑不發布
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # 排隊中的執行也要拿最新資料，避免存檔時互相衝突
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci || npm install
+      - name: 發布
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.slug }}" ]; then node src/tools/promo-post.js "promo/${{ inputs.slug }}.json" ${{ inputs.dry && '--dry' || '' }}
+          else node src/tools/promo-post.js --due; fi
+      - name: 記錄
+        if: ${{ !inputs.dry }}
+        run: |
+          git config user.name "eastone-ecommerce"
+          git config user.email "eastone-ecommerce@users.noreply.github.com"
+          git add dashboard/data
+          git diff --cached --quiet && exit 0
+          git commit -m "promo: ${{ inputs.slug || 'scheduled' }}"
+          git pull --rebase -q && git push

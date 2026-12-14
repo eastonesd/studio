@@ -1,0 +1,68 @@
+name: bot
+
+on:
+  schedule:
+    - cron: "0 4 * * *"    # 台北 12:00 午休
+    - cron: "0 11 * * *"   # 台北 19:00 下班通勤
+    - cron: "0 14 * * *"   # 台北 22:00 睡前滑手機
+    - cron: "37 */6 * * *" # 每 6 小時同步一次成效
+  push:
+    branches: [main]
+    paths: ["queue.yaml", "config.yaml"] # 改了商品佇列就立刻產生草稿
+  workflow_dispatch:
+    inputs:
+      cmd:
+        description: "select / post / sync / engage / patrol / run"
+        default: run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # 排隊中的執行也要拿最新資料，避免存檔時互相衝突
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci || npm install
+      - name: Run bot
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DRY_RUN: ${{ vars.DRY_RUN || '1' }}
+          INPUT_CMD: ${{ github.event.inputs.cmd }}
+        run: |
+          CMD="$INPUT_CMD"
+          case "$CMD" in ""|select|post|sync|engage|patrol|run) ;; *) echo "未知指令 $CMD"; exit 1;; esac
+          if [ -z "$CMD" ]; then
+            if [ "${{ github.event.schedule }}" = "37 */6 * * *" ]; then CMD=sync; else CMD=run; fi
+          fi
+          node src/main.js "$CMD"
+      - name: Renew Threads token in Secrets
+        if: hashFiles('.threads-token') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "未設定 GH_PAT，略過 token 寫回（token 仍會在 60 天後到期）"; exit 0; fi
+          gh secret set THREADS_ACCESS_TOKEN < .threads-token
+          rm .threads-token
+      - name: Commit data
+        run: |
+          git config user.name "eastone-ecommerce"
+          git config user.email "eastone-ecommerce@users.noreply.github.com"
+          git add dashboard/data
+          git diff --cached --quiet && exit 0
+          git commit -m "data: $(date -u +%FT%TZ)"
+          git pull --rebase -q && git push

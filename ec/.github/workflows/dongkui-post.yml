@@ -1,0 +1,42 @@
+name: dongkui-post
+
+# dongkui.c 排程發文：週三、週日 20:00，另外每天 12:00 檢查一次（給特別貼文用；沒到期就不發）。GitHub 排程可能晚幾分鐘。
+# 貼文內容在 content/dongkui/queue.json；發過的記在 posted.json。
+on:
+  schedule:
+    - cron: "0 12 * * 0,3"
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "只檢查帳號連線、不發文（1＝是）"
+        default: "0"
+
+concurrency: dongkui-post
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      id-token: write   # 合規攔截時經 gh-relay 私訊主人
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci || npm install
+      - name: Publish due posts
+        env:
+          DONGKUI_THREADS_TOKEN: ${{ secrets.DONGKUI_THREADS_TOKEN }}
+          CHECK_ONLY: ${{ github.event.inputs.check }}
+        run: node src/tools/dongkui-post.js
+      - name: Save refreshed token
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -f .new-token ]; then gh secret set DONGKUI_THREADS_TOKEN < .new-token; rm -f .new-token; echo "✓ 已更新 DONGKUI_THREADS_TOKEN"; fi
+      - name: Commit record
+        run: |
+          git config user.name "eastone-bot"; git config user.email "eastone-bot@users.noreply.github.com"
+          git add content/dongkui/posted.json
+          git diff --cached --quiet || (git commit -m "dongkui.c 發文紀錄" && git push)
