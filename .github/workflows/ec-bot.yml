@@ -1,14 +1,14 @@
 name: ec-bot
 
 on:
-  #SWITCH schedule:
-  #SWITCH   - cron: "0 4 * * *"    # 台北 12:00 午休
-  #SWITCH   - cron: "0 11 * * *"   # 台北 19:00 下班通勤
-  #SWITCH   - cron: "0 14 * * *"   # 台北 22:00 睡前滑手機
-  #SWITCH   - cron: "37 */6 * * *" # 每 6 小時同步一次成效
-  #SWITCH push:
-  #SWITCH   branches: [main]
-  #SWITCH   paths: ["ec/queue.yaml", "ec/config.yaml"] # 改了商品佇列就立刻產生草稿
+  schedule:
+    - cron: "0 4 * * *"    # 台北 12:00 午休
+    - cron: "0 11 * * *"   # 台北 19:00 下班通勤
+    - cron: "0 14 * * *"   # 台北 22:00 睡前滑手機
+    - cron: "37 */6 * * *" # 每 6 小時同步一次成效
+  push:
+    branches: [main]
+    paths: ["ec/queue.yaml", "ec/config.yaml"] # 改了商品佇列就立刻產生草稿
   workflow_dispatch:
     inputs:
       cmd:
@@ -47,7 +47,7 @@ jobs:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          DRY_RUN: ${{ vars.DRY_RUN || '1' }}
+          DRY_RUN: ${{ vars.EC_DRY_RUN || '0' }}   # 正式發文；要暫停改成試跑：repo 變數 EC_DRY_RUN=1
           INPUT_CMD: ${{ github.event.inputs.cmd }}
         run: |
           CMD="$INPUT_CMD"
