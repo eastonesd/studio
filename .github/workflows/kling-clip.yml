@@ -1,0 +1,37 @@
+name: 可靈單張圖生影片（個人用）
+
+on:
+  workflow_dispatch:
+    inputs:
+      img:
+        description: base64 JPEG（≤640px）
+        required: true
+      prompt:
+        description: 動作描述（英文）
+        required: true
+      secs:
+        description: 秒數
+        default: "5"
+
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 生成
+        env:
+          KLING_API_KEY: ${{ secrets.KLING_API_KEY }}
+          KC_IMG: ${{ inputs.img }}
+          KC_PROMPT: ${{ inputs.prompt }}
+          KC_SECS: ${{ inputs.secs }}
+        run: python -m saga.kling_clip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clip
+          path: build/kling/clip.mp4
+          retention-days: 1
