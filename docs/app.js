@@ -746,8 +746,26 @@ async function renderPromo() {
         : `<p class="note">還沒有宣傳素材。</p>`}</section>`;
 }
 
+// 115/12/17：第一次打開（還沒有金鑰）用和亞瑟、東石交易一樣的極光登入畫面，只要貼金鑰
+function tokenLogin() {
+  AuroraLogin.open({ mark: "工", brand: "東石工坊", title: "歡迎回來", sub: "貼上 GitHub 金鑰，金鑰只存在這台裝置上。", hello: "歡迎回來",
+    noUser: true, passLabel: "GitHub 金鑰", passHint: "github_pat_…",
+    check: async (_u, token) => {
+      token = (token || "").trim(); if (!token) return "請貼上金鑰。";
+      const repo = cfg.repo;
+      store.set("token", token);
+      try {
+        const r = await gh(`/repos/${repo}`);
+        if (!r.permissions?.push && !r.permissions?.triage) throw new ApiError(403, "這把金鑰沒有寫入權限。");
+        return true;
+      } catch (err) { store.del("token"); return err.status === 401 ? "金鑰不對或已過期。" : (err.message || "連不上 GitHub，請再試一次。"); }
+    },
+    onDone: () => { location.hash = "#/home"; route(); } });
+}
+
 function renderSettings() {
   const first = !cfg.token;
+  if (first && window.AuroraLogin) tokenLogin();
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   view.innerHTML = `
