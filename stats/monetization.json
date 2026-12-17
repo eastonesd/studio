@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17T06:41+08:00",
+  "updated": "2026-12-18T06:41+08:00",
   "raw": {
     "youtube": {
       "channel": "SAGA | 故事放映室🎥",
       "subscribers": 0,
       "videos": 72,
-      "views_total": 2803,
+      "views_total": 2830,
       "uploads_90d": 72,
-      "watch_hours_365d": 3.1,
+      "watch_hours_365d": 3.2,
       "shorts_views_90d": 0
     },
     "instagram": {
@@ -58,11 +58,11 @@
             {
               "key": "watch_hours_365d",
               "label": "365 天長片觀看時數",
-              "current": 3.1,
+              "current": 3.2,
               "target": 3000,
               "pct": 0.1,
               "per_day": 0.0,
-              "eta": "2601-04-29",
+              "eta": "2314-02-19",
               "either": true,
               "closest": true
             },
@@ -99,11 +99,11 @@
             {
               "key": "watch_hours_365d",
               "label": "365 天長片觀看時數",
-              "current": 3.1,
+              "current": 3.2,
               "target": 4000,
               "pct": 0.1,
               "per_day": 0.0,
-              "eta": "2792-12-23",
+              "eta": "2409-12-17",
               "either": true,
               "closest": true
             },
