@@ -232,16 +232,25 @@ def tts(text: str, voice: str, style: str, out: Path):
 # ── 可靈 ───────────────────────────────────────────────────────
 def kling(method: str, path: str, **kw) -> dict:
     h = {"Authorization": "Bearer " + os.environ["KLING_API_KEY"].strip(), "Content-Type": "application/json"}
-    for attempt in range(5):
+    last = ""
+    for attempt in range(40):
         r = requests.request(method, KLING_BASE + path, headers=h, timeout=120, **kw)
+        try:
+            j = r.json() if r.content else {}
+        except ValueError:
+            j = {}
+        code = j.get("code")
+        if code == 1102 or "balance" in str(j.get("message", "")).lower():
+            raise RuntimeError(f"可靈點數不足（code={code} {j.get('message')}），請到可靈儲值後重跑")
         if r.status_code in (429, 500, 502, 503):
-            time.sleep(10 * (attempt + 1))
+            last = f"HTTP {r.status_code} code={code} {j.get('message')}"
+            log(f"   可靈忙線：{last}，{min(60, 10 * (attempt + 1))} 秒後重試")
+            time.sleep(min(60, 10 * (attempt + 1)))
             continue
-        j = r.json() if r.content else {}
         if r.status_code != 200 or j.get("code") not in (0, None):
             raise RuntimeError(f"可靈 {path} HTTP {r.status_code} code={j.get('code')} {j.get('message')}")
         return j
-    raise RuntimeError("可靈連續忙線")
+    raise RuntimeError(f"可靈連續忙線：{last}")
 
 
 # ── 1. 英文分鏡 ────────────────────────────────────────────────
@@ -430,6 +439,20 @@ def stage_video(st: Store, ep: int, script: dict, redo: set) -> dict:
         if not st.has(name) and st.has(f"ep{ep:02d}-{s['id']}.png"):
             todo.append(s)
     pending, info = {}, {}
+    # 上次送出但沒等到的任務（例如中途失敗），先接回來，避免重送重扣
+    tasks_name = f"ep{ep:02d}-kling-tasks.json"
+    old = json.loads(st.get(tasks_name).read_text()) if st.has(tasks_name) else {}
+    for tid, sid in old.items():
+        if any(x["id"] == sid for x in todo):
+            pending[tid] = sid
+            info[sid] = {"secs": 0, "submitted": time.time()}
+            log(f"▶ 接回上次送出的 {sid}")
+    todo = [x for x in todo if x["id"] not in pending.values()]
+
+    def save_tasks():
+        (st.dir / tasks_name).write_text(json.dumps({**old, **pending}))
+        st.put(st.dir / tasks_name)
+
     for s in todo:
         while len(pending) >= 5:  # 試用包並發 5
             poll(st, ep, pending, info)
@@ -454,10 +477,14 @@ def stage_video(st: Store, ep: int, script: dict, redo: set) -> dict:
             "options": {"watermark_info": {"enabled": False}}})
         pending[j["data"]["id"]] = s["id"]
         info[s["id"]] = {"secs": secs, "submitted": time.time()}
+        save_tasks()
         log(f"▶ 可靈送出 {s['id']}（{secs} 秒，{KLING_RES}）")
-    while pending:
+    deadline = time.time() + 60 * 60
+    while pending and time.time() < deadline:
         time.sleep(15)
         poll(st, ep, pending, info)
+    if pending:
+        log(f"   ⚠️ 可靈逾時未回：{', '.join(pending.values())}")
     return info
 
 
