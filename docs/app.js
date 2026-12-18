@@ -327,6 +327,9 @@ async function renderSeries(num) {
   const lastPoster = [...comments].reverse().find((c) => c.body.startsWith("/poster"));
   const lastPosterDone = [...comments].reverse().find((c) => c.user.type === "Bot" && /海報完成|海報失敗/.test(c.body));
   const postering = Boolean(lastPoster && (!lastPosterDone || new Date(lastPosterDone.created_at) < new Date(lastPoster.created_at)));
+  const lastRf = [...comments].reverse().find((c) => c.body.startsWith("/realfilm"));
+  const lastRfDone = [...comments].reverse().find((c) => c.user.type === "Bot" && /可靈寫實版第/.test(c.body));
+  const rfRunning = Boolean(lastRf && (!lastRfDone || new Date(lastRfDone.created_at) < new Date(lastRf.created_at)));
   const raw = `https://raw.githubusercontent.com/${cfg.repo}/main/series/${slug}/poster`;
   const pub = await getJSON(`series/${slug}/published.json`).catch(() => ({}));
   const lastPub = [...comments].reverse().find((c) => c.body.startsWith("/publish"));
@@ -404,6 +407,14 @@ async function renderSeries(num) {
         <label class="toggle"><input type="checkbox" id="video"> 關鍵鏡頭做成真影片 <span class="muted small">較耗 GPU 時數</span></label>
         <button class="btn ghost" id="go" type="button" style="width:100%" ${pending || reoutlining ? "disabled" : ""}>${pending ? "工廠正在處理上一批" : ""}</button>
         </details>
+      </section>
+      <section class="panel" id="rf-panel">
+        <h2>可靈寫實版 <span class="muted small">試做</span></h2>
+        <p class="muted small" style="margin:-4px 0 14px">真人寫實畫面＋台灣國語配音＋對嘴，一次做一集。可靈按秒扣點，一集約 60 點，約 1 小時完成，做好會在工作紀錄貼連結。</p>
+        <div class="row field">
+          <div><label for="rf-ep">第幾集</label>${stepper("rf-ep", 1, 1, total, 1)}</div>
+        </div>
+        <button class="btn ghost" id="go-rf" type="button" style="width:100%" ${rfRunning ? "disabled" : ""}>${rfRunning ? "可靈製作中…" : "用可靈做這一集"}</button>
       </section>
       <section class="panel" id="poster-panel">
         <h2>劇集海報</h2>
@@ -499,6 +510,11 @@ async function renderSeries(num) {
     $("#go-all").addEventListener("click", (e) => {
       if (mode && !confirm(`確定要對全部 ${total} 集「${MODES.find((m) => m[0] === mode)[1]}」嗎？`)) return;
       send(e.currentTarget, `/produce all${$("#video").checked ? " --video" : ""}${mode ? " " + mode : ""}`, allLabel);
+    });
+    $("#go-rf").addEventListener("click", (e) => {
+      const n = Number($("#rf-ep").value);
+      if (!confirm(`用可靈製作第 ${n} 集寫實版？會扣可靈點數（約 60 點）。`)) return;
+      send(e.currentTarget, `/realfilm ${n} zh`, () => { e.currentTarget.textContent = "用可靈做這一集"; });
     });
     $("#poster-pick").addEventListener("click", (e) => {
       const c = e.target.closest(".chip"); if (!c || postering) return;

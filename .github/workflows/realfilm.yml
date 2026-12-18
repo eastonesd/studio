@@ -1,4 +1,4 @@
-name: 仿真人英語版
+name: 可靈寫實版
 
 # Claude 分鏡 → Nano Banana 首幀（Claude 驗收）→ 可靈 3.0 動畫 → Gemini 英語配音 → 合成
 on:
@@ -19,12 +19,18 @@ on:
       secs:
         description: 目標秒數
         default: "60"
+      lang:
+        description: 語言（en＝英語版；zh＝台灣國語版）
+        default: en
+  issue_comment:
+    types: [created]
   push:
     branches: [main]
     paths: [ops/realfilm.json]
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: realfilm
@@ -32,6 +38,12 @@ concurrency:
 
 jobs:
   make:
+    # App 上「可靈寫實版」按鈕：在劇集 Issue 留言 /realfilm <集數> [zh|en]
+    if: >-
+      github.event_name != 'issue_comment' ||
+      (startsWith(github.event.comment.body, '/realfilm') &&
+       github.event.comment.user.login == github.repository_owner &&
+       contains(github.event.issue.labels.*.name, '新劇'))
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
@@ -63,23 +75,46 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 參數
         id: p
+        env:
+          COMMENT: ${{ github.event.comment.body }}
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
             python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json; j = json.load(open("ops/realfilm.json"))
-          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60")]:
+          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en")]:
               print(f"{k}={j.get(k, d)}")
           PY
+          elif [ "${{ github.event_name }}" = "issue_comment" ]; then
+            SLUG="s${{ github.event.issue.number }}"
+            LINE=$(printf '%s' "$COMMENT" | head -1)
+            EP=$(printf '%s' "$LINE" | grep -oE '[0-9]+' | head -1)
+            LANG=zh; printf '%s' "$LINE" | grep -qw en && LANG=en
+            SECS=$(python3 -c "import json;print(json.load(open('series/$SLUG/bible.json',encoding='utf-8')).get('episode_seconds',60))")
+            gh api "repos/${{ github.repository }}/issues/comments/${{ github.event.comment.id }}/reactions" -f content=rocket >/dev/null || true
+            { echo "slug=$SLUG"; echo "ep=${EP:-1}"; echo "stage=all"; echo "redo="; echo "secs=$SECS"; echo "lang=$LANG"; echo "issue=${{ github.event.issue.number }}"; } >> "$GITHUB_OUTPUT"
           else
             echo "slug=${{ inputs.slug }}" >> "$GITHUB_OUTPUT"; echo "ep=${{ inputs.ep }}" >> "$GITHUB_OUTPUT"
             echo "stage=${{ inputs.stage }}" >> "$GITHUB_OUTPUT"; echo "redo=${{ inputs.redo }}" >> "$GITHUB_OUTPUT"
-            echo "secs=${{ inputs.secs }}" >> "$GITHUB_OUTPUT"
+            echo "secs=${{ inputs.secs }}" >> "$GITHUB_OUTPUT"; echo "lang=${{ inputs.lang }}" >> "$GITHUB_OUTPUT"
           fi
       - name: 製作
         run: |
           python -m saga.realfilm "${{ steps.p.outputs.stage }}" --slug "${{ steps.p.outputs.slug }}" \
-            --ep "${{ steps.p.outputs.ep }}" --secs "${{ steps.p.outputs.secs }}" --redo "${{ steps.p.outputs.redo }}" 2>&1 | tee rf.log
+            --ep "${{ steps.p.outputs.ep }}" --secs "${{ steps.p.outputs.secs }}" --redo "${{ steps.p.outputs.redo }}" --lang "${{ steps.p.outputs.lang }}" 2>&1 | tee rf.log
           exit ${PIPESTATUS[0]}
+      - name: 回報到劇集
+        if: always() && steps.p.outputs.issue != ''
+        run: |
+          S="${{ steps.p.outputs.slug }}"; E=$(printf '%02d' "${{ steps.p.outputs.ep }}"); L="${{ steps.p.outputs.lang }}"
+          TAG="rf-$S"; [ "$L" != "en" ] && TAG="rf-$S-$L"
+          UNITS=$(grep -oE '本集累計可靈扣點：[0-9.]+' rf.log | tail -1 | grep -oE '[0-9.]+$')
+          if gh release view "$TAG" --json assets -q '.assets[].name' | grep -qx "$S-$L-ep$E.mp4"; then
+            URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$S-$L-ep$E.mp4"
+            BODY="🎬 可靈寫實版第 ${{ steps.p.outputs.ep }} 集完成（可靈扣點 ${UNITS:-?}）：$URL"
+          else
+            BODY="⚠️ 可靈寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完（可靈已扣 ${UNITS:-0} 點）。日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
+          fi
+          gh issue comment "${{ steps.p.outputs.issue }}" --body "$BODY"
       - name: 回寫日誌
         if: always()
         run: |

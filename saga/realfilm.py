@@ -28,6 +28,7 @@ from .paths import read_json
 
 ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / "build" / "rf"
+LANG = os.environ.get("RF_LANG", "en")  # en＝英語版（DramaBox）；zh＝台灣國語版
 CLAUDE_MODEL = os.environ.get("RF_CLAUDE_MODEL", "claude-opus-5-5")
 IMAGE_MODEL = os.environ.get("RF_IMAGE_MODEL", "gemini-nano-banana-2.1")
 TTS_MODEL = os.environ.get("RF_TTS_MODEL", "gemini-3.8-flash-tts")
@@ -48,7 +49,7 @@ def log(*a):
 
 
 def tag(slug: str) -> str:
-    return f"rf-{slug}"
+    return f"rf-{slug}" if LANG == "en" else f"rf-{slug}-{LANG}"
 
 
 # ── Release 存取 ───────────────────────────────────────────────
@@ -58,7 +59,7 @@ class Store:
         self.dir = WORK / slug
         self.dir.mkdir(parents=True, exist_ok=True)
         subprocess.run(["gh", "release", "view", self.tag], capture_output=True) .returncode == 0 or subprocess.run(
-            ["gh", "release", "create", self.tag, "--title", f"仿真人英語版 {slug}", "--notes", "realfilm 產線素材與成片",
+            ["gh", "release", "create", self.tag, "--title", f"可靈寫實版 {slug}（{LANG}）", "--notes", "realfilm 產線素材與成片",
              "--prerelease"], check=True, capture_output=True)
         r = subprocess.run(["gh", "release", "view", self.tag, "--json", "assets", "-q", ".assets[].name"],
                            capture_output=True, text=True, check=True)
@@ -201,12 +202,24 @@ def clean_voice(src: Path, dst: Path):
     tmp.unlink(missing_ok=True)
 
 
+def spoken_secs(text: str) -> float:
+    """台詞大約要唸幾秒：英文以字數、中文以字元數估"""
+    if LANG == "zh":
+        return len(re.sub(r"[^\w]", "", text)) / 4.2
+    return len(text.split()) / 2.6
+
+
 def tts(text: str, voice: str, style: str, out: Path):
     """語音模型容易把表演指示也唸出來：用導演筆記格式，並以長度檢查；太長就退回只唸台詞"""
-    limit = len(text.split()) / 1.8 + 1.2
-    prompts = [f"Read aloud ONLY the line under TRANSCRIPT. Never read the notes.\n"
-               f"### DIRECTOR'S NOTES\nPerformance: {style}\n### TRANSCRIPT\n{text}",
-               f"Say {style.strip().rstrip('.')}: {text}", text]
+    if LANG == "zh":
+        limit = len(re.sub(r"[^\w]", "", text)) / 3.0 + 1.2
+        prompts = [f"只唸出「台詞」底下那一句，絕對不要唸出筆記。\n### 導演筆記\n口音：台灣國語，自然口語\n表演：{style}\n### 台詞\n{text}",
+                   f"用台灣國語、{style.strip().rstrip('。.')}地說：{text}", text]
+    else:
+        limit = len(text.split()) / 1.8 + 1.2
+        prompts = [f"Read aloud ONLY the line under TRANSCRIPT. Never read the notes.\n"
+                   f"### DIRECTOR'S NOTES\nPerformance: {style}\n### TRANSCRIPT\n{text}",
+                   f"Say {style.strip().rstrip('.')}: {text}", text]
     for i, pr in enumerate(prompts):
         _tts_once(pr, voice, out)
         d = dur(out)
@@ -260,10 +273,36 @@ Rules:
 {{"title": "...", "logline": "...", "characters": {{"<id>": {{"en_name": "...", "voice_gender": "male|female", "voice_age": "20s|30s|50s", "voice_quality": "e.g. deep gravelly"}}}},
   "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
 
+SCRIPT_SYS_ZH = """你是爆款直式短劇（紅果、ReelShort 類）的首席編劇兼導演，負責把劇本改成台灣觀眾看的寫實真人版。
+台詞用自然的台灣國語口語（繁體中文）：句子短、衝突強、開場 3 秒有鉤子、結尾留懸念。每一鏡都是 9:16 直式的真人實拍畫面。"""
+
+SCRIPT_TASK_ZH = """把第 {ep} 集改編成約 {secs} 秒的直式寫實真人版。
+
+劇本聖經（JSON）：
+{bible}
+
+本集大綱：
+{outline}
+
+舊版分鏡（僅供參考，可自由改善）：
+{old}
+
+規則：
+- 共 {nshots} 鏡。每鏡是單一連續鏡頭（固定或緩慢運鏡），3–8 秒（整數秒），總秒數 {secs}±5。
+- 每鏡最多 2 個有名字的角色，路人可當背景。
+- "frame"：用英文寫第一格畫面的具體描述（誰、在哪、姿勢、表情、照劇本聖經的服裝、光線、9:16 構圖）。不放台詞，不寫血腥，暴力只用暗示。
+- "motion"：用英文寫這一鏡的動作與運鏡（一個簡單動作＋鏡頭，例如 "slow push-in; he lifts his eyes and smirks"）。有人說話要寫 "<name> speaks"。
+- 有角色在畫面上說話的鏡頭，說話者的臉要大而清楚（中景以內、至少四分之三側臉朝鏡頭），對嘴才準。
+- "lines"：這一鏡的台詞，每句不超過 18 個字，"speaker" 填角色 id 或 "narrator"，"delivery" 用中文寫簡短表演指示（例如「低沉、冷、慢」）。總台詞時間要塞得進這一鏡（約每秒 4 個字）。字幕會照標點換行，所以一句裡每一小段（標點之間）不要超過 9 個字，要在詞與詞之間斷開。
+- 角色維持原本的中文名字；另給每個角色一個 "en_name"（姓名拼音，例如 "Chen Feng"），只給畫面提示用。
+- 只回傳 JSON：
+{{"title": "劇名：副標", "logline": "...", "characters": {{"<id>": {{"en_name": "...", "voice_gender": "male|female", "voice_age": "20s|30s|50s", "voice_quality": "例如 低沉沙啞"}}}},
+  "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
+
 
 def stage_script(st: Store, slug: str, ep: int, secs: int, force: bool) -> dict:
     name = f"ep{ep:02d}-script.json"
-    pinned = ROOT / "series" / slug / "en" / name  # 人工修訂版優先
+    pinned = ROOT / "series" / slug / LANG / name  # 人工修訂版優先
     if pinned.exists() and not force:
         p = st.dir / name
         p.write_text(pinned.read_text())
@@ -275,13 +314,13 @@ def stage_script(st: Store, slug: str, ep: int, secs: int, force: bool) -> dict:
     outline = next(e for e in read_json(ROOT / "series" / slug / "outline.json")["episodes"] if e["ep"] == ep)
     oldp = ROOT / "series" / slug / "episodes" / f"ep{ep:02d}.json"
     old = read_json(oldp) if oldp.exists() else {}
-    prompt = SCRIPT_TASK.format(ep=ep, secs=secs, nshots=max(8, round(secs / 5)),
+    prompt = (SCRIPT_TASK_ZH if LANG == "zh" else SCRIPT_TASK).format(ep=ep, secs=secs, nshots=max(8, round(secs / 5)),
                                 bible=json.dumps(bible, ensure_ascii=False),
                                 outline=json.dumps(outline, ensure_ascii=False),
                                 old=json.dumps(old, ensure_ascii=False)[:12000])
-    log("▶ Claude 編寫英文分鏡…")
+    log("▶ Claude 編寫分鏡（" + LANG + "）…")
     t0 = time.time()
-    script = _extract_json(claude(prompt, SCRIPT_SYS))
+    script = _extract_json(claude(prompt, SCRIPT_SYS_ZH if LANG == "zh" else SCRIPT_SYS))
     tot = sum(int(s["secs"]) for s in script["shots"])
     log(f"   《{script['title']}》{len(script['shots'])} 鏡、共 {tot} 秒（{time.time() - t0:.0f} 秒）")
     p = st.dir / name
@@ -661,7 +700,7 @@ def stage_assemble(st: Store, slug: str, ep: int, script: dict) -> Path:
         filt.append("".join(f"[a{i}]" for i in range(len(audio))) +
                     f"amix=inputs={len(audio)}:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
     filt.append(f"[0:v]ass={ass}[vout]")
-    out = st.dir / f"{slug}-en-ep{ep:02d}.mp4"
+    out = st.dir / f"{slug}-{LANG}-ep{ep:02d}.mp4"
     cmd += ["-filter_complex", ";".join(filt), "-map", "[vout]"] + (["-map", "[aout]"] if audio else []) + [
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS),
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{t:.3f}", str(out)]
@@ -678,7 +717,7 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
             from . import hframes
             t0 = time.time()
             proj = hframes.build(st, slug, ep, script, st.dir / f"hf{ep:02d}")
-            out = hframes.render(proj, st.dir / f"{slug}-en-ep{ep:02d}.mp4")
+            out = hframes.render(proj, st.dir / f"{slug}-{LANG}-ep{ep:02d}.mp4")
             st.put(out)
             log(f"▶ 成片（HyperFrames）{out.name}：{dur(out):.1f} 秒，剪輯 {(time.time() - t0) / 60:.1f} 分")
             return out
@@ -694,9 +733,14 @@ def main(argv=None):
     ap.add_argument("--slug", required=True)
     ap.add_argument("--ep", type=int, required=True)
     ap.add_argument("--secs", type=int, default=60)
+    ap.add_argument("--lang", choices=["en", "zh"], default=None, help="en＝英語版；zh＝台灣國語版")
     ap.add_argument("--redo", default="", help="重做的鏡頭或角色 id，逗號分隔；script 表示重寫分鏡")
     a = ap.parse_args(argv)
     redo = {x.strip() for x in a.redo.split(",") if x.strip()}
+    global LANG
+    if a.lang:
+        LANG = a.lang
+        os.environ["RF_LANG"] = LANG
     st = Store(a.slug)
     t0 = time.time()
     rep_name = f"ep{a.ep:02d}-report.json"

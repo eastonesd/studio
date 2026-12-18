@@ -25,14 +25,22 @@ GOLD = "#ffc400"
 HF_VERSION = os.environ.get("HYPERFRAMES_VERSION", "0.10.39")
 
 
+def lang() -> str:
+    return os.environ.get("RF_LANG", "en")
+
+
 def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
 def series_info(slug: str, script: dict) -> dict:
-    p = ROOT / "series" / slug / "en" / "series.json"
+    p = ROOT / "series" / slug / lang() / "series.json"
     info = read_json(p) if p.exists() else {}
     t = script.get("title", "")
+    if lang() == "zh":
+        b = ROOT / "series" / slug / "bible.json"
+        t = (read_json(b).get("title") if b.exists() else "") or t
+        t = t.replace("：", ":")
     info.setdefault("title", t.split(":")[0].strip() or t)
     info.setdefault("subtitle", t.split(":", 1)[1].strip() if ":" in t else "")
     return info
@@ -40,6 +48,8 @@ def series_info(slug: str, script: dict) -> dict:
 
 # ── 字幕分組：每句依標點與 4 字上限切組，字的時間依字母數平均分配 ──
 def caption_groups(text: str, start: float, dur: float) -> list[dict]:
+    if lang() == "zh":
+        return caption_groups_zh(text, start, dur)
     words = text.split()
     if not words:
         return []
@@ -59,6 +69,47 @@ def caption_groups(text: str, start: float, dur: float) -> list[dict]:
     if cur:
         groups.append(cur)
     return [{"start": g[0]["start"], "end": g[-1]["end"], "words": g} for g in groups]
+
+
+# 中文：逐字亮金，每組最多 9 個字，遇標點換組；標點不佔時間也不顯示在句尾
+def caption_groups_zh(text: str, start: float, dur: float) -> list[dict]:
+    import math
+    punct = "，。！？、；：…—「」『』,.!?;:"
+    segs, cur = [], ""
+    for c in text.strip():
+        if c.isspace():
+            continue
+        if c in punct:
+            if c in "！？!?" and cur:
+                cur += c
+            if cur:
+                segs.append(cur)
+            cur = ""
+        else:
+            cur += c
+    if cur:
+        segs.append(cur)
+    # 太長的句子平均切成幾段（每段最多 9 字），避免在詞中間硬切成一長一短
+    parts = []
+    for sg in segs:
+        n = len(sg.rstrip("！？!?"))
+        k = max(1, math.ceil(n / 9))
+        size = math.ceil(len(sg) / k)
+        parts += [sg[i:i + size] for i in range(0, len(sg), size)]
+    spoken = sum(len(x.rstrip("！？!?")) for x in parts) or 1
+    step = dur / spoken
+    t, groups = start, []
+    for x in parts:
+        g = []
+        for c in x:
+            if c in "！？!?" and g:
+                g[-1]["text"] += c
+                continue
+            g.append({"text": c, "start": t, "end": t + step})
+            t += step
+        if g:
+            groups.append({"start": g[0]["start"], "end": g[-1]["end"], "words": g})
+    return groups
 
 
 def build(st, slug: str, ep: int, script: dict, out_dir: Path, next_ep: bool = True) -> Path:
@@ -109,7 +160,7 @@ def build(st, slug: str, ep: int, script: dict, out_dir: Path, next_ep: bool = T
         f'    <audio id="{a["id"]}" data-start="{a["start"]:.3f}" data-duration="{a["dur"]:.3f}" '
         f'data-track-index="3" data-volume="1" src="{a["src"]}"></audio>' for a in audios)
     (out_dir / "index.html").write_text(f"""<!doctype html>
-<html lang="en">
+<html lang="{'zh-Hant' if lang() == 'zh' else 'en'}">
 <head>
   <meta charset="utf-8">
   <title>{esc(info['title'])} EP{ep:02d}</title>
@@ -148,14 +199,17 @@ def build(st, slug: str, ep: int, script: dict, out_dir: Path, next_ep: bool = T
             js.append(f'tl.fromTo("#cw{gi}-{wi}", {{color: "#ffffff", scale: 1}}, {{color: "{GOLD}", scale: 1.08, duration: 0.08, ease: "power2.out"}}, {w["start"]:.3f});')
             js.append(f'tl.to("#cw{gi}-{wi}", {{color: "#ffffff", scale: 1, duration: 0.1}}, {max(w["end"], w["start"] + 0.12):.3f});')
         js.append(f'tl.to("#cgi{gi}", {{opacity: 0, duration: 0.1, ease: "power2.in"}}, {b - 0.1:.3f});')
+    zh = lang() == "zh"
+    CAP_FONT = '"Noto Sans CJK TC", "Noto Sans TC", sans-serif' if zh else '"Montserrat", sans-serif'
+    CAP_WEIGHT, CAP_SIZE, CAP_GAP = (900, 72, 1) if zh else (800, 66, 13)
     (out_dir / "compositions" / "captions.html").write_text(f"""<template>
   <style>
     #root {{ position: absolute; inset: 0; }}
     .cg {{ position: absolute; left: 0; right: 0; top: 1060px; height: 190px; overflow: visible; }}
-    .in {{ width: 100%; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 66px;
+    .in {{ width: 100%; text-align: center; font-family: {CAP_FONT}; font-weight: {CAP_WEIGHT}; font-size: {CAP_SIZE}px;
           line-height: 1.18; color: #fff; padding: 0 130px; box-sizing: border-box;
           text-shadow: 0 0 2px #000, 0 3px 0 #000, 0 0 18px rgba(0,0,0,.85); }}
-    .w {{ display: inline-block; margin: 0 13px; -webkit-text-stroke: 3px #000; paint-order: stroke fill; transform-origin: 50% 70%; }}
+    .w {{ display: inline-block; margin: 0 {CAP_GAP}px; -webkit-text-stroke: 3px #000; paint-order: stroke fill; transform-origin: 50% 70%; }}
   </style>
   <div id="root" data-composition-id="captions" data-width="{W}" data-height="{H}" data-layout-allow-caption-zone>
 {chr(10).join(gtags)}
@@ -170,7 +224,12 @@ def build(st, slug: str, ep: int, script: dict, out_dir: Path, next_ep: bool = T
 
     # ── 片頭標題＋片尾「待續」──
     t_end = total - END_CARD
-    nxt = f"EP {ep + 1:02d}" if next_ep else ""
+    zh = lang() == "zh"
+    nxt = (f"第 {ep + 1} 集" if zh else f"EP {ep + 1:02d}") if next_ep else ""
+    CJK = '"Noto Sans CJK TC", "Noto Sans TC", sans-serif'
+    EP_TXT = f"第 {ep} 集" if zh else f"EPISODE {ep:02d}"
+    TBC = "未完<br>待續" if zh else "TO BE<br>CONTINUED"
+    NEXT_TXT = f"下一集 · {nxt}" if zh else f"NEXT · {nxt}"
     (out_dir / "compositions" / "cards.html").write_text(f"""<template>
   <style>
     #root {{ position: absolute; inset: 0; }}
@@ -186,6 +245,7 @@ def build(st, slug: str, ep: int, script: dict, out_dir: Path, next_ep: bool = T
     .end {{ position: absolute; left: 0; right: 0; top: 760px; text-align: center; color: #fff; }}
     .tbc {{ font-family: "Oswald", sans-serif; font-weight: 700; font-size: 104px; letter-spacing: 6px; line-height: 1.02; }}
     .next {{ margin-top: 34px; font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 40px; color: {GOLD}; letter-spacing: 3px; }}
+    {'.name, .sub, .tbc, .next, .ep { font-family: ' + CJK + ' !important; font-weight: 900 !important; letter-spacing: 8px !important; }' if zh else ''}
     .brand {{ margin-top: 70px; font-family: "Oswald", sans-serif; font-size: 30px; letter-spacing: 14px; color: rgba(255,255,255,.8); }}
   </style>
   <div id="root" data-composition-id="cards" data-width="{W}" data-height="{H}">
@@ -193,13 +253,13 @@ def build(st, slug: str, ep: int, script: dict, out_dir: Path, next_ep: bool = T
       <div class="kick">SAGA ORIGINAL</div>
       <div class="name">{esc(info['title'])}</div>
       {f'<div class="sub">{esc(info["subtitle"])}</div>' if info.get("subtitle") else ""}
-      <div class="ep">EPISODE {ep:02d}</div>
+      <div class="ep">{EP_TXT}</div>
     </div></div>
     <div id="endc" class="clip" data-start="{t_end:.3f}" data-duration="{END_CARD:.3f}" style="position:absolute;inset:0">
       <div id="end-shade" class="shade"></div>
       <div id="end-in" class="end">
-        <div class="tbc">TO BE<br>CONTINUED</div>
-        {f'<div class="next">NEXT · {nxt}</div>' if nxt else ""}
+        <div class="tbc">{TBC}</div>
+        {f'<div class="next">{NEXT_TXT}</div>' if nxt else ""}
         <div class="brand">SAGA · STORY ROOM</div>
       </div>
     </div>
@@ -253,7 +313,7 @@ def main(argv=None):
     st = Store(a.slug)
     script = stage_script(st, a.slug, a.ep, 60, False)
     proj = build(st, a.slug, a.ep, script, st.dir / f"hf{a.ep:02d}")
-    out = render(proj, st.dir / f"{a.slug}-en-ep{a.ep:02d}-hf.mp4", a.quality)
+    out = render(proj, st.dir / f"{a.slug}-{lang()}-ep{a.ep:02d}-hf.mp4", a.quality)
     st.put(out)
     print(f"▶ HyperFrames 成片 {out.name}", flush=True)
 
