@@ -20,35 +20,38 @@ const cfg = {
     const r = store.get("repo", "eastonesd/studio");
     return ["eastonesd/saga.ai", "eastonesd/eastone.saga", "eastonesd/eastone.studio"].includes(r) ? "eastonesd/studio" : r; // repo 已改名（115/12/11 → studio）
   },
-  get token() { return store.get("token"); },
+  // 115/12/18 主人：金鑰內建在伺服器，用亞瑟帳號登入就好（不必每台裝置貼 GitHub 金鑰）
+  get token() { return SIGNED ? "signed-in" : ""; },
 };
+const CFGA = window.JARVIS_CONFIG || {};
+const SB = window.supabase && CFGA.supabaseUrl ? window.supabase.createClient(CFGA.supabaseUrl, CFGA.supabaseKey) : null;
+let SIGNED = false;
+store.del("token");   // 舊的 GitHub 金鑰不再需要，從這台裝置清掉
 
 // ── GitHub API ──────────────────────────────────────────
 class ApiError extends Error {
   constructor(status, msg) { super(msg); this.status = status; }
 }
 async function gh(path, { method = "GET", body, raw = false } = {}) {
-  const url = path.startsWith("http") ? path : `https://api.github.com${path.replace("{repo}", cfg.repo)}`;
-  const res = await fetch(url, {
-    method,
-    headers: {
-      Authorization: `Bearer ${cfg.token}`,
-      Accept: raw ? "application/vnd.github.raw+json" : "application/vnd.github+json",
-      "X-GitHub-Api-Version": "2022-11-28",
-      ...(body ? { "Content-Type": "application/json" } : {}),
-    },
-    body: body ? JSON.stringify(body) : undefined,
+  // 一律經過伺服器的代理（studio-gh），由伺服器帶 GitHub 金鑰
+  const p = path.replace(/^https:\/\/api\.github\.com/, "").replace("{repo}", cfg.repo);
+  const { data: { session } } = SB ? await SB.auth.getSession() : { data: { session: null } };
+  if (!session) throw new ApiError(401, "請先登入");
+  const res = await fetch(`${CFGA.supabaseUrl}/functions/v1/studio-gh`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${session.access_token}`, apikey: CFGA.supabaseKey, "Content-Type": "application/json" },
+    body: JSON.stringify({ path: p, method, body, raw }),
     cache: "no-store",
   });
   if (!res.ok) {
     let msg = res.statusText;
     try { msg = (await res.json()).message || msg; } catch { /* */ }
-    if (res.status === 401) msg = "金鑰無效或已過期，請到設定重新貼上";
+    if (res.status === 401) msg = "登入已過期，請重新登入";
     if ((res.status === 403 || res.status === 429) && /rate limit/i.test(msg)) {
       const reset = Number(res.headers.get("x-ratelimit-reset")) * 1000;
       msg = "GitHub 查詢次數暫時用完" + (reset ? `，${new Date(reset).toLocaleTimeString("zh-TW", { hour: "2-digit", minute: "2-digit" })} 後恢復` : "，約一小時內恢復") + "。工廠不受影響，會照常生產";
     }
-    if (res.status === 403 && /permission|accessible/i.test(msg)) msg = "金鑰權限不足：需要 Issues 讀寫、Contents 讀取、Actions 讀取";
+    if (res.status === 403 && /permission|accessible/i.test(msg)) msg = "伺服器的 GitHub 金鑰權限不足：需要 Issues 讀寫、Contents 讀取、Actions 讀取";
     throw new ApiError(res.status, msg);
   }
   if (res.status === 204) return null;
@@ -746,57 +749,35 @@ async function renderPromo() {
         : `<p class="note">還沒有宣傳素材。</p>`}</section>`;
 }
 
-// 115/12/17：第一次打開（還沒有金鑰）用和亞瑟、東石交易一樣的極光登入畫面，只要貼金鑰
-function tokenLogin() {
-  AuroraLogin.open({ mark: "工", brand: "東石工坊", title: "歡迎回來", sub: "貼上 GitHub 金鑰，金鑰只存在這台裝置上。", hello: "歡迎回來",
-    noUser: true, passLabel: "GitHub 金鑰", passHint: "github_pat_…",
-    check: async (_u, token) => {
-      token = (token || "").trim(); if (!token) return "請貼上金鑰。";
-      const repo = cfg.repo;
-      store.set("token", token);
-      try {
-        const r = await gh(`/repos/${repo}`);
-        if (!r.permissions?.push && !r.permissions?.triage) throw new ApiError(403, "這把金鑰沒有寫入權限。");
-        return true;
-      } catch (err) { store.del("token"); return err.status === 401 ? "金鑰不對或已過期。" : (err.message || "連不上 GitHub，請再試一次。"); }
+// 115/12/18：用亞瑟帳號登入（極光登入，和亞瑟、東石交易一樣）；GitHub 金鑰內建在伺服器
+function accountLogin() {
+  if (!SB || !window.AuroraLogin) return;
+  AuroraLogin.open({ mark: "工", brand: "東石工坊", title: "歡迎回來", sub: "請用 A.R.T.H.U.R. 的帳號登入。", hello: "歡迎回來",
+    check: async (email, password) => {
+      const { error } = await SB.auth.signInWithPassword({ email, password });
+      if (error) return "身分不符，請再確認一次。";
+      SIGNED = true;
+      try { await gh("/repos/{repo}"); return true; }
+      catch (err) { await SB.auth.signOut({ scope: "local" }); SIGNED = false; return err.status === 403 ? "這個帳號沒有工坊權限。" : (err.message || "連不上伺服器，請再試一次。"); }
     },
-    onDone: () => { location.hash = "#/home"; route(); } });
+    onDone: () => { location.hash = "#/home"; route(); refreshFactory(); } });
 }
 
 function renderSettings() {
-  const first = !cfg.token;
-  if (first && window.AuroraLogin) tokenLogin();
+  const first = !SIGNED;
+  if (first) accountLogin();
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   view.innerHTML = `
     ${first ? `<img class="setup-logo" src="icons/logo-640.jpg" alt="SAGA.ai">
-      <h1>連上您的短劇工廠</h1>
-      <p class="lede">這個 App 透過 GitHub 遙控 SAGA 短劇工廠（studio）。只需要貼一次金鑰，它只會存在這台裝置上。</p>` :
-      `<h1>設定</h1>`}
-    <form id="cfg">
-      <div class="field">
-        <label for="token">GitHub 金鑰</label>
-        <input id="token" type="password" autocomplete="off" placeholder="github_pat_…" value="${esc(cfg.token)}">
-      </div>
-      <div class="field">
-        <label for="repo">工廠所在的 repo</label>
-        <input id="repo" type="text" autocomplete="off" value="${esc(cfg.repo)}">
-      </div>
-      <button class="btn primary" type="submit">${first ? "連線" : "儲存"}</button>
-    </form>
-    <h2>如何取得金鑰</h2>
-    <ol class="steps">
-      <li>開啟 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 建立 fine-grained token</a></li>
-      <li><b>Repository access</b> 選 Only select repositories → <b>studio</b></li>
-      <li><b>Permissions</b>：Issues 設為 Read and write；Contents、Actions 設為 Read-only</li>
-      <li>產生後複製，貼到上面</li>
-    </ol>
+      <h1>登入東石工坊</h1>
+      <p class="lede">用 A.R.T.H.U.R. 的帳號登入就好，不用再貼 GitHub 金鑰。</p>
+      <button class="btn primary" id="signin" type="button">登入</button>` : `<h1>設定</h1>`}
     ${standalone ? "" : `<h2>安裝成 App</h2>
       ${ios ? `<p class="muted">用 Safari 開啟這頁，點下方的分享按鈕，選「加入主畫面」。</p>`
             : `<p class="muted" id="install-hint">用 Chrome 開啟時，網址列右側或選單裡會出現「安裝應用程式」。</p>
                <button class="btn ghost" id="install" type="button" hidden>安裝 SAGA.ai</button>`}`}
-    ${first ? "" : `<h2>這台裝置</h2><button class="btn ghost" id="logout" type="button">移除金鑰</button>`}`;
-
+    ${first ? "" : `<h2>這台裝置</h2><button class="btn ghost" id="logout" type="button">登出</button>`}`;
   if (installEvt) {
     const b = $("#install");
     if (b) {
@@ -804,29 +785,15 @@ function renderSettings() {
       b.onclick = async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; b.hidden = true; };
     }
   }
-  $("#logout")?.addEventListener("click", () => { store.del("token"); toast("金鑰已從這台裝置移除"); route(); });
-  $("#cfg").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const token = $("#token").value.trim(), repo = $("#repo").value.trim().replace(/^https:\/\/github\.com\//, "");
-    if (!token || !/^[\w.-]+\/[\w.-]+$/.test(repo)) { toast("請填入金鑰與正確的 repo（帳號/名稱）", true); return; }
-    const btn = $("button[type=submit]", e.target);
-    btn.disabled = true; btn.textContent = "驗證中…";
-    store.set("token", token); store.set("repo", repo);
-    try {
-      const r = await gh(`/repos/${repo}`);
-      if (!r.permissions?.push && !r.permissions?.triage) throw new ApiError(403, "這把金鑰沒有這個 repo 的寫入權限");
-      toast("已連線");
-      location.hash = "#/home";
-    } catch (err) {
-      store.del("token");
-      handleError(err);
-      btn.disabled = false; btn.textContent = first ? "連線" : "儲存";
-    }
-  });
+  $("#signin")?.addEventListener("click", accountLogin);
+  $("#logout")?.addEventListener("click", async () => { await SB?.auth.signOut({ scope: "local" }); SIGNED = false; toast("已登出"); route(); });
 }
 
 // ── 啟動 ────────────────────────────────────────────────
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 setInterval(() => { if (!document.hidden) refreshFactory(); }, 60000);
-route();
+(async () => {
+  try { const { data: { session } } = SB ? await SB.auth.getSession() : { data: { session: null } }; SIGNED = !!session; } catch { SIGNED = false; }
+  route(); refreshFactory();
+})();
 if (window.EastonePTR) EastonePTR({ onRefresh: () => Promise.all([refreshFactory(), route()]) });   // 手機版下拉更新（115/12/12）
