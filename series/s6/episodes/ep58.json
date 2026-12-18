@@ -1,0 +1,481 @@
+{
+  "ep": 58,
+  "title": "帝國傾覆，喪家之犬終極血洗",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man lies on the shattered marble floor clutching his bleeding, fractured knee in excruciating pain. Red warning emergency sirens bathe his contorted, sweat-drenched face in harsh crimson light.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "十萬億...真的全沒了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A man cowers in terror beneath a smashed glass desk, trembling uncontrollably as heavy combat boots and ominous silhouettes vanish past the doorway outside.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "金主下令要拿我們的命抵債！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "The devastated luxury VIP room is littered with smashed monitors, shredded contracts, and blood spatters under flickering fluorescent lighting.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "帝國傾覆，末路狂徒徹底瘋狂。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Bloodshot eyes widen with psychotic rage, teeth grinding violently as veins bulge along the jawline.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "張偉！都是你這個喪門星！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A cowardly man recoils defensively against the wall, face pale with guilt and sudden panic.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "天豪哥，這不關我的事啊！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The injured man lunges forward with feral fury, violently pinning the other man against the wall and throttling his throat with bleeding hands.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "是你叫我加槓桿死扛的！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Suffocating and turning purple under the chokehold, his fearful expression twists into vicious, desperate hatred.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "是你自己貪心！去死吧！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "The pinned man swings a heavy brass ashtray brutally downward into the other man's remaining good knee with violent force.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "骨頭碎裂的悶響響徹大廳。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Tears and saliva spray from his open mouth as he screams in blinding agony, collapsing sideways onto the debris.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我的腿！你這條賤狗！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Gasping for breath with a blood-smeared smile, his hair disheveled and eyes unhinged like a rabid animal.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "反正都要死，拉你墊背！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sprawled in a pool of blood, coughing scarlet spatter while clawing frantically across the floor tiles.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我要扒了你的皮！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "Looking down with vicious sneering contempt, raising his leather shoe to stomp down mercilessly.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你現在就是一條死狗！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Both men roll on the ground biting, scratching, and tearing at each other in a grotesque spectacle of mutual destruction.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "昔日盟友，化作瘋狂惡犬。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The double doors slam open wide. A composed man in a sharp black overcoat steps calmly inside, framed by backlighting from heavily armed tactical officers.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這場狗咬狗的戲，真精彩。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A sharp-suited woman holding stamped international judicial orders stands beside him, signaling tactical officers to secure the perimeter.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "特勤隊已全面封鎖現場。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The crippled man lifts his battered, blood-stained head. His pupils dilate in total shock and disbelief.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽...你竟然沒死？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A freezing, impassive gaze looks downward like an emperor examining insects in the dirt.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "該死的是你們。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Dropping the bloody ashtray, crawling forward on hands and knees to grovel at polished dress shoes.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸神！求你救我一命！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the groveling man's quivering shoulder, the standing man coldly steps back, casually flicking his foot away in disgust.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我給過你活路，你選了地獄。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Baring bloodied teeth, his voice trembling with venomous, impotent realization.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你引平準基金入局算計我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Calm, piercing eyes locked onto the defeated foe, devoid of pity.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "是你的貪婪親手埋葬了你。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Holding up the gold-embossed Hague warrant as laser sights snap onto the two culprits on the floor.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "海牙最高法院已簽署逮捕令。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "His jaw goes slack, all fight leaving his body as his head slumps against the bloody floor, completely broken.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "徹底完了...全毀了...",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Tactical units violently pin both suspects to the ground, slamming heavy titanium handcuffs onto their wrists.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "外資影子財閥就此全軍覆沒。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A low-angle close-up of his resolute profile. Flashing sirens cast high-contrast blue and red shadows across his defined jaw.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "上一世你們讓我凍死在大雪中。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s26",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A chilling smirk curls his lip. Intense, lethal determination flashes in his dark eyes as the frame freeze-frames into black vignette.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這一世，地獄也不收你們。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

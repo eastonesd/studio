@@ -1,0 +1,402 @@
+{
+  "ep": 47,
+  "title": "生死時速，護城河底牌揭曉",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "Burning car wreckage outside financial street. A blood-stained hand kicks open the crushed door, and a determined man crawls out through broken glass.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A sharp woman in business attire rushes past the police cordon, eyes wide with urgency as smoke billows behind her.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！還有三分鐘開盤！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man straightens his dusty tie, his sharp gaze cutting through the smoke with unyielding resolve.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "足夠將黑石送進地獄。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "Grand double doors slam open. Camera flashes erupt across a lavish summit hall filled with elite investors.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "An arrogant man in a tailored tuxedo freezes, champagne spilling over his fingers as his eyes widen in terror.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "He points a trembling finger forward, his face pale and contorted in disbelief.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你……你怎麼可能活著？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The protagonist steps onto the main stage podium with powerful strides, looking down at his rival coldly.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "讓你失望了，陳天豪。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A black encrypted USB drive is slammed onto the terminal desk with violent force.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Giant LED screens above light up instantly, displaying thousands of overseas shadow accounts and cross-border money laundering flows.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man points straight at the glowing incriminating chart, his eyes burning with righteous fury.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三千億做空，全是洗錢贓款！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman enters followed by uniformed financial regulators holding official enforcement warrants.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "證據鏈已全線封死！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "Sweat drenching his temples, the villain stumbles backward into chairs, waving his arms hysterically.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "假的！這全是他偽造的！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "In a dim VIP suite, an unkempt man is pinned to the glass desk by enforcement agents, handcuffs clicking shut.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Tears and snot cover his face as he looks up at the interrogation camera in absolute panic.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "全是陳天豪指使我的！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "He screams hysterically, nodding frantically toward the live camera feed.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我轉污點證人！放過我！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The confession video plays live on the banquet screens. The villain collapses to his knees, dropping his wine glass.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "His pupils lose focus as he stares blankly at the floor, muttering in despair.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "完了……徹底完了……",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the shoulder of the ruined villain on the floor, the protagonist towers with majestic calm.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "投機作惡，必遭天塹。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A massive golden market clock strikes precisely 09:30:00 as a deep chime echoes across the grand hall.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The stock ticker board flashes red to green as the indefinite suspension label dissolves into RESUMPTION.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "股票正式復牌了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A sudden manic glint returns to the villain's bloodshot eyes as he lunges up from the floor.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "復牌了！我還有千億空單！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "He laughs crazily like a deranged gambler clinging to his last chip.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "只要砸穿跌停，我依然贏！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist smiles coldly, raising one hand toward the ceiling display.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "你以為站在你對面的只有我？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "The trading system screen explodes with a golden flash as an unprecedented institutional buy order of ONE TRILLION enters the order book.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Freeze frame on the protagonist standing proud against the blazing golden glow of the national fund order. Tension peaks at maximum.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "國家平準基金，進場誅滅！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

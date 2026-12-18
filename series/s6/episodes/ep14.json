@@ -1,0 +1,442 @@
+{
+  "ep": 14,
+  "title": "全網圍剿，瘋子才敢逆向做空",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A grim wooden door stained with dripping red paint, dozens of joss paper money scattered on the floor outside, harsh hallway light cast on the chaos.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全網熱搜第一，陸羽滾出股市！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A smartphone screen buzzing relentlessly with thousands of toxic hate comments, aggressive red notification badges exploding.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "數百萬散戶瘋狂圍剿陸羽！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A calm young man sitting steadily behind a simple wooden desk, quietly pouring hot tea into a cup amid computer screen glow.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "喧囂越大，摔得越慘。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A sharp professional woman bursting through the door panting, high heels clicking, clutching a financial tablet with distress.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全網都在罵你是金融漢奸！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Her eyes wide with anxiety and sweat on her brow, urgent breathing visible as she looks down pleadingly.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "快平倉避險，別硬抗了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A seated serene man sipping tea on the left, an agitated woman leaning over the desk on the right, contrasting tension.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "你相信數據，還是相信噪音？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "She points desperately at her tablet screen showing a soaring green stock chart touching maximum daily limit.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "可是金陵藥業已經漲停了！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A subtle cold smirk appearing at the corner of his lips, sharp dark eyes showing unshakable predatory focus.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "漲停，只是給散戶的誘餌。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_left",
+      "visual": "Looking past her shoulder, the man points his finger at a holographic radar interface highlighting fatal pharmaceutical discrepancies in red.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "看這裡，臨床數據徹底造假。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Her pupils dilate in extreme shock, gasping as her lips tremble while reading the concealed lab reports on monitor.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這……這是特大暴雷點！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Cold steely eyes staring directly forward, chilling confidence radiating from his tranquil face.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "泡沫越大，收割才越乾脆。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A fawning young sycophant bowing low on the left pouring vintage champagne, an arrogant older mogul puffing a cigar on the right.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總英明！那小子被罵成狗了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The middle-aged mogul laughing hysterically, thick smoke billowing from his mouth, diamond ring flashing on his hand.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "一隻臭蟲，也敢跟我搶肉吃？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The mogul slamming his golden lighter onto the mahogany desk, roaring orders at his trading assistants.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "再加五千萬，給我封死漲停！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The flatterer grinning ear to ear, holding up a broadcasting smartphone connected to top financial livestream.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總，全網直播連線好了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The mogul facing the camera lens directly with arrogant smirk, adjusting his silk tie with disdainful dominance.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽那跳樑小丑，今天必爆倉！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The mogul raising his champagne glass toward the multi-monitor wall, boasting openly to hundreds of thousands online viewers.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這就是逆大勢而為的下場！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "She watches the livestream broadcast on a small TV screen, teeth clenched in indignation at the mogul's vicious mockery.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪在百萬人面前羞辱你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of his calm, icy eyes reflecting the digital clock ticking down to the final second of trading hour.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "讓他笑，這是他最後的狂歡。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "He firmly places down the empty teacup, hand poised hovering over the heavy mechanical keyboard enter key.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "倒數結束，黑天鵝來了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The mogul mid-laugh on camera, holding a cigar high in triumphant glory, screaming at the screen.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "在股市裡，老子就是天——",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The massive broadcast monitor behind them suddenly cuts to jarring red emergency banners with screeching alarm chime.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "突發！藥監局通報核心藥造假！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The mogul's cigar slips from open mouth falling onto his silk trousers, his boastful smile freezing instantly into sheer horror.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這……這特麼怎麼可能？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A chilling gaze like a sharp blade slicing through screen glare, pressing the final short-sell execution button with resolute force, freeze frame.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪，準備好爆倉了嗎？",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

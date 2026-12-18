@@ -1,0 +1,442 @@
+{
+  "ep": 11,
+  "title": "地下暗殺，千萬身價的追殺令",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A steel pipe smashes into the frame shattering a cafe glass divider with sparks flying. He spots the danger and reacts instantly.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "小心！快退後！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "She stumbles backward in panic, her eyes wide with shock as menacing shadows encircle her under flickering streetlights.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "他們是誰派來的？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "He stands protectively in front of her on the left while eight masked thugs armed with iron pipes close in from the right.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "八名暴徒封死所有退路！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His pupils contract with sharp coldness, analytical red and green market curves faintly reflecting across his calm eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪，果然狗急跳牆。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A heavy metal pipe cuts down through the chilly air targeting his shoulder with brutal force.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "He pulls her tightly behind him with his left arm while dodging the swing sideways, the pipe splintering a wooden table in half.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "抓緊我，別放手！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s07",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Her face is pale with breath trembling, staring in disbelief at his flawless dodging rhythm and superhuman composure.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你怎麼能提前預判？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "He grips the attacker's wrist with explosive strength and executes a swift front kick that sends the lead thug flying backwards.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "因為他的走位全是死穴！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The thug crashes onto the asphalt and his glowing phone drops to the ground, displaying an ongoing call with Tianhao Capital.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "暴徒通話赫然連接著陳天豪！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "Flashing red and blue police beacon lights flood the dark street corners as shrill sirens tear through the night.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "警車！警察來了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He calmly stoops down and picks up the dropped phone, pressing it directly against his ear with cold disdain.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我出發前就已經報警了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His face twists in savage fury through the dim cigar smoke as he hears police sirens blasting from his receiver.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！你竟敢陰我？！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He smirks coldly into the receiver under streetlights, completely immune to the villain's empty threats.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "豪哥，買凶殺人可是重罪。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Uniformed police officers storm the courtyard pinning the masked thugs to the wet ground as handcuffs click rapidly.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Her gaze shifts from the arrested thugs toward the young man, eyes brimming with deep reverence and fascination.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你到底還有多少算計？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "He pulls out the crisp ten-million-dollar check from his coat pocket and turns his resolute gaze toward the skyscraper skyline.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這只是收回利息的第一步。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Inside his sparse rental room, he writes 'Buffett Capital' onto a large whiteboard with bold, razor-sharp strokes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "今晚，小巴資產正式成立！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "She firmly places a signed partnership contract onto the wooden desk, nodding with resolute professional ambition.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "我蘇晴，以合夥人身分加入！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He slaps the ten-million check flat against the contract table, the golden figures gleaming under fluorescent light.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "一千萬啟動金，足夠吞併他。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "He shatters an expensive porcelain cup against the floor in blind rage, liquid and porcelain shards spraying across Persian rugs.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "廢物！八個人都弄不死他？！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His face darkens with sinister malice as his bloodshot eyes narrow like a venomous snake preparing to strike.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "那就動用張偉那條暗棋！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He stares out the window into the boundless night city, his posture firm like an unyielding mountain.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪，洗乾淨脖子等著。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "He dials a secret phone number, clutching the leather armchair armrest tightly until his knuckles turn white.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "復仇毒計已暗中鎖定陸羽！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "Outside the cafe, police flashers illuminate the shattered window, foreboding an even fiercer storm approaching.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He sneers brutally into the speakerphone against the dim backdrop, a venomous smile frozen on his face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，遊戲才剛開始！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

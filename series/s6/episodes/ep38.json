@@ -1,0 +1,459 @@
+{
+  "ep": 38,
+  "title": "天量地天板，空頭爆倉火葬場",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man's bloodshot eyes widen in absolute horror as violent flashing red emergency alerts reflect across his sweating face in a darkened trading room.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "警告！八十億保證金消耗殆盡！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A computerized terminal screen flashing a giant crimson dialogue box with an urgent liquidation countdown ticking downward.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "即將實施強制穿倉清算！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A man aggressively pounds the mechanical keyboard with both fists, veins throbbing violently along his neck.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不可能！給我立刻平倉！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "A young man slumps helplessly against the leather sofa, his jaw trembling as tears of pure panic stream down his cheeks.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總……跌停板開了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A giant wall-mounted trading monitor displays a vertical ninety-degree candlestick rocketing straight upward from the bottom floor.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "天量巨資進場，直線拔蔥！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A calm man in a modest room gazes serenely at a laptop screen, his dark eyes glowing with calculated precision under pale daylight.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "深淵到底，該由多頭接管了。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A woman stands behind a seated man, holding a financial report and staring at the computer with awestruck eyes.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "百億資金瞬間封死漲停！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man lifts a ceramic teacup calmly taking a sip, displaying supreme confidence and disdain for his opponents.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "地天板，空頭的火葬場。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man rips open his necktie frantically, sweat soaking through his luxury shirt collar as he screams at the screen.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "買入！不計成本買入平倉！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The monitor shows an error notification repeating endlessly: order queued, zero sellers available at the ceiling price.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "千萬手封單，無一股賣出！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man crawls desperately on the carpet clutching the trousers of his furious boss, sobbing hysterically.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總，我們被關在裡面了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A ferocious man violently kicks the sniveling man away, his face twisted in psychotic denial.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "滾開！老子有的是錢！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "View looking over a man's trembling shoulder at the floating loss ticker escalating exponentially into the billions.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "浮動虧損每秒暴增三千萬！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man grips his own hair with frantic fingers, pulling his scalp as his pupils quiver in sheer madness.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "八十億……我的八十億！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sharp profile of a man staring ahead with unyielding justice and icy resolve in his expression.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "以國之大勢，誅投機惡徒。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A woman looks up from a digital tablet, gasping slightly at the incoming regulatory announcements.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "外資券商開始強平其餘資產！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man smiles faintly with razor-sharp coldness, folding his arms in victory.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "無人接盤，他只能原地爆倉。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A desk phone blares violently on speaker mode, accompanied by an aggressive English voice shouting overseas demands.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "陳天豪！立即追加三十億！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "A pale man drops the telephone receiver, sliding down against the mahogany desk in absolute ruin.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "海外券商啟動無限追索！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A man smashes a keyboard against the monitor frame, plastic keys shattering into pieces across the desk.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "把股票賣給我！快賣給我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The stock market chart remains locked rigidly at the upper ceiling line with zero trading volume, merciless and stationary.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "死寂封板，天羅地網！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man clutches his chest gasping for breath, his face turning an ashen gray as his heart fails under massive stress.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我不會輸……我不可能輸！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man coughs violently, spewing a mouthful of bright crimson blood straight onto the glowing trading display.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "平倉！快平倉啊！",
+          "emo": "sad"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "Fresh red blood drips slowly down the glass screen, smearing across the frozen horizontal price chart.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "為什麼一股都買不到？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "A man convulses and collapses toward the floor, clutching the desk edge in despair, staring with unblinking, hollow eyes.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "百億空頭，正式穿倉暴斃！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

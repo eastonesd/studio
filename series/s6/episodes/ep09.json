@@ -1,0 +1,416 @@
+{
+  "ep": 9,
+  "title": "政策東風起，冷門化神龍",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A desperate man kneels on the floor, clinging tightly to the protagonist's trousers with tears streaming down his face, while the protagonist stands tall and indifferent.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "羽哥救我！高利貸要砍死我！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist looks down coldly, his eyes sharp and devoid of pity, standing under bright ceiling lights.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "自己選的路，跪著也得走完。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The desperate man is kicked away, rolling sideways across the polished marble floor in total disarray.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The panicked man clutches his disheveled hair, staring at the stock ticker screen in complete agony.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跌停了！又跌停了！全完了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the protagonist's shoulder, a massive electronic monitor displays huge red sell walls locking the biotech stock at limit down.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "An elegant businesswoman in a sharp tailored suit walks inside holding a tablet, her expression solemn.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪的底牌徹底崩盤了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist turns slightly, calm and composed, watching the trading system with absolute precision.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "多行不義，這才剛剛開始。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man on the floor points a trembling finger forward, his face twisted in venomous accusation.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "是你！是你設局害我的！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist stares back with a chilly smirk, cutting through the accusation with icy indifference.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "貪婪的是你，怪得了誰？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Two stern security guards drag the screaming man backwards out of the luxurious VIP suite doors.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥不會放過你的！放開我！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The businesswoman steps closer to the desk, her brow slightly furrowed as she glances at the dormant hydropower stock chart.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "但青峰水電至今毫無動靜。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist checks his classic wristwatch, the hands clicking precisely to nine-thirty sharp.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "看時間，起風了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A glaring crimson breaking news alert suddenly flashes across all large television monitors on the wall simultaneously.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "突發！國家清潔能源戰略發布！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The businesswoman's eyes widen in sheer disbelief as she reads the policy details on the screen.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "世紀級政策扶持！青峰是龍頭！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Reflected in the protagonist's calm eyes, the trading terminal flashes green to dazzling gold orders.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_left",
+      "visual": "Looking past the woman's shoulder, massive institutional buy orders flood the order book in milliseconds.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "八十萬手大單瞬間封死！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The hydropower stock candlestick rockets in a straight vertical line into a limit-up ceiling, glowing intensely.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "潛龍出海，一飛沖天。",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Rapid montage of closing bell chimes, trading screens flashing limit up across three consecutive trading sessions.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "連續三個一字板！市值翻倍！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A fast macro zoom onto the protagonist's account balance soaring past 5,200,000 in bold green digits.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The businesswoman's fingers tremble slightly, the documents in her hand almost slipping as she stares at the asset line.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "三天五百萬……你做到了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The protagonist calmly snaps his laptop shut with an authoritative click, buttoning his sleek blazer as he rises.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "該去找陳天豪兌現千萬賭約了。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The businesswoman strides forward rapidly on high heels, her eyes fixed intently on the protagonist's back.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你到底是何方神聖？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist turns halfway around, his face framed in dramatic sunlight, exuding unshakeable dominance.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我是重寫市場規則的人。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The businesswoman freezes in place, completely overwhelmed by awe as the frame dramatically locks on her breathless expression.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "連發改委發布時間都能算準？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "ep": 12,
+  "title": "內鬼潛入，張偉的復仇毒計",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A ruthless wealthy boss in a tailored suit steps his leather shoe firmly on a beaten, bleeding young man pinned to the carpeted floor.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "想活命？去把陸羽底牌偷來！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Bruised and trembling violently on the floor, the young man cries in terror with blood dripping down his forehead.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥饒命！我一定辦到！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "The cruel boss exhales a thick puff of cigar smoke, his eyes narrowing menacingly with cold murderous intent.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "敢耍花招，就剁碎你餵魚。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The battered man nods frantically against the carpet, his eyes shifting from sheer terror to vengeful hatred.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "絕不敢！我恨死陸羽了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Inside a modest, dim rental office, a calm young man sits before multiple trading monitors while a sharp professional woman stands beside him.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "聽到了嗎？魚兒要進網了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The door swings open, revealing the battered man kneeling pathetically in the corridor clutching his bruised ribs.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽！求你收留我一晚！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Tears and grime cover his face as he desperately bows his head down toward the threshold.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳天豪要殺我，無路可走了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The professional woman crosses her arms, glaring down with cold skepticism and sharp vigilance.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你背叛過陸羽，還敢來？",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The battered man clings to the door frame pleading desperately while the sharp woman blocks his path rigidly.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我真的知錯了！求求你們！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young trader turns around slowly, his expression profound and unreadable with a faint glint in his calm eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "讓他進來吧。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman looks over her shoulder at him in disbelief, eyes wide with urgency.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！這擺明是圈套！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The young man gives the woman a subtle, knowing glance that signals he has everything under complete control.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "同窗一場，怎能見死不救？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The bruised man wipes his tears and fakes a face of overwhelming gratitude, bowing profusely.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "謝謝陸羽！我這輩子感激你！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "As he lowers his head to enter, a sly, treacherous smirk flashes across his eyes in the shadows.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "蠢貨，你果然還是心軟了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The young trader points calmly toward the adjoining small side room without turning his head.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "你先去側臥洗漱休息。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The trader swiftly types a stock ticker code onto his open terminal, the words Jinling Pharma highlighted in bold luminous green.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "金陵藥業，全倉買入。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman leans in to view the monitor, whispering with deep astonishment and knitted brows.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這支股票明明基本面崩塌！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The trader puts on his coat deliberately, leaving the glowing trading terminal unlocked as he gestures toward the door.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "天機不可洩漏，出去透氣。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Peeking through the slit of the side bedroom door, the traitor watches the front door close with ravenous anticipation.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "他們走了……機會來了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The traitor sneaks on tiptoe toward the desk, eyes sparkling as he notices the glowing, active desktop.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "電腦居然連密碼都沒鎖？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Cold cyan screen glow reflects onto the traitor's ecstatic face as he stares at the massive buy order queue.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "全倉五千萬，就是這支代碼！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over his shaking shoulder, his smartphone snaps a crystal clear photo of the stock code and trade strategy on screen.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "天豪哥看到，我立大功了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Clutching his phone against his chest, the traitor sneers into the empty room with triumphant malice.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，你這次死定了！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Suddenly, a sharp metallic click rings out as the rusty front door handle begins turning slowly from outside.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "門外這聲音……是鑰匙？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up on the traitor's face; his pupils dilate in petrified shock as the lock clicks open, freezing in absolute dread.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "他們不是才剛離開嗎？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "ep": 55,
+  "title": "毒餌反噬，請君入甕的殺局",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A smug young man in a flashy suit holds up a crystal champagne glass, laughing arrogantly amidst glittering golden banquet lighting.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "今晚過後，陸羽徹底完了！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A black steel tactical firearm barrel enters the frame abruptly, pressing brutally against the man's lower jaw, forcing his chin upward.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "不許動，警察辦案！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man's eyes dilate in sheer horror, sweat pouring down his trembling cheeks as the champagne glass slips from his numb fingers.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "警官……你們是不是搞錯了？",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Tactical officers violently pin the struggling man face down onto a luxurious marble table, sending champagne towers crashing down into foam and shards.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "張偉，你涉嫌竊取商業機密！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "An older arrogant man freezes in place holding an expensive unlit cigar, his triumphant grin collapsing into utter bewilderment.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "商業機密？那數據是……",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A shattered tablet screen on the flooded floor flashes harsh crimson error codes reading FAKE DECRYPT KEY EXECUTED.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "數據校驗失敗，虛擬陷阱啟動。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The pinned man screams hysterically with his cheek mashed against the wet floor, veins popping across his neck in enraged realization.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽……你竟然給我假密鑰！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The older villain answers a buzzing golden smartphone, his jaw dropping in petrified terror as color drains completely from his face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "什麼？十萬億全被套死了？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "A sleek modern high-tech trading room illuminated by chilling blue screens displaying catastrophic plunge curves in international short positions.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "外資十萬億空單，全面淪陷。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A sharp professional woman on the left stares in disbelief at the calm young strategist sitting on the right watching the live order book.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你早就料到張偉會背叛？",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young master takes a slow sip of steaming green tea, his eyes steady, icy, and devoid of any doubt.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "貪婪的人，自己會咬碎毒餌。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman looks at the screen displaying mass liquidations across Wall Street, a fierce, excited smile forming on her lips.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "外資現在成了砧板上的魚。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young strategist sets down the porcelain cup with a sharp click, a ruthless aura radiating from his resolute gaze.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "借他們的刀，斷他們的根。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Back in the wrecked banquet hall, the older conspirator collapses onto his knees among scattered ice, pointing a shaking finger at empty air.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不……黑帝大人不會放過你！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "The trading room lights violently flicker and turn blood-red as an emergency override beacon begins spinning atop the server rack.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "警告，遭遇超限級強制連線。",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The massive main monitor cuts to pitch black, replaced by a terrifying metallic skull crest wrapped in interlocking silver chains.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "影子財閥最高元首，接入。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A heavily digitized, monstrously deep audio waveform pulses aggressively on the center screen, casting an ominous shadow over the young man.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "陸羽，你動了不該動的蛋糕。",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The female analyst covers her mouth in horror, her eyes wide as she recognizes the dark global financial symbol.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "那是黑帝……全球資本的主宰！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The crimson audio waveform spikes violently across the screen, emitting an overwhelming aura of global authority and lethal menace.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "三秒內撤單，否則人間蒸發。",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young hero slowly stands up tall, a cold, mocking smirk carving across his face as he stares directly into the camera lens.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "威脅我？你配嗎？",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The audio waveform on the huge monitor erupts into jagged distorted spikes, roaring with furious electronic resonance.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "無知螻蟻，你敢挑釁神明？！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The young man strides calmly toward the primary fiber optic isolation switch, placing his steady right hand onto the heavy red lever.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "記住，這裡是華夏。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His jaw sets with immovable national resolve, his eyes blazing with ferocious determination as his grip tightens.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "神來了，也得給我跪著！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "With a brutal pull, the mechanical breaker snaps down with a burst of electric sparks; the entire giant monitor instantly turns dead black.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "通訊中斷，信號已永久銷毀。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The lone hero stands straight like an unyielding spear against the dark reflective wall of dead screens, radiating sovereign majesty.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "下一場，決戰開始。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

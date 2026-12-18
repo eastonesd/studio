@@ -1,0 +1,441 @@
+{
+  "ep": 31,
+  "title": "百億牌照下的致命暗箭",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A professional woman bursts through the glass doors into the modern trading office, her face pale with shock and urgency.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，百億基金牌照被凍結了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A calm man in a sharp black suit sits behind a sleek desk, calmly looking up from multi-screen financial monitors.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "先別慌，募資目前多少了？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman rushes to the desk on the left, leaning forward as the man on the right remains completely steady.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "發行一小時，已經突破五十億！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of a trading dashboard rapidly flashing green as the subscriber counter skyrockets past fifty billion.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全國資金都在瘋搶小巴份額！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man sips his black coffee without a ripple of emotion, placing the ceramic cup down gently.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "預料之中，這只是剛開始。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman slams an urgent red-stamped regulatory document onto the marble tabletop, trembling with indignation.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "但資本委員會下達了封殺令！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A tight frame on the woman's tense expression, her eyes wide with deep anxiety.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "所有發行牌照被無限期凍結！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man narrows his sharp eyes slightly, fingers tapping rhythmic pulses against the mahogany desk.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "理由是什麼？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman clutches her hands tightly, pointing toward the official seal on the notice.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "涉嫌海外黑金與資金異常審查！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A subtle, icy smirk creeps onto the corner of the man's lips, cold and calculating.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "好一招行政壁壘閃電戰。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Over-the-shoulder framing showing the woman on the left gesturing urgently to the sitting man on the right.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "五十億在帳上，動彈不得！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman takes a heavy breath, sweating beneath the bright fluorescent studio lights.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "明天不能開盤，我們要賠百億！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The man stands up with immaculate posture, buttoning his suit jacket smoothly without any sign of panic.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪在看守所，沒這本事。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman blinks in realization, her eyebrows raising with sudden understanding.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你懷疑背後另有海外黑手？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The man walks toward the panoramic floor-to-ceiling glass window, looking out over the bustling financial district.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "是他背後的跨國資本巨鱷。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A tight close-up on the man's sharp profile against the towering city skyscrapers, radiating lethal confidence.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "審查委員會裡，有他們的內鬼。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman taps her tablet frantically, pulling up a newly modified roster of the regulatory board.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "主審官剛剛被暗中替換了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The tablet screen displays an aggressive red stamp of rejection over the fund license application form.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "突擊換人，全票否決發行資質！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man slowly turns back around, his eyes piercing through the tension with complete tactical mastery.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我早就料到他們會狗急跳牆。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman stares at him in sheer astonishment, desperate for his next counter-move.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你難道早有應對方案？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "The man draws a sleek metallic encrypted drive from his breast pocket and tosses it onto the glass table.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這是我備好的絕密底牌。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A terrifyingly resolute expression settles on the man's face, his eyes flashing with predatory menace.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "敢卡我牌照，我就端了他們的底！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "The heavy office door is suddenly kicked open as shredded pieces of the regulatory file scatter violently across the room.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "審批文件被當場撕成碎片！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A torn sheet of paper flutters down in front of the lens, stamped with an ominous skull emblem in dark gold wax.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "想拿牌照，先問海外黑金同意嗎！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

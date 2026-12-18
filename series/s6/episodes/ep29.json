@@ -1,0 +1,462 @@
+{
+  "ep": 29,
+  "title": "穿倉屠殺，外資棄子與走狗下場",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A furious man smashes a keyboard violently onto the desk, his eyes bloodshot and veins bulging on his forehead under cold blue terminal light.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "快給老子買入平倉啊！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man stares in horror at the shattered monitor where the red limit-up line is glued to the ceiling with zero sell orders.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "一股賣單都沒有……怎麼可能！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A phone on the desk rings furiously, displaying a red emergency alert notification from foreign hedge fund headquarters.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "海外總部強制切割，帳戶穿倉！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "He grabs the phone, trembling violently as cold sweat drips from his chin onto his tailored collar.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你們不能拋棄我！這百億巨債……",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Another man wearing a rumpled suit frantically stuffs bundles of cash and gold bars into a leather duffel bag near the safe.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "完了，全完了，得趕快跑！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The furious man suddenly appears behind the thief, his face twisted in psychotic rage as he sees the open safe.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "張偉！你想捲老子的錢跑路？",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He freezes in terror, clutching the duffel bag tightly against his chest, pupils shrinking in fear.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳少……這是我的薪水分紅啊！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "He kicks the duffel bag away and grabs the subordinate by his collar, dragging him off his feet with savage fury.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "吃老子的狗，也敢背叛我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Cornered and desperate, his face twists from terror into venomous resentment, spittle flying as he snarls back.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你狂妄自大輸光一切，活該！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The furious leader punches the treacherous subordinate brutally in the nose, sending blood spraying across the glass desk.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "老子死也要拉你這條狗墊背！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "Covered in blood, the battered man crawls across broken glass, sobbing pathetically in agony.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "別打了……是陸羽！都是陸羽幹的！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Hearing the name, his pupils dilate into wild madness, breathing like an enraged dying beast.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽……小巴資產……！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A sharp businesswoman holding an iPad stands bathed in bright morning sunlight, reviewing dazzling financial charts.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "連續五個一字漲停，不可思議！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A calm young man sips his coffee calmly, his eyes profound, serene, and confident with total mastery over the game.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "國之重器出世，趨勢不可阻擋。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman shows the glowing tablet screen to him, her fingers shaking with genuine awe.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "小巴資產總淨值……突破十億了！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s16",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He gazes at the golden number十億 on the screen, a faint composed smile emerging on his stoic face.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這只是第一步，大行情才剛開局。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "She glances at the headlines on her phone, shock turning into utter disdain for their ruined opponents.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪穿倉百億，已成外資棄子！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "His gaze turns sharp and chillingly indifferent, seeing through the inevitable fate of greedy parasites.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "多行不義，這是他應得的下場。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Suddenly her phone rings frantically with an emergency call from security, her expression hardening in sudden dread.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "什麼？陳天豪拿著刀闖上來了？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "He rips open a drawer, revealing a glittering survival dagger, his bloodshot eyes completely insane with bloodlust.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "想踩著我封神？老子先宰了你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "He drags the battered, bleeding subordinate by his hair like a broken ragdoll toward the corridor leading to the top terrace.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "給我走！去給陸羽那雜種帶路！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "He sets his coffee cup down steadily without a hint of fear, standing tall with overpowering aura.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "喪家之犬狂吠，也敢妄動生死。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "She rushes forward trying to restrain him by the arm, worried for his safety.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽別去！他已經徹底瘋了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "He gently removes her hand, step by step walking forward toward the terrace stairs with unwavering icy resolve.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這場世紀博弈，該由我親手終結。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Under torrential gale winds at the terrace railing, the madman presses a gleaming knife against the weeping man's throat, roaring into the camera.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，滾出來跟我同歸於盡！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

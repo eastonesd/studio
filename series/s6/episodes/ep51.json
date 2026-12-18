@@ -1,0 +1,460 @@
+{
+  "ep": 51,
+  "title": "神級警報，終極巨鱷破界來襲",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A poised young man extends his hand toward a golden trophy on a podium, when blinding crimson emergency strobes suddenly wash over his face.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "突發！全域滅世級警報啟動！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "His hand halts mid-air as glowing futuristic virtual warning signals flicker in his widening pupils.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "系統……竟然亮紅燈了？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "An elegant woman holding a champagne flute turns sharply toward the giant LED wall in terror, the glass trembling in her grip.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，看大螢幕！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "The lavish banquet hall plunges into darkness except for cascading scarlet warning banners flashing across towering panoramic displays, guests panicking.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "三千億市值瞬息歸零預警！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of his intense eyes reflecting tumbling red stock charts and crashing code lines.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "巴菲特核心算法在崩潰？",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "He stands rigid amid chaos, glaring up at the flickering main screen as static noise distorts the audio systems.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全球十萬億海外游資異動！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "She rushes to his side with an encrypted tablet, pointing at rapid capital flight charts with a pale face.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "有人動用海外主權豁免權！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "His jaw tightens, suppressing astonishment into ice-cold analytical composure.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪他們不是終身監禁？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "Looking past his shoulder, the giant screen abruptly overrides with a classified black document stamped in blood-red 'EXTRADITED'.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "黑石幕後超級財閥出手了！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A smug, opportunistic young man appears on the jumbo screen in an elite trading suit, laughing hysterically at the camera.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，沒想到老子能出來吧！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He tilts his chin up slightly, staring at the screen with absolute disdain and calm contempt.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "手下敗將，也敢叫囂？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "On screen, the arrogant man leans forward menacingly, slamming his fist on an ultra-modern multi-screen trading desk.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我們現在背後是真正的主宰！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Her eyes widen in horror as digits on her tablet plummet vertically like a cliff dive.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "離岸匯率斷崖式暴跌！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His sharp gaze pierces forward, realizing the catastrophic scale of the geopolitical financial strike.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "想做空整個國家資產？",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Heavy footsteps echo through the venue sound system as a shadowy, imposing silhouette steps into the video feed on the giant screen.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "終極狂徒獲特赦化身死神！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A ruthless, middle-aged tycoon steps into the light on screen, his face twisted in vicious, vengeful mockery.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，游戲現在才剛開始。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "He stands tall and unyielding under the oppressive red emergency lights, facing the towering video projection.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "再來幾次，你依舊是輸家。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The tyrannical villain bursts into manic laughter, gesturing to vast walls of trading monitors behind him.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "三千億在十萬億面前算什麼！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "She desperately types bypass codes on her device, but an 'ACCESS DENIED' screen flashes aggressively.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "外匯護城河指令全失效了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Golden holographic system runic matrices clash violently with invading red parasitic virus graphics in front of his forehead.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "神級爭霸賽強行解鎖！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "His knuckles turn white as he clenches his fist, eyes burning with relentless battle resolve.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "啟動小巴全資產熔斷程序！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The villain raises his hand and snaps his fingers coldly, unleashing a wall of overwhelming automated short-sell barrages.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "十萬億空單，直接碾碎你！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Ceiling spotlights burst into sparks; blood-red price collapse numbers rain down across all monitors like a digital blizzard.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "滅國級金融海嘯全面登陸！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "He steps forward into the storm of falling glass and alarms, pointing directly at the villain on the mega-screen.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "東方國門，輪不到你放肆！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The giant screen freezes on the villain's psychotic, blood-chilling sneer as massive targeting reticles lock onto national reserves.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這次要東方國庫為我陪葬！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

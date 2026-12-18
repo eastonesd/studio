@@ -1,0 +1,440 @@
+{
+  "ep": 40,
+  "title": "登頂百億，資本新帝國誕生",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Dozens of camera flashes reflect in a confident man's calm eyes, luxurious interior backdrop with sharp lighting.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "本國最年輕的百億股神誕生！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A middle-aged man with messy hair and handcuffs on his wrists glaring down in utter fury, veins bulging on his forehead.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！你設局陷害我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "A bruised and bloody young man trembling on the ground in silver handcuffs, crying desperately toward police officers.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我只是打工的！饒了我！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A composed young man in a sharp tailored suit looking down coldly with arms crossed, unaffected by the chaos.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "惡意做空市場，進去好好反省。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Police officers dragging the furious handcuffed tycoon away toward the shattered glass exit.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "海外巨頭絕對不會放過你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A sharp businesswoman in a navy blazer standing beside the calm male protagonist, holding a digital tablet with glowing charts.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "清算完畢，獲利近百億！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist glancing at the trading terminal screen showing green profit figures surging exponentially.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "全部轉入小巴資產底層帳戶。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The professional woman looking up from her tablet in awe, her eyes shining with admiration.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "基金總規模突破五百億了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "Massive outdoor LED screens along the bustling financial street flashing bold headlines with the protagonist's portrait.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "國際金融界尊稱他為東方小巴菲特。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "Grand crystal chandeliers illuminating an opulent banquet hall filled with high-society elites in black-tie attire.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "今夜，金鼎晚宴為他一人而開。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The protagonist walking gracefully across the red carpet holding a glass of vintage champagne.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "感謝各位對小巴資產的信任。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The elegant woman smiling warmly with an evening dress, raising her champagne glass toward him.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "敬新的資本帝國締造者。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Clinking champagne flutes under golden lighting, smiles exchanged amidst the celebratory background clatter.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這才只是剛開始。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "A white-gloved waiter approaches from behind, offering a sleek silver tray carrying a matte black envelope.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這是哪裡送來的急件？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist narrows his eyes, focusing sharply on the mysterious gold-embossed skull crest on the wax seal.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "黑石集團的最高密印。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman slicing open the black envelope with a thin silver letter opener, her brows furrowing intensely.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "華爾街總部直接寄出的信？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Her eyes widen in shock as she reads the bold crimson Latin typography on the heavy black paper.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "天啊……這根本不是祝賀信！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist remains unbothered, calmly setting down his champagne glass on the marble high table.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "上面寫了什麼？念。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The woman clutching the trembling letter paper with both hands, voice shaking as she speaks.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "華爾街做空教父對你下達……",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Her pale face under dramatic key lighting, eyes trembling with dread.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全球金融獵殺令！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A subtle, razor-sharp smirk forming on the protagonist's lips, eyes burning with icy battle-readiness.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三千億離岸資本，終於來了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman turns sharply toward the entrance as heavy, hurried footsteps echo loudly outside the hallway.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "門口有大批黑衣人闖進來了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "The heavy carved mahogany double doors of the grand hall bursting open with a violent thud, casting long shadows across the red carpet.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "獵殺風暴，已然破門而入！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of the protagonist's pitch-black eyes, utterly unyielding as the shadows close in, screen freezes on his fearless gaze.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "想獵殺我？看誰先死。",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

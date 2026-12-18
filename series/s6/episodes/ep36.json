@@ -1,0 +1,454 @@
+{
+  "ep": 36,
+  "title": "誘敵深入，假意潰敗的迷局",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A man bursts through the double doors clutching a glowing smartphone, his face wild with manic excitement under harsh fluorescent lighting.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跌停了！陸羽防線全線崩潰！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A wealthy man sharply looks up from behind an opulent leather desk, eyes narrowing with ravenous predatory focus.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "什麼？那十億托單呢？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_right",
+      "visual": "A flattering man shoves the smartphone screen directly before the seated tycoon, pointing at the flickering video playback.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "全撤了！他已經彈盡糧絕！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Tight shot of a cellphone screen replaying secretly recorded footage of a chaotic trading room, green waterfall chart plunging straight down.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "連過橋資金都被打穿了！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Cold blue light from three monitors reflects across an intensely composed face, motionless amidst digital chaos.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "撤掉下方所有買盤托單。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "An elegant woman leans over the computer desk with trembling hands, staring in sheer disbelief at the plunging candlestick lines.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "一旦撤單，股價會瞬間跌停！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The anxious woman grips the calm man's shoulder as terminal alert windows flash crimson across the dim apartment.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "十億過橋資金會被強平！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young strategist tilts his head with an icy, calculated smirk, eyes gleaming with razor-sharp cunning.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "不見棺材，陳天豪怎會上鉤？",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The young man calmly points toward the half-open door, gesturing toward a crack in the hallway shadow.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "把戲做足，讓他看個清楚。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A finger decisively taps the keyboard cancel key, wiping millions of buy orders instantly off the order book.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "全撤了，一分不留。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Through a narrow doorway gap in the dim hallway, a lurking man records video on his phone with malicious glee.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The young man suddenly slams both fists onto the desk, knocking over empty coffee cups in staged fury.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "資金鏈斷了！我們全完了！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Catching his subtle eye signal, the woman covers her face with her palms, feigning utter despair and weeping.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽……我們真的輸光了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The lurking spy sneers triumphantly in the hallway shadows, quickly ending the recording and slipping away.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，你也有今天！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The corrupt magnate watches the desperate video on the phone, his face contorting into an arrogant sneer of supreme victory.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "哈哈！這小子果然是個廢物！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The sycophant bends low over the desk pouring champagne into the tycoon's crystal glass with obsequious grinning.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總神算，陸羽徹底崩潰了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The tycoon drains the champagne in one gulp, slamming the glass down and glaring at the massive wall monitors.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "調動外資託管的全部八十億！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Giant financial displays dominate the luxury suite, showing the target stock pinned flat at the absolute bottom limit.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "直接開頂格十倍融券槓桿！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The sycophant's grin momentarily wavers into nervous hesitation at the sheer insanity of the leverage scale.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總，這可是外資最後底牌！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The tycoon grabs the assistant by the collar, eyes wide with manic bloodlust and overwhelming greed.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "跌停板上，神仙也翻不了盤！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The tycoon turns toward the high-speed trading terminal, hovering his quivering index finger over the red execution key.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我要讓陸羽永世不得翻身！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_right",
+      "visual": "Over the assistant's shoulder, the glowing interface reflects across the tycoon's sweat-sheened, grinning face.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "今日就是陸羽的忌日！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Macro shot of a trembling index finger smashing down the glowing red sell button with violent force.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "全倉融券賣出，給我砸死他！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The trading screen flashes a neon confirmation banner: 8 Billion Short Position Fully Executed and Locked.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "八十億融券賣單，全額成交！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "Freeze frame on the tycoon throwing his head back in euphoric delirium, completely unaware of the lethal trap closing behind him.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，你拿什麼跟我鬥！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

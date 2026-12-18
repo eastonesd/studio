@@ -1,0 +1,460 @@
+{
+  "ep": 50,
+  "title": "登頂神壇，全球金融新秩序",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A massive electronic billboard shows a portrait of the protagonist, surrounded by cheers and flashing golden banners of victory.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "東方股神登頂全球金融之巔！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The assistant stares at her digital tablet with eyes wide in excitement, glowing graphs illuminating her beaming smile.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "黑石破產清算，我們贏了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The protagonist calmly swirls red wine in a crystal glass under luxurious chandeliers, exuding supreme composure.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "投機狂徒，終食惡果。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The antagonist is handcuffed, disheveled with bloodshot eyes, roaring hysterically as fluorescent lights flicker overhead.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不可能！老子怎麼會坐牢！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "The coward kneels weeping in terror on the left, clinging to the right character's leg in desperate panic.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "天豪哥害我的！放過我！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The antagonist kicks viciously toward the floor, veins bulging along his neck with venomous hatred.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "沒用的廢物！給我閉嘴！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "A giant broadcast screen in the banquet displays the courtroom verdict gavel slamming down, casting cold blue light.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "跨國操縱成立，判處終身監禁！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist tilts his head slightly upward, eyes sharp and cold, exhaling deeply as burdens lift.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "前世的血仇，徹底清算了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman walks forward from the left, raising a champagne flute towards the man standing tall on the right.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "基金資產三千億，陸董。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man gently taps his glass against hers, a confident faint smile gracing his refined face.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這只是捍衛金融的起點。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Hundreds of elite investors and tycoons rise in unison, raising glasses toward the central dais bathed in golden light.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "恭迎陸先生加冕全球股神！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The woman on the left carefully presents an ornate golden trophy to the man standing poised on the right.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全球百大基金推舉你為領袖。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist rests his hand on the polished gold trophy, dignified and calm under the spotlights.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "承蒙諸位厚愛，愧不敢當。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Reflections of glitter and blinding flashes shimmer across the protagonist's nostalgic, piercing eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "從廉租屋到金融之巔……",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Confetti showers from high ceilings over cheering guests as the hall reaches a crescendo of celebration.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全場掌聲雷動，傳奇誕生！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist's pupils dilate suddenly, his hand trembling slightly as sound around him seems to mute.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "怎麼回事？心跳突然加快。",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman turns sharply, her celebratory smile replaced by furrowed brows and concern.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，你臉色怎麼這麼差？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist touches his temple, breathing heavily as faint golden data strings reflect in his retinas.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "沒事……只是有點眩暈。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A translucent futuristic holographic prompt flickers right in front of his eyes, vibrating with electric blue light.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "巴菲特投資系統自檢完畢。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The holographic numbers spin exponentially from billions to trillions, flashing an emerald green completion banner.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "恭喜宿主完成新手試煉！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The protagonist freezes amidst the frozen background crowd, stunned by the revelation.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "新手試煉？三千億只是新手？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The floating interface turns violently from blue to ominous crimson, displaying an eerie cosmic map of dark capital.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全球神級爭霸賽正式開啟！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman on the left grabs the man's arm on the right, stepping back in shock at the eerie glow in his eyes.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！你的瞳孔在變色！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist clenches his fists, cold sweat dripping, staring at an incoming ten-trillion threat warning.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "真正的幕後巨鱷要來了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The crimson interface flashes an apocalyptic skull emblem across the protagonist's determined gaze, freezing on high tension.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "神級爭霸賽開啟，死鬥開始！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

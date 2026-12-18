@@ -1,0 +1,458 @@
+{
+  "ep": 41,
+  "title": "華爾街戰帖，千億死局降臨",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A lavish banquet hall door violently bursts open as a man strides in, camera rapidly pushes forward with smoke and glaring backlights.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，你高興得太早了！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man holds a champagne flute mid-air, eyes narrowing sharply without flinching.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "手下敗將，還敢出來吠？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Two men in sharp suits enter side by side with arrogant smirks, flanking media reporters.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥保釋了！你等死吧！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A professional woman gasps in disbelief, stepping forward anxiously under banquet chandeliers.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你們怎麼可能被保釋？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "An antagonistic man pulls out a heavy black-and-gold envelope and flings it aggressively forward.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "華爾街黑石，接管全盤！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The black envelope lands hard on the glass table, toppling the champagne glass in slow motion.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "華爾街的狗腿子。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman snatches open the letter, her pupils dilating as she reads the financial figures.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "三千億離岸資金做空戰帖！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A snide sycophant sneers venomously, pointing an accusatory finger toward the camera.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "百億神話？明天就碾碎你！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist looks at the letter with cold indifference, completely unbothered.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三千億？剛好給我當養料。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The antagonist grins viciously, snapping his fingers toward the grand entrance.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "死鴨子嘴硬，看身後！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "A squad of stern-faced investigators in dark suits march through the reporters into the hall.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "金融監管局調查組突襲而至！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman steps protectively in front of the young man, raising her hands to block.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你們有什麼手續？住手！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The villain chuckles sinisterly, crossing his arms in sheer triumph.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "跨國內幕交易，抓現行！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A spiteful man shouts loudly to incite the circling journalists with their cameras.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "股神是假的！他是個老千！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Camera zooms on the protagonist standing firm as intense camera flashes flood his pale face.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "誰給你們的膽子栽贓我？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman clutches her tablet computer, pointing frantically at official audit screens.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "小巴資產所有帳目完全合規！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The antagonist steps forward, whispering venomously into the lead investigator's ear.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "直接上手銬，封他的帳戶！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A shiny pair of steel handcuffs enters the foreground frame, aiming straight at his wrists.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "冰冷手銬逼近，千夫所指！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Tears well up in her eyes as security guards restrain her from stepping forward.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！別衝動！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The petty man laughs hysterically, savoring the apparent downfall of his rival.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跪下求饒，豪哥賞你飯吃！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist tilts his head, a chilling smirk appearing at the corner of his lips.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "動我？你們承擔得起代價？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The villain's face contorts with impatient fury, roaring aggressively.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "死到臨頭還裝神弄鬼！銬上！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The steel handcuffs touch his suit cuffs. Lu Yu does not pull away, his eyes pitch black.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "倒數三秒。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Ultra tight shot on his piercing gaze, fearless confidence burning behind the cold reflection.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三、二……",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Freeze frame on his icy confident smile as camera flash explodes into pure blinding white.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "一。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

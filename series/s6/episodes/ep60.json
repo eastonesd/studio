@@ -1,0 +1,461 @@
+{
+  "ep": 60,
+  "title": "終極股神，以我之名重鑄盛世",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Golden light glimmers across the screen as three massive financial displays illuminate in the background. The man stands tall at the center podium, bathed in warm halo light, eyes calm yet infinitely powerful.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全球交易所巨幕同時點亮！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The man gently raises his hand toward the international press corps. Floating golden alphanumeric codes dissolve seamlessly into his chest.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "神級系統完全融入靈魂！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The elegant woman watches from the front row, eyes shining with tears of relief and profound admiration as applause thunders.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你終於站在了世界之巔。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A commanding close-up on the man's composed expression as he steps forward to the gold-plated microphone, commanding silence.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "資本掠奪的時代，今天終結。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man presses a button on the crystal podium, displaying a trillion-dollar portfolio on the gigantic backdrop screens behind him.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "小巴基金萬億利潤，全數捐出！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The woman gasps slightly, clutching the golden official documentation folder to her chest in overwhelming emotion.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全部……成立散戶守護基金？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man looks straight into the camera lens with absolute determination and unyielding moral authority.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "普通人再也不是資本的韭菜！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Dim and dreary room illuminated only by a flickering broadcast television. The disheveled man in prisoner cuffs clutches the screen wildly, eyes bloodshot and trembling in sheer madness.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "萬億財富……全送給底層人？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "On the left, the crazed prisoner scratches his own bloody face in hysteria; on the right, the younger companion curls on the cold floor weeping uncontrollably.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽封神了……我們全完了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up on the madman's distorted mouth foaming in despair as dark shadows engulf his sunken eyes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我才是股神！不——！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The younger prisoner bangs his forehead repeatedly against the tiled ground, tears and snot streaming down his bruised face.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "如果當初不背叛陸哥……",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The madman collapses backward into total darkness, his pupils dilating as guards' shadows overpower him completely.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "貪婪狂徒，終葬身無盡深淵！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Sweeping wide shot across the glittering grand banquet hall as global financial leaders and dignitaries stand up to deliver a standing ovation.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全球資本格局，徹底洗牌！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "On the left, the triumphant man descends the stage calmly; on the right, the radiant woman walks up to him holding a crystal laurel emblem.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全世界都在為你的名字歡呼。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man looks tenderly at the woman, completely indifferent to the flashing media lights surrounding them.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "虛名而已，守護才是真理。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "Sunset paints the sky gold. The two figures stand side by side on the terrace railing overlooking the thriving financial district below.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "接下來，你打算做什麼？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The man sips his coffee casually, gazing at the distant neon tickers displaying healthy, stable index growth.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "過最平凡的生活，陪最重要的人。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A gentle blush touches the woman's cheeks as a gentle evening breeze lifts a stray strand of hair.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "那……可不能把我落下。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "On the left, the man gently extends his hand; on the right, the woman laces her slender fingers securely with his.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "執子之手，自當共賞繁華。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "The camera pulls back to reveal a gigantic monument screen high above the avenue unveiling a bronze crest honoring fair markets.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "股神之名，重鑄盛世公平！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The golden badge on the man's lapel catches the final golden rays of the dusk sky, pristine and unstained by corruption.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "初心不改，方得始終。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Close-up on the woman's bright eyes reflecting the shimmering skyline and the man's peaceful profile.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這就是你守護的世界。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_right",
+      "visual": "From behind their shoulders, looking out over the magnificent golden metropolis bathed in twilight warmth and peaceful serenity.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "一代傳奇，永載金融史冊！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man turns halfway around toward the audience, his trench coat billowing lightly in the warm breeze.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "股市如人生，心正則道坦。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The ultimate close-up on the legendary man's face. He offers a serene, knowing smile directly to the viewer as the image freezes in cinematic golden light.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "戒貪戒恐，人人皆為股神。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

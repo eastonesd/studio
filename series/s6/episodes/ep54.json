@@ -1,0 +1,456 @@
+{
+  "ep": 54,
+  "title": "空城絕唱，直插外資離岸命門",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man pops a champagne bottle with wild ecstasy, golden liquid splashing under dazzling crystal chandeliers.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽那個廢物認輸逃跑了！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man eagerly claps his hands with an obsequious grin, holding a glowing tablet showing red plunge graphs.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥，大盤所有防線全垮了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man sneers with brutal arrogance, raising his champagne glass high towards the towering glass window.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "十萬億空頭，全軍壓境碾碎他！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A woman stares in horror at cascading green drop lines across high-tech monitors, eyes wide in disbelief.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，你為什麼撤掉托單？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A woman clutches the edge of the trading terminal with trembling knuckles, illuminated by grim red glare.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這樣國庫防線會被擊穿的！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man sits motionless in dim blue light, fingers poised calmly above a mechanical keyboard with razor-sharp gaze.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這叫開門揖盜。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A golden digital stream subtly reflects inside the man's pupils as multi-layered global charts rapidly reorder.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "貪婪，就是他們最好的絞索。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A hand hits an execute command on the terminal, unlocking encrypted high-level offshore clearing routes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "國庫資金聽令，直撲離岸母港。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man bursts out laughing hysterically, pointing mockingly at the gigantic live market ticker on the wall.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "大盤徹底跌穿三千點大關了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man sips his wine haughtily, sneering down at the sprawling city skyline through panoramic floor windows.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "今晚陸羽就算跳樓也賠不起！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man bows low with a fawning gesture, raising his glass toward his smug partner in crime.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "外資主子馬上要給我們分紅！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man's chilling smile sharpens as a countdown on screen hits zero, glowing crimson.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "時機已到，該收網了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Inside a small shadowy room, six screens simultaneously display London and New York commodity futures feeds.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "全面切斷倫敦離岸拆借窗口。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man slams his palm on the command desk, his eyes radiating an overwhelming aura of sovereign authority.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "抽乾外資所有的隔夜流動性！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A woman gasps as an offshore overnight interest rate curve shoots up vertically like a rocket.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "離岸拆借利率……突然飆升？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A woman stares at the flashing numbers reaching historical ceilings, clasping her chest in utter shock.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "暴漲十倍！他直插了外資命門！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man's smile freezes as an urgent yellow alert flashes across his tablet, showing a zero liquidity warning.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥……離岸資金池怎麼空了？",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man snatches the tablet furiously, spilling red wine across his immaculate tailored suit.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "慌什麼！外資底蘊深不可測！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man barks furiously into an encrypted earpiece, veins bulging violently on his forehead.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "通知海外財閥，再借三千億！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man leans back with a razor-thin sarcastic smirk, hovering over the final lock switch.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "一分錢，你們也別想借到。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man decisively strikes the red execution key, triggering global collateral freeze orders across all nodes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "給我在泥潭裡徹底窒息吧！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man's phone slips from his limp fingers and shatters on marble tiles, face dead white with terror.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "倫敦拒絕借款！通道斷了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man's arrogant eyes shrink into pinpricks of pure terror, sweat dripping along his jawline.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "怎麼可能……那可是十萬億啊！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "All high-definition projection walls across the banquet hall burst into screaming red alert windows with blaring sirens.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "空頭資金鏈……斷裂了？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Strobing crimson emergency lights wash over a man's frozen, horror-stricken face as financial catastrophe strikes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "離岸命脈被陸羽徹底抽乾了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

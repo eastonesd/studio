@@ -1,0 +1,411 @@
+{
+  "ep": 2,
+  "title": "反向操作，狂買被套垃圾股",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A arrogant man splashes hot coffee onto the floor right in front of another man's worn shoes, splattering dirt in a dim and messy room.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "三千塊只配買我喝剩的酒！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A calm young man stares down at the brown coffee stain on his shoes, expression icy and steady without any sign of fear.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The sneering man pulls out a high-end smartphone and brandishes the screen proudly, teeth showing in a triumphant smirk.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "老子跟豪哥買了天龍化工！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of a trading app screen glowing bright red with a nine percent daily surge and skyrocketing transaction volume.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The smug man laughs mockingly directly at the camera, tapping the phone screen with contemptuous confidence.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "今天就讓你見識什麼叫暴富！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The calm man raises his eyes, staring cold and sharp, his voice low and unwavering.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "泡沫吹得越大，摔得越慘。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The arrogant man frowns angrily, violently pointing his finger forward right into the camera lens.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "窮鬼裝什麼懂，你懂個屁！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A translucent blue digital HUD abruptly illuminates across the calm man's vision, casting a futuristic glow on his pupils.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "檢測到宿主極致理智情緒。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A holographic floating interface highlights in gold: Quest unlocked, Overcome panic, buy intrinsic value.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man stands tall in the gloomy room while glowing data lines converge onto his battered phone screen.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "新手任務，買入海天機械。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up of the cracked phone display showing a catastrophic candlestick chart dropping ninety percent into extreme oversold territory.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The arrogant man glances over at the broken phone screen, his eyes widening in comical disbelief before turning into hysterics.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你瘋了？竟然看這隻垃圾股！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The arrogant man shakes his car keys mockingly, snickering with utter contempt.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "這隻爛股馬上就要退市了！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The quiet man opens the trading order terminal, his thumb hovering resolutely over the buy button.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別人恐懼，正是貪婪之時。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The arrogant man crosses his arms and taunts aggressively, leaning closer with an ugly smirk.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "有本事把你僅剩三千全砸進去！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of a resolute thumb pressing firmly onto the glowing red All-In buy button on the phone screen.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A green system prompt pops up instantly across the screen: Order Fully Executed at limit price.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "買入委託已全部成交完畢。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The calm man puts his phone into his pocket and looks straight into the eyes of the mocking opponent.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三千塊，已經全倉買入。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The arrogant man claps his thighs and bursts into wild mocking laughter, tears almost coming out of his eyes.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你真的全買了退市爛股！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The arrogant man waves his hand dismissively as he walks toward the exit door, sneering over his shoulder.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "等著看你下週睡大街吃土！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "Sudden sharp red warning lights seem to flash metaphorically across the small rental room as an alarming electronic chime rings out.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The mobile screen lights up frantically as the composite market index plunges downward in a steep vertical green line.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A flashing emergency financial news banner pops up across the top of the phone screen in glaring bold letters.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "突發利空，市場全線崩跌！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up of the personal portfolio panel where the position shows an instantaneous unrealized loss of minus eight point five percent.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "帳戶浮虧百分之八點五！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Tight close-up of the calm man's face illuminated by the eerie emerald screen glow, eyes narrowing sharply as the frame freezes.",
+      "lines": [],
+      "key": true
+    }
+  ]
+}

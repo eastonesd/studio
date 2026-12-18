@@ -1,0 +1,479 @@
+{
+  "ep": 4,
+  "title": "莊家陳天豪，視人命如草芥",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A ruthless mob-boss style executive stomps downward viciously, cold sneer on his face, dramatic harsh lighting from above.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "輸了就跳樓？器官賣了再死！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Trembling young sycophant standing in the background, eyes wide in absolute horror, sweating profusely under fluorescent lights.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥饒命……這也太狠了。",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Arrogant villain throws a thick legal debt contract onto the marble floor, looking down with extreme contempt.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "簽了它，拿房子抵債。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Sharp, elegant female financial analyst steps forward into the hallway, eyes blazing with indignation, posture upright and firm.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪，你這是違法操縱！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "su_qing"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "The arrogant boss turns slowly, scanning the beautiful analyst with greasy, patronizing insolence.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "喲，美女分析師蘇晴？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Female analyst tightens her jaw, pointing an accusing finger forward, righteous fury radiating from her gaze.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你惡意拉高出貨，害慘散戶！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Villain steps inches closer into the camera frame, shadowy half-lit face twisted in predatory mockery.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "股市是弱肉強食，懂嗎？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Villain pokes violently at the empty air right in front of the female analyst's face, towering menacingly over her.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "敢擋我的財路，連妳一起辦！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Female analyst grits her teeth, hands clenching into fists at her sides, refusing to back down.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "監管機構絕不會放過你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The villain throws his head back laughing hysterically, arms outstretched as if owning the entire financial empire.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "在這一區，我就是監管！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The opportunistic sycophant immediately bows and nods eagerly behind the villain, flashing an obsequious grin.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥說得對！願賭服輸！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sycophant spots someone in the crowd, twisting his face into an ugly, spiteful sneer as he points an accusatory finger.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，你個窮鬼看什麼看！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A calm, sharp-eyed young man standing silently among the panicked crowd, deep shadows framing his stoic profile.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "資本狂妄，視人命如草芥。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of the protagonist's eyes, a mystical azure digital glint reflecting in his dark pupils.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "神級價值系統，自動掃描。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Futuristic red holographic warning text and ticking countdown hover ominously above the villain's head.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "天豪生物：泡沫破裂倒計時！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Protagonist's lips curl into a cold, discerning half-smile, completely seeing through the dangerous illusion.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "原來是個吹出來的死局。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Villain waves his hand impatiently toward the door, motioning bulky bodyguards to haul away the crushed victim.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "把不聽話的廢物扔出去！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Female analyst tries to rush forward to intervene, but two suited thugs cross their arms and block her path.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪，你給我站住！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Sycophant flickers an expensive lighter with both hands, reverently lighting the cigar for the villain.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥英明，跟著您穩賺！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Villain takes a deep puff of his cigar, blowing smoke directly into the air with triumphant swagger.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "老子的天豪生物，還要漲停！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Protagonist steps out of the shadowed crowd with calm authority, hands in his pockets, dominating the center frame.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "豪哥，好大的口氣。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Villain halts mid-step, cigar freezing in his hand, neck snapping back with sudden murderous fury.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "哪個不怕死的在犬吠？",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Female analyst widens her eyes in disbelief, catching sight of the ordinary-looking young man daring to speak up.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "那是……陸羽？別衝動！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sycophant's jaw drops, followed by furious, aggressive posturing as spittle flies from his cursing mouth.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "臭屌絲，你活得不耐煩了？",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Low-angle two-shot, protagonist stands unyielding like a mountain, confronting the towering financial tycoon face-to-face.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "你的天豪生物三天必爆雷！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s26",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Razor-sharp freeze frame on protagonist's piercing gaze, absolute confidence echoing in the stunned silence.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三天之內，股價腰斬！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

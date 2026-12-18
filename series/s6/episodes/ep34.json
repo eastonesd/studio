@@ -1,0 +1,439 @@
+{
+  "ep": 34,
+  "title": "極致理性，百億逆向收購",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A determined man slams a massive ten-figure cashier check onto the streaming desk facing the camera.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "想退款的今天全額到帳！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sharp look of absolute confidence directly into the webcam lens with glowing computer light reflection.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "敢留下的下週資產翻倍！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A woman stares in utter disbelief at the monitor displaying real-time live stream viewer counts skyrocketing.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "十億現金？你真瘋了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A composed man calmly authorizes the immediate escrow transfer on a trading keyboard.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "小巴基金，說到做到。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A sharp woman looks at the red live chat bar rapidly shifting from angry protests to hesitation and praise.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "退款潮真的被你壓住了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A calm, calculated smirk appears on the man's face as multi-screen stock tickers plummet into deep oversold territory.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "在別人恐懼時，我貪婪。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Golden system data reflections flare across the man's pupils as high-speed buy algorithmic commands prime.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "逆向貪婪權限，啟動。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A woman points to a violently falling clean energy candlestick chart hitting the daily limit-down floor.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "新能源核心股跌停了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The man strikes the execution key aggressively, triggering massive sweeping buy orders into the panic wall.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "地板價籌碼，通通吃下。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A nervous man holding a vibrating phone looks up in terror towards the VIP lounge suite.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥！擠兌潮止住了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "An arrogant man swirls expensive liquor in a crystal glass with an icy, contemptuous smile.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "虛張聲勢，他哪來的十億？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sweat trickles down the trembling man's temple as he presents an official verified bank settlement report.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "十億真金白銀全到帳了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The arrogant man's smug smile freezes, replaced by veins bulging across his clenched jaw.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "怕什麼！外資空頭給我砸！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A young trader monitors automated buy baskets consuming dozens of millions of panic-sold shares within seconds.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "底部籌碼，盡入我手。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sharp professional gasps as the cumulative purchase tally reaches the billions mark in rapid succession.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "十億資金，全部掃貨完畢！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A sharp, predatory gaze fixed on the candlestick charting rebound patterns forming an aggressive double bottom.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "接下來，就是絕地反殺。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A panicked man stumbles back as huge vertical green-to-red reversal spikes erupt on the gigantic wall monitor.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跌停板被暴力撬開了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A furious predator spills his drink, eyes widening in shock as billions of sell limit blocks vanish.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不可能！誰敢跟外資對做？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The assistant's hands shake uncontrollably as he reads the broker clearing ID tags flashing red across terminal.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "是陸羽！他在狂吞空頭單！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "The furious boss grabs his trembling assistant by the suit collar, hauling him forward violently.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "他哪來這麼多現金收購？！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The assistant stammers in terror, clutching his boss's choking hands as warning buzzers chime on terminal desks.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "再砸下去，我們會爆倉的！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A manic gleam in the villain's eyes as he hurls his glass into the wall, shattering it completely.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "廢物！給我加滿做空槓桿！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The enraged man punches the trading table, roaring frantically at the team of terrified floor brokers.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我就不信他還能撐得住！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Cold cinematic freeze frame on the calm man's sneer, bathed in the sharp neon glow of surging green buy volumes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "槓桿開越大，死得越慘。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

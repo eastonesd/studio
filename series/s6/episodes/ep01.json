@@ -1,0 +1,458 @@
+{
+  "ep": 1,
+  "title": "餓死重生，股神系統降臨",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A computer screen flashes violent crimson red with margin call alerts in a pitch-black room.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "穿倉爆倉，資產歸零！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man clutches his chest in agony, cold sweat dripping, veins bulging on his neck.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "內幕消息，全是騙局！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "In a filthy cramped room covered with empty instant noodle bowls, the man collapses heavily onto the floor.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "一代散戶，活活餓死！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man suddenly gasps for air, eyes snapping wide open in sheer shock and disorientation.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我……我還活著？",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "He sits up abruptly, looking down at his intact, healthy hands and the calendar hanging on the wall.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "五年前？我重生了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The flimsy wooden door shakes violently under heavy kicks from the outside.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "姓陸的，開門還錢！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "An arrogant young man kicks open the door and barges in with a vicious smirk.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "裝死就不用還錢了嗎？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The seated young man stares back with an icy, piercing gaze, slowly clenching his fists.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "張偉，果然是你。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "On the left, the intruder points an aggressive finger straight into the seated man's face on the right.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "欠豪哥的三萬，今天交出來！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A chill spreads across his face as memories of betrayal flash across his mind.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "那明明是你誘我買的假股。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The intruder sneers with utter contempt, tilting his chin upward mockingly.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "願賭服輸，蠢貨不配談被騙！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The arrogant man suddenly spots a worn leather wallet on the small desk and lunges for it.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "還藏著私房錢是吧！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young man leaps up from the bed, lunging forward with desperate fury.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "放下！那是我最後的飯錢！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "On the left, the young man is shoved backward hard against the wall by the intruder on the right.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "一個窮鬼也配吃飯？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He pulls out five crumpled bills from the wallet and tosses the empty leather case to the floor.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "才五百塊？打發叫花子呢！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young man presses his back against the peeling wall, jaw clenched so hard teeth crackle.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "張偉，做人別太絕。",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The intruder carelessly stuffs the cash into his jacket pocket and spits on the floor.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "剩餘兩萬九千五，三天湊齊！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The intruder turns toward the doorway, pausing to flash a menacing side-glance.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "否則豪哥卸了你雙腿！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "The doorway is slammed shut with a thunderous bang, leaving the room shaking in silence.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "尊嚴，被踐踏在污濁泥地。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The young man slides slowly down against the doorframe, head hanging low in deep shadow.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "還是這麼無力麼……",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His head snaps up, eyes suddenly blazing with unyielding determination and intense fire.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "不！我絕不再認命！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A golden digital glitch ripples across the air, reflecting in the young man's wide pupils.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "檢測到宿主極致求生意志。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Golden data streams and luminous stock candlestick charts expand dynamically around the rundown room.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "戒貪戒恐，洞悉萬物價值。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A holographic golden emblem emerges in front of his face, reading VALUE INVESTING.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "巴菲特股神系統，正式綁定！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young man's face is illuminated by golden light, a razor-sharp, dangerous smile curling on his lips. Freeze frame.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪、張偉，洗乾淨等著。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

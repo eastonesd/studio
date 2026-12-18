@@ -1,0 +1,458 @@
+{
+  "ep": 15,
+  "title": "黑天鵝突襲，五倍槓桿爆倉",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A middle-aged arrogant man spitting blood onto the illuminated trading monitor, his eyes bulging in madness under flashing red alerts.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "臨床造假？這不可能！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up of a stock chart showing a vertical straight drop to limit-down, with huge regulatory warning banners flashing in crimson.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "立刻給我拉回盤面！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A young panicked assistant clutching his hair in terror, trembling hands hovering over a keyboard illuminated by bloody red screens.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總！買盤全撤退了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The furious boss lunging forward and grabbing the young assistant by the collar, dragging him toward the glowing chaotic monitor.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我們的五倍槓桿呢！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Tears and cold sweat streaming down the young assistant's pale face as his voice cracks in overwhelming dread.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "槓桿線已經被直接穿透了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The boss staggering backward into an expensive leather chair, clutching his chest under harsh fluorescent office lights.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "五千萬……全完了？",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A professional elegant woman staring at her glowing laptop screen with wide eyes, completely astonished by the market collapse.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "藥監局通報……竟然是真的！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman turning swiftly toward a calm young man sitting peacefully by a cluttered desk in a dimly lit tiny apartment.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你到底怎麼提前知道的？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A calm, disciplined young man taking a slow sip from a simple ceramic cup, a faint knowing smile appearing on his lips.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "泡沫吹得越大，破得越快。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up of the laptop screen displaying an astronomical surge in put option values, with percentage gains reaching thousands.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "看跌期權，千倍利潤到手。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman leaning in to see the balance, gasping as rapid green numbers update the account balance to eight figures.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "帳戶突破四千萬了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the young man's shoulder as his slender hand calmly presses the mouse button, executing a massive profit lock-in.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "全部平倉，落袋為安。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman holding her phone showing massive social media updates, shifting rapidly from venomous abuse to worshipping praise.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全網都在向你道歉封神！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The young man staring out the cracked window into the distant skyline of the financial district with cold sharp eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這只是收回利息的第一步。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Multiple landline desk phones ringing violently at once, red lights blinking incessantly on the luxurious conference desk.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "券商風控部的催收電話！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The furious boss violently sweeping ceramic mugs and monitors off the glossy desk, glass shattering everywhere on the carpet.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不准接！統統給我拔掉！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The assistant timidly picking up one receiver, his face draining of all color upon hearing the cold voice on the other end.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "強制平倉……已被執行了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Close-up of the boss's bloodshot eyes filling with utter disbelief and creeping despair as his breath turns ragged.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "老子的三千萬本金……",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The defeated boss collapsing onto his knees on the glass-strewn floor, looking ruined amidst dark shadows in the room.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "連灰都不剩了？",
+          "emo": "sad"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "The assistant pointing trembling fingers toward the door as thunderous heavy bangs echo from outside the hallway.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總……門外好像有人！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The boss snapping his head up toward the entrance, absolute terror breaking through his bloodied, disheveled face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "黑金錢莊的人找來了？",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The assistant losing all strength in his knees, sliding down against the filing cabinet in utter paralysis.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "他們說不還錢就剁手！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The boss grinding his teeth, veins pulsing violently on his forehead, a twisted ferocious desperation taking over his features.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！都是陸羽害的！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "The grand VIP door shuddering violently under heavy kicks, door locks buckling as menacing shadows loom behind the frosted glass.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我做鬼也不會放過你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A freeze-frame on the boss's horrified face as the frosted glass door violently fractures into spiderweb cracks from a massive blow.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "黑金上門，豪賭者終入深淵！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

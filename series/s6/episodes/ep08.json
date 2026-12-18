@@ -1,0 +1,460 @@
+{
+  "ep": 8,
+  "title": "驚天黑天鵝，莊股大崩盤",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A young man staring at a flashing computer screen with dilated pupils, hyperventilating in sheer terror under harsh fluorescent light.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跌停了！百萬手巨單封死！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A panicked man furiously pounding on the mechanical keyboard, cold sweat pouring down his forehead.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "賣不出去！全卡死了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up of bloodshot eyes reflecting a massive plummeting red candle on the market graph, trembling violently.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我爸媽的養老金全完了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A calm young man seated quietly by a shabby desk, slowly taking a sip of hot tea, backlit by gentle morning window light.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "雪崩之時，沒有一片雪花無辜。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Close-up of a stoic face, showing complete composure and razor-sharp intellect.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "貪婪，終究要付出代價。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A ruthless tycoon in an expensive suit gripping his desk violently, facial muscles twitching in fury.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "誰在砸盤？給我查！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A computer monitor suddenly flashes a red regulatory emergency banner titled Official Investigation for Fraud.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "監管立案，天豪生物涉特大造假。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "An enraged tycoon picking up a heavy crystal decanter and hurling it right into the glowing trading terminal screen, glass shattering everywhere.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "怎麼可能！消息怎麼會洩漏！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A disheveled man crawling desperately across the floor on the left, grabbing the trousers of the furious executive on the right.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總！您拉一把啊！救我！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Low-angle shot of the sneering executive looking down with icy disgust.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "自己貪心，關我屁事！滾！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "The executive on the left kicks violently, sending the crawling man on the right skidding across the carpeted floor.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "噗——！我的錢啊！",
+          "emo": "sad"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "A fallen man clutching his chest, coughing a spray of blood onto the floor tiles, eyes rolling back as his body spasms.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "張偉急火攻心，當場吐血抽搐。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A sleek female analyst in high heels pushing open the peeling wooden door, looking utterly bewildered.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！天豪生物真的暴雷了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the young woman's shoulder, showing the young man sitting calmly by the desk, pouring another cup of tea.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "坐下喝茶，意料之中。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman stares intently with round, disbelieving eyes, her breath catching in her throat.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "幾百億的盤子，瞬間灰飛煙滅？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young man's piercing gaze turns forward, eyes shining with cold tactical dominance.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "假賬堆不出真正的商業帝國。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "An assistant hands a sealed brown dossier with trembling hands to the infuriated tycoon.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這是什麼東西？拿過來！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Aggressive hands tearing open the thick envelope, pulling out heavily detailed financial analysis sheets.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "舉報材料抄送件？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man's pupils contracting in absolute shock as he flips rapidly through pages stamped with secret audit logs.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "連海外洗錢帳戶都一清二楚？",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The tycoon grabs his own collar to breathe, staggering backwards against the mahogany wall.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "三天前就精準寄到證監會了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Veins bulging across the tycoon's forehead as he shrieks toward the ceiling in sheer paranoia.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "到底是誰在背後算計我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up of a silver lighter flicking open, its yellow flame catching a corner of draft notes with audit calculations.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "自作孽，不可活。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The young man on the left drops the burning paper into an ashtray, smiling faintly, while the elegant woman on the right watches in total awe.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這起黑天鵝……是你布的局？",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "Trembling fingers tracing down to the bottom line of the final page under a spotlight.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這落款……這混蛋是誰！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Tight macro shot on the bottom signature of the whistleblower letter reading: Sincerely, Stock God Buffett Jr., freeze frame on the dramatic ink.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "落款赫然寫著：股神小巴敬上！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

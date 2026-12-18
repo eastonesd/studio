@@ -1,0 +1,461 @@
+{
+  "ep": 5,
+  "title": "狂妄對賭，拿前途當籌碼",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A ruthless tycoon aggressively grabs a calm young man by the collar against luxurious trading room monitors, sneering with raw malice.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "一隻臭蟑螂，也敢對我指手畫腳？",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up on the young man's face, completely unshaken and ice-cold despite being held by the throat.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "天豪生物的雷，你壓不住。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Veins bulged on the ruthless tycoon's temples as his grip tightens, infuriated by the lack of fear.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不知死活的底層狗東西！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A sycophantic young man scrambles forward with an obsequious grin, bowing slightly toward the tycoon.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥息怒！這小子就是個送外賣的！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The flatterer points aggressively at the calm young man, trying to win the tycoon's favor by humiliating his peer.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，你還不跪下給豪哥磕頭？",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The calm young man casts a piercing, contemptuous side-glance toward the flatterer.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "賣友求榮的狗，也配叫喚？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The flatterer's face turns beet red in humiliated fury, clenching his fists and glaring.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你！豪哥，他分明看不起您！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The tycoon shoves the young man back slightly, cracking his knuckles with a cruel smirk.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "敢在老子地盤狂，你想怎麼死？",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A sharp, elegant female financial analyst steps forward between the men, trying to intervene.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳總，何必跟一個年輕人計較！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The female analyst urgently pulls the young man's sleeve, whispering with genuine anxiety.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "快走！陳天豪手眼通天，惹不得！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up on the young man's eyes, radiating terrifying certainty and supreme composure.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "手眼通天？不過是自掘墳墓。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The tycoon bursts into enraged, mocking laughter, stepping aggressively close.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你說老子會爆雷？憑什麼！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The young man stands upright, calmly projecting his voice across the hushed VIP trading hall.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "造假營收、大股東套現，三天必崩。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The analyst freezes, her eyes widening in disbelief at the precision of the insider financial terms.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "他怎麼會知道這些絕密數據？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The tycoon's pupils contract with a flicker of hidden panic, immediately masked by ferocious denial.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "胡說八道！老子的盤固若金湯！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the young man's shoulder focusing on the furious tycoon; the young man takes half a step forward.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "不敢認？不如跟我賭一場。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The tycoon scoffs with raw arrogance, looking down his nose as if hearing an absurd joke.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "跟我賭？你拿什麼當籌碼！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Intense close-up on the young man raising his hands calmly into the frame, steady as rock.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三天後不腰斬，我當場自斷雙手！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The flatterer gasps in utter shock, his jaw dropping at the lunatic bet.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "自斷雙手？這瘋子瘋透了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The female analyst pales, reaching out desperately to stop him.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽你瘋了嗎！這不可能贏！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young man stares directly at the tycoon without flinching, delivering his ruthless demand.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "若我贏了，我要你一千萬現金。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The tycoon's eyes flare with psychotic excitement and dominance, baring his teeth in a wild grin.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "好！老子今天就陪你玩命！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The tycoon snaps his fingers toward his bodyguards, tearing a blank check aggressively from a golden checkbook.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "拿筆來！老子親自簽給你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The tycoon brutally slams a ten-million-dollar check onto the glass table between them, leaning in with terrifying malice.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "三天後跌不到腰斬，老子廢了你！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Tense cliffhanger freeze frame on the young man's calm, fearless face with the check reflecting in his dark eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "準備好一千萬，陳天豪。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

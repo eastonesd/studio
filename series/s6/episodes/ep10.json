@@ -1,0 +1,458 @@
+{
+  "ep": 10,
+  "title": "公堂兌現賭約，巨鱷殺機隱現",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A young man slams a financial deficit report onto the polished marble table, his expression icy and uncompromising under harsh hall lights.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "豪哥，三天已到。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up of the stock terminal document showing green limit-down charts with catastrophic plummet percentages.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "天豪生物，徹底腰斬！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A middle-aged arrogant tycoon widens his bloodshot eyes, temple veins bulging as shock and rage overwhelm his face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你……這不可能！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The young man stands calm and erect on the left, while the wealthy boss sits frozen in disbelief on the right.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "一千萬，還是你的手？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young man's piercing gaze narrows with merciless determination, staring down like a relentless predator.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "選一個吧！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The angry tycoon violently pounds both fists onto the banquet table, standing up aggressively while shouting.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！你敢詐我？！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "A poised businesswoman steps forward, raising a smartphone displaying an active livestream with soaring viewer counts.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全網二十萬人在看直播。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The businesswoman looks coldly down her nose, holding a stamped legal agreement firmly in hand.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "豪哥想當眾賴帳嗎？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "Dozens of camera flashes burst relentlessly around the opulent hall as reporters and cameras surround the trembling boss.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "請陳總兌現千萬賭約！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Sweat drips down the tycoon's pale cheek, eyes darting anxiously across the flashing camera lenses.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這群看門狗……",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The calm protagonist takes a slow, steady step forward, commanding the entire room with unshakeable authority.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "願賭服輸，天經地義。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist tilts his chin slightly downward, emitting an aura of ruthless dominance that crushes his opponent.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別逼我幫你選。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The arrogant tycoon grinds his back teeth in pure humiliation, hands trembling as he grabs a gold fountain pen.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "好……算你狠！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "High-angle macro shot of the gold pen scribbling eight zeros on a bank check with furious, slashing strokes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "一千萬，老子賠得起！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The tycoon rips the paper check violently from the checkbook, sneering with wounded pride.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "拿去吃藥吧！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The protagonist keeps both hands buried in his pockets, refusing to reach out for the check with disdainful coolness.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "賭約還有鞠躬認錯。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The elegant businesswoman taps the red wax seal on the signed contract, smiling with composed mockery.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "字據寫得清清楚楚。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The tycoon's face contorts into a grimace of pure rage, breathing heavily like a wounded beast.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你別得寸進尺！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Low-angle close-up of the protagonist's eyes chilling into ice, his voice dropping to a terrifying deadpan.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "鞠躬，道歉。",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao",
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "Under the flashing strobe of dozens of cameras, the arrogant tycoon bends into a humiliating ninety-degree bow before the young man.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸先生……我輸了。",
+          "emo": "sad"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist smoothly slides the ten-million check between two fingers from the bowed man's trembling hands.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "承讓，陳總裁。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "The businesswoman watches the young man with sparkling admiration and a proud, radiant smile.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "我們走吧。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_out",
+      "visual": "The protagonist turns his back on the bowed billionaire, walking leisurely toward the grand hall double doors.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "感謝陳總的啟動資金。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The tycoon snaps his head up from the bow, revealing blood-chilling murderous venom in his twisted eyes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "有命賺，沒命花！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The tycoon slips a black burner phone behind his back, his lips barely moving into a sinister, deadly whisper as the frame freezes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "通知黑虎，在車庫做掉他！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

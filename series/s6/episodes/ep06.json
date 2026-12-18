@@ -1,0 +1,460 @@
+{
+  "ep": 6,
+  "title": "戒貪戒恐，逆勢滿倉冷門",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A cracked smartphone screen fills the frame, glowing violently with hateful cyberbullying comments and barrage subtitles attacking a trader.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "賭局曝光，全網都在等著看戲。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man holds the phone in the dim room, his eyes steady, breath slow, without a flicker of panic.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "越瘋狂，崩塌得越快。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A ruthless tycoon reclines on an Italian leather sofa, spinning an expensive cigar while laughing contemptuously.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "臭蟲想跟我鬥？簡直可笑！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A sycophantic man leans over the tycoon with a fawning grin, pointing eagerly at an ultra-wide stock ticker display.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥威武！水軍全安排上了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The sycophant smirks viciously toward the camera, eyes gleaming with spiteful excitement.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽那廢物這次必被剁手！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Massive red buy orders flood the electronic exchange board, driving the stock price straight into a vertical limit-up freeze.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "天豪生物漲停，散戶徹底癲狂。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Smoke drifts across the tycoon's cold, menacing eyes, illuminated by the bright red neon numbers of the market screen.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "再加一億，給我往死裡拉！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "In a gloomy, cramped attic room, a lone figure sits motionless before an old, humming computer monitor.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "熱鬧是他們的，生機卻在暗處。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist's pupils reflect complex candle-stick charts and fundamental financial statements, completely undisturbed.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "眾人貪婪時，我獨恐懼。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A computer screen displaying an obscure green ticker titled Qingfeng Hydropower, completely deserted with nearly zero transaction volume.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "青峰水電，冷清至極的死票。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The young man calmly pulls up the order terminal and types in max leverage margin numbers without flinching.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "眾人恐懼時，我該貪婪了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "An extreme close-up of a cheap digital smartwatch resting on his wrist, pulse rate fixed rock-solid at sixty-two.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "賭上身家，心跳依舊如冰湖。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His index finger decisively hammers the enter key, the screen exploding in a flash of confirmation light.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "全倉，三倍槓桿，買進！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The brokerage software flashes a bright confirmation banner: Qingfeng Hydropower position, one hundred percent filled.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "傾盡一切，買下被遺忘的基石。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The sycophant checks his financial alert notification, jaw dropping in absolute bewilderment and burst of laughter.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥！那窮逼居然買了水電股！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The tycoon swirls red wine in a crystal glass, a condescending smirk spreading across his cruel face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "水電？那種龜速盤也想翻盤？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The sycophant claps his hands together, shaking with loud mocking laughter alongside the wealthy elite in the lounge.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "他那是找死！雙手送給豪哥！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The tycoon sets the glass down hard onto a glass table, his expression hardening into brutal arrogance.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "通知刀手，後天準時去收帳！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The sycophant bows repeatedly, eyes flashing with vicious anticipation of his rival's impending mutilation.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "明白！絕不讓這小子逃掉！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Deep night outside the rusty window. Rain lashes down against dark panes, lightning flickering intermittently in the cramped flat.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "暴風雨前夕，暗流在黑夜湧動。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The weak wooden door shakes violently under urgent, thunderous banging from outside in the stairwell.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "沉重急促的敲門聲撕破死寂。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The young man steps quietly across the peeling floor, calmly reaching for the rusty door lock.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "誰在外面？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "The door swings open to reveal a sharp female analyst drenched in rain, hair clinging to her pale, breathless face.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！出大事了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The woman rushes inside, grabbing his forearm tightly with trembling wet hands, eyes dilated in panic.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "快跑！這根本不是正常的局！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Tight close-up on the woman's face as a streak of lightning illuminates the sheer dread in her eyes, freezing on her final warning.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪買通監管，你輸定了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

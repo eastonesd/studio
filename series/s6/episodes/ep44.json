@@ -1,0 +1,429 @@
+{
+  "ep": 44,
+  "title": "至暗時刻，斷頭閘刀落下",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A woman stares at the flashing red computer screens in absolute horror, cold blue and red monitor light washing over her panicked face.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "境外帳戶全被拔網線了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man sits motionless in an executive leather chair, deep dark eyes sharply reflecting plunging stock candle graphs.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "流動性已經枯竭了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman frantically hammers the mechanical keyboard with trembling hands, sweating profusely as error codes fill her screens.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "缺口十個億，三十秒後強平！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "The heavy frosted double glass doors of the trading room are violently kicked open, bursting wide into the dimly lit room.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A young arrogant man in an extravagant designer trench coat strides through the door with an evil, triumphant smirk.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，你的死期到了！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The calm man slowly rotates his chair, resting his chin on intertwined fingers, observing the intruder without flinching.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳少今天好大的威風。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The rich heir aggressively leans forward, pointing a contemptuous golden-ringed finger toward the trading terminal.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "整條華爾街都在圍剿你！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman slams her hands down on the desk and steps in front of her boss, glaring fiercely at the intruder.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪，你少落井下石！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The wealthy heir sneers savagely, waving his hand in dismissive disgust.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "臭秘書，這裡沒你說話的份！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The calm man gently places a reassuring hand on the woman's tense shoulder, quietly pulling her behind his seat.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "蘇晴，退後。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Tears glisten in the woman's eyes as she glances between the impending margin call countdown and her calm leader.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "保證金一分都不剩了……",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of a giant crimson countdown on the main monitor screen: 00:15... 00:14...",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The arrogant man forcefully steps onto the mahogany office desk with his shiny leather shoe, kicking financial documents aside.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "海外帳戶全封，你拿什麼翻身？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Looking up unflinchingly from his seat, a chilly, enigmatic smirk curls at the corner of the young man's lips.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "誰說我要翻身了？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The arrogant heir throws his head back and erupts into deafening, mocking laughter, neck veins bulging.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "死到臨頭，還在裝模作樣！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "Over the calm man's shoulder: the rich heir stomps violently on the desktop, crouching down with bared teeth like a rabid beast.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "跪下叫聲爺爺！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman covers her trembling mouth with both hands, eyes wide with unbearable humiliation and dread.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪，你別太過分！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The heir thrusts his face inches away from his opponent, his venomous grin twisting into pure cruelty.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "本少爺賞你一條活路！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The calm man calmly raises his right hand, extending an index finger toward a glowing crimson emergency switch on the console.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "睜大狗眼，看清楚。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The rich heir lowers his gaze toward the red keyboard switch; the arrogant smirk instantly freezes into bewilderment.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "那是……全員清倉鍵？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The female trader gasps in total shock, lunging forward desperately to stop him.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽不要！會粉身碎骨的！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young master trader's eyes blaze with terrifying predatory coldness and sovereign determination.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "不破，何以立？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up: A firm thumb slams down hard on the heavy mechanical red 'LIQUIDATE ALL' keycap, clicking fiercely.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Massive trading screens explode into endless cascades of green dumping sell-orders, illuminating the dark room in a ghostly emerald sea.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Left: The young master reclines with an icy, mocking smile. Right: The rich heir stands paralyzed on the desk clutching his head in sheer panic as alarms scream.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這場死局，我陪你玩到底。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

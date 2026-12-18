@@ -1,0 +1,441 @@
+{
+  "ep": 59,
+  "title": "全球清算，最高法庭的正義審判",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A massive digital gavel smashes down on the giant broadcast screen behind the trembling man who is pinned to the ground in handcuffs, harsh interrogation spot lights glaring down.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "陳天豪張偉，判處終身監禁！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A terrified man in handcuffs sobs uncontrollably, tears and snot streaming down his bruised face under cold fluorescent lights.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "不要！我不要去深海監獄！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A crippled man with broken knees crawls desperately across the polished marble floor, his eyes bloodshot and full of venomous hatred.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！你這畜生害我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "A poised man in a tailored dark suit looks down with absolute coldness and detachment at the crawling criminals below his polished leather shoes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這是你們應得的報應。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "An elegant professional woman holds a thick stack of official international court documents stamped in red wax, speaking with razor-sharp authority.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "影子財閥在全球資產已全凍結。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man signs the final international asset transfer order without hesitation while the sharp woman stands beside him holding the ledger.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "簽署清算令，徹底連根拔起。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Massive trading screens across the entire hall simultaneously flash bright red with liquidation tickers wiping out shadow accounts worldwide.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "跨國洗錢網絡，全線崩塌。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up on the broken villain clutching his head as blood drips from his fractured forehead, staring at zeroed-out balances in sheer madness.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我陳家千億基業……全沒了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The desperate sycophant on his knees rapidly bangs his forehead onto the floor, pleading toward the calm protagonist who stands completely unmoved.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "羽哥！當年同寢室我錯了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A pathetic face covered in bloody grime and snot looking upward, desperate fingers grabbing empty air in total panic.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "放我一條生路，我做你一條狗！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist tilts his head slightly, a chilling smirk appearing at the corner of his lips as cold shadows fall over his piercing gaze.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "上一世推我下樓時，怎不想想？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "The kneeling traitor freezes instantly, his eyes widening in pure horror as his jaw drops, realizing the deepest dark secret has been exposed.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你……你怎麼全知道……",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "Heavy armed special guards in black tactical gear drag the screaming man backward across the stone floor toward the steel exit doors.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "深海無光囚牢，即刻押送。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Veins bulged on his neck, the ruined villain violently thrashes in the tight grip of two armed officers, spewing spit and blood in raw fury.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "放開我！我是金融皇帝！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist waves his hand dismissively with terrifying calm, his eyes sharp as a guillotine blade under the grand crystal chandelier.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "拖下去，永不赦免。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The heavy iron vault doors slowly slam shut as the villain is hauled into darkness, his distorted face disappearing through the narrowing gap.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！我在地獄等著你！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman turns to the protagonist with radiant pride, presenting a golden digital tablet showing a staggering thirteen-digit balance.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "小巴資產規模，已突破萬億。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "The protagonist looks through the floor-to-ceiling glass wall at the sprawling city skyline, his expression calm, noble, and deeply resolved.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這筆錢，屬於天下所有散戶。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman smiles with deep emotion, tapping the screen to initiate a global public benefit protocol as golden light reflects in her eyes.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全球和平守護基金，正式成立。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Hundreds of press camera flashes illuminate the grand hall like a sea of stars as international reporters rise in thunderous applause.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "歷史新紀元，由他親手開啟。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A brilliant golden holographic interface flickers rapidly in front of the protagonist's eyes, invisible to everyone else in the room.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "叮！檢測宿主完成萬億清算！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist's pupils contract slightly as subtle golden digital particles swirl deep within his eyes, sensing immense energy flowing into his consciousness.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "系統的最後階段？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Intense invisible golden waves ripple outward from the protagonist's chest, slightly distorting the air and light around his imposing silhouette.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "功德圓滿，神級權限全面融合！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist turns sharply toward the camera, eyes blazing with pure golden divinity and sovereign pride, freeze-frame on his victorious smirk.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這一世，我便是金融之神。",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "ep": 37,
+  "title": "地緣驚雷，全產業鏈大反撲",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A man on the left pours golden champagne vigorously into a tall glass, smiling smugly under modern chandelier light, while another man on the right claps eagerly.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "八十億砸下去，他必死！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sycophantic man grins with wide open eyes, gesturing toward glowing green stock market screens displaying limit-down prices.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跌停板焊死了，絕無生路！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A haughty man raises his champagne flute toward the camera, a sneer spreading across his sharply lit face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "窮鬼也妄想坐莊？笑話！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A calm man glances down at a metallic wristwatch in a dimly lit, worn room, completely unaffected by the quiet tension.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "時間差不多到了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A sharp-eyed woman on the left stares anxiously at a laptop screen, while a composed man on the right quietly sips water.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "外資空單全部進場了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man's lips curve into a confident, razor-sharp smirk illuminated by the blue glow of trading charts.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "很好，關門打狗。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A loud emergency alert flashes red across the wall-mounted flat-screen TV behind the man holding his champagne.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "插播國際能源緊急快訊！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man freezes mid-laughter, his jaw dropping as bright red emergency graphics flash on the TV screen.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "什麼突發快訊？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A frowning face turns abruptly toward the television, champagne sloshing over the brim of his glass.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "中東多國限制化石能源出口！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The television graphic updates rapidly with crude oil futures spiking violently upwards into the stratosphere.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "國際原油暴漲百分之五十！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sweat beads immediately on the man's forehead as his eyes bulge in pure bewilderment.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "油價暴漲？！怎麼可能！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The man slams his wine glass onto the mahogany table, glaring at the flashing red ticker on the screen.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "慌什麼！能源股還被壓著！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The professional woman stands up straight, gasping in excitement as a government red-stamped document appears on screen.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "國家戰略儲備庫公告發了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The calm man places his fingers over the mechanical keyboard, eyes gleaming with ruthless calculation.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "千億新能源採購，全額落地。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The TV screen updates with breaking bold text; the man on the left stumbles back into his leather armchair.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "指定採購標的：陸羽控股！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The arrogant man's face turns ashen, his mouth open in utter shock.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "指定採購陸羽？！放屁！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of a finger forcefully smashing down on the glowing green buy key.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "所有預備資金，全倉掃貨！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Reflected in his glasses, millions of limit-down sell orders are devoured instantly by massive green buy volumes.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "天量買單！跌停板開了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_right",
+      "visual": "Looking past the trembling man's shoulder, hundreds of billions in institutional orders flash across the trading interface.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "誰在掃貨？快給我壓回去！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The flustered man aggressively taps on the keyboard, sweat dripping off his chin onto the keys.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "壓不住！賣單全被吃光了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman smiles triumphant, pointing at the upward trajectory on multiple monitors.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "分時線拉直了！史詩級反攻！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A chilling, unyielding gaze from the man staring straight into the camera lens with absolute dominance.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪，地獄大門開了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man lunges forward, violently grabbing the sides of the monitor as his eyes dilate in sheer horror.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我的八十億空單呢？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The terrified man points a shaking finger at the trading terminal showing short positions frozen at rock bottom.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "全被死死鎖在最低點了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The screen reflects a dramatic, vertical ninety-degree scarlet line piercing straight up, while the man freezes in paralyzed terror.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "天要亡我……",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

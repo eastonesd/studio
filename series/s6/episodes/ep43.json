@@ -1,0 +1,444 @@
+{
+  "ep": 43,
+  "title": "內鬼反噬，偽造的自白書",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man in a wheelchair weeps hysterically into a smartphone camera on a tripod, tears streaming down his distorted face under harsh studio ring light.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "小巴基金全是騙局！",
+          "emo": "sad"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man waves a stack of forged accounting documents in front of the lens with trembling hands, crying out dramatically.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "是陸羽逼我洗錢的！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A woman stares down at a glowing tablet screen in horror, rapid negative comments flooding the live broadcast display.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全網都在瘋傳張偉的指控！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man stands calmly with his hands in his pockets, gazing steadily at giant falling stock charts reflecting crimson in his eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪終於出底牌了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman rushes to the man's side, showing incoming server crash warnings and frantic withdrawal alerts on her phone.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "贖回通道已經被擠爆了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man's gaze turns razor-sharp as he gives a subtle, fearless smirk amidst the flashing crimson monitors.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "他在製造流動性恐慌。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A wealthy man swirls red wine in a crystal glass, his face twisted into an arrogant, venomous grin under warm chandelier lighting.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，我看你今天怎麼死！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The injured man wipes away fake tears in his wheelchair, looking up sycophantically at the standing man holding wine.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥，我演得還逼真吧？",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "The standing man tosses a black banking card disdainfully onto the invalid's lap, sneering with absolute disgust.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "一條好狗，賞你兩千萬。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "financial_street_cafe",
+      "characters": [],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "A massive electronic billboard on the outdoor financial street flashes breaking news in urgent red font above agitated pedestrians.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "小巴基金涉嫌特大詐騙！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "financial_street_cafe",
+      "characters": [],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "An angry mob of retail investors waving printed contracts and banners surges forward on the street, shouting in fury.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "退錢！陸羽還我們血汗錢！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman presses an earphone tightly to her ear, her face turning pale as terrible news is delivered.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "戰略資金池被暫時凍結了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man stands tall in the center of the trading room, his eyes calculating options with steely resolve.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "外資在逼我們繳械投降。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The woman points anxiously at the main trading terminal where multiple core equities are frozen at limit-down.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "持倉板塊已經跌停封死！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man steps toward the central terminal, hands firmly grasping the edge of the desk.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "系統還剩多少可用保證金？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "High-tech terminal screen flashes violent crimson warning symbols with a digital countdown ticking toward total liquidation.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "警告！平倉線僅差三個點！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "The antagonist slams his wine glass onto the banquet table, roaring commands to offshore bankers standing around him.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "外資百億槓桿，給我全砸！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up on the antagonist's eyes burning with sadistic pleasure and cold hatred.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我要他再次凍死在街頭！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "financial_street_cafe",
+      "characters": [],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Crowds smash through the glass entrance doors of the trading high-rise, security guards struggling helplessly against the tidal surge.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "衝進去！抓住騙子陸羽！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman flinches as the sound of splintering wood and furious shouting resonates through the double doors.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "瘋狂的散戶把大樓包圍了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist adjusts his collar calmly, gaze unwavering despite the loud violent banging outside.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "想逼我認輸，他們還不配。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The antagonist stands in front of a floor-to-ceiling glass wall overlooking the chaos below, holding a high-frequency trading laptop.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "最後一擊，送你徹底上路！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A manic grin spreads across the antagonist's face as his index finger hovers over the glowing red execute key.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "爆倉吧，股神！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Macro shot of a heavy thumb violently slamming the red ENTER key labeled TEN BILLION SHORT ORDER, blue electronic sparks illuminating the keyboard.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Freeze frame: The protagonist's fierce, unyielding gaze locked on the plunging indices as the VIP room door cracks open behind him under mob pressure.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "有我在，大盤就塌不了！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

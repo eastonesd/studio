@@ -1,0 +1,460 @@
+{
+  "ep": 49,
+  "title": "世紀穿倉，資本皇帝的末日",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "Trading terminals flash blinding red error screens. Falling ticker tape cascades across the floor as a panicked figure grasps his hair in total despair.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "穿倉兩千億！我們破產了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Bloodshot eyes staring in frozen horror at glowing red liquidation banners, cold sweat running down trembling temple.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不可能……這絕對不可能！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Left character kneels trembling with a shattered tablet; right character stands paralyzed over a blinking trading keyboard.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "黑石總部切斷了所有融資！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Neck veins bulging as the figure roars into the air, violently sweeping crystal tumblers and paperwork off the marble desk.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這群過河拆橋的洋鬼子！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Scrambling frantically across the glass-strewn floor, reaching forward with trembling hands in desperation.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "天豪哥，我的五千萬分紅呢？",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "Glaring downward with murderous intent, knuckles whitening as fists clench in uncontrolled fury.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你還有臉向我要分紅？",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Left character savagely punches right character across the jaw, sending him crashing violently into a mahogany coffee table.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你這個吃裡扒外的廢物！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sprawled among shattered glass, spitting blood onto the rug while shielding his bruised face in sheer panic.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "別打了！都是陸羽幹的！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "Heaving chest with disheveled tie, kicking shattered monitor debris, wild eyes reflecting catastrophic loss charts.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽……我一定要宰了他！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Clutching hair with both hands, staring vacantly at zeroed equity totals on massive trading screens.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我在期貨界稱霸二十年啊！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Heavy double doors swing wide open. Left character stands firm while right character steps forward, backlit by sharp corridor lights.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪，你的神話破滅了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Head whipping toward the door, eyes widening in shock and seething hatred at the sudden intrusion.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！你居然敢來？！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Stepping steadily across the chaotic room in an immaculate dark suit, radiating calm and unshakeable authority.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我來收走你欠市場的血債。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Holding up a stamped red-seal investigation warrant alongside uniformed financial enforcement officers.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "經偵立案，查封黑石帳戶！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Crawling toward the entryway on bruised knees, sobbing with snot and tears streaking his face.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽！念在老同學份上救我！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Left character steps past without a downward glance; right character grasps desperately at empty trousers cuffs on the carpet.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "叛徒的下場，法官會告訴你。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Grabbing a heavy ceramic letter opener from the floor, lunging forward with bared teeth like a trapped predator.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "老子跟你同歸於盡！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "Uniformed officers instantly slam the lunging figure hard face-down onto the floor, locking arms behind his back.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "放開我！我是資本皇帝！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Adjusting his dark watch cuff calmly, gazing down with an icy, merciless expression.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "資本皇帝？今天你只是囚徒。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Cheek pressed hard against broken glass and carpet, spitting crimson saliva upward in defiance.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "輸給你這個窮酸鬼，我不服！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Squatting smoothly to eye level with the pinned antagonist, sharp suit jacket falling in perfect symmetry.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "你輸的不是錢，是天道。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Fingers extract a shiny one-dollar coin from his breast pocket, spinning it lightly between fingertips.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這一塊錢，是你現在的身價。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The silver coin lands sharply against his blood-stained cheek before clinking into a small pool of red on the carpet.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽……你不得好死！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "Leaning in inches away from the antagonist's ear, eyes narrowing into a piercing, ghostly whisper.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "前世推我下樓的，就是你吧。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Pupils contract to tiny dots in absolute, soul-shattering horror. Jaw drops loose in frozen disbelief.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "你……你怎麼可能知道？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "ep": 13,
+  "title": "虛晃一槍，誘敵深入十億局",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A furious and arrogant wealthy man slams his heavy golden fist onto the mahogany desk, eyes gleaming with predatory greed under harsh crystal chandelier lights.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽這小畜生，想跟我搶肉吃！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A groveling man hurriedly hands over a glowing smartphone with trembling hands, bowing deferentially before the seated boss.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總，這是我冒死偷拍的代碼！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Screen of a smartphone showing a high-contrast stock terminal screenshot with 'Jinling Pharma' glowing in bright green numbers.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man sneers contemptuously, lighting an expensive cigar as smoke curls across his scarred face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "重倉金陵藥業？他懂個屁醫藥！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The arrogant investor stands up aggressively, pointing a thick cigar at multiple trading screens filled with surging candlestick charts.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "給我拉滿五倍槓桿，砸五千萬！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The deceitful man gasps with wild excitement, greed warping his facial features as his eyes widen.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "五千萬！陸羽這次死無葬身之地！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The wall-sized financial terminal displays a massive vertical green-to-red surge, volume exploding at bottom charts with rapid tick movements.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A calm young man sits quietly in a dim, rundown room, taking a measured sip from a plain glass of water before dual monitors.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A sharp, professional woman in a business suit rushes through the doorway, holding a glowing tablet with an anxious expression.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！陳天豪在瘋狂拉抬金陵！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young trader turns his head slowly, cold eyes reflecting the blue screen light, completely unruffled.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我知道，是他自尋死路。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The female analyst stares down at real-time market data on her tablet, sweat glistening on her furrowed brow.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全市場都在跟風，快封漲停了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman leans closer over the cluttered desk, desperately pointing at the monitor showing surging buy orders.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你電腦裡的草稿，全被張偉偷了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of the young strategist's icy, razor-sharp eyes, radiating supreme confidence and subtle mockery.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "魚不咬鉤，我怎麼收網？",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman freezes, her lips parting in pure shock as realization dawns across her face.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "代碼……是你故意留給他的？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A subtle, chilling smirk forms at the corner of the young man's lips, shadows dancing across his stoic features.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "那不是蜜糖，是穿腸毒藥。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Champagne foam sprays violently through the opulent VIP room, expensive bottles scattered across leather sofas amidst celebratory chaos.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The ruthless villain throws his head back and guffaws hysterically, cigar smoke billowing upward into the golden ceiling.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "封死漲停！老子浮盈兩千萬！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The bootlicking man bends down to pour a golden crystal glass of vintage wine, grinning with nauseating subservience.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總神算，陸羽算個什麼東西！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The tycoon snaps his fingers aggressively, dialing his phone while glaring viciously into the distance.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "買黑嘴發通稿，徹底踩死他！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Focus on two steady, poised hands hovering effortlessly over a mechanical keyboard, ready to strike like a viper.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The computer monitor displays a specialized options trading matrix with massive pending 'PUT' contracts waiting for execution.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The professional woman covers her mouth in utter astonishment, staring at the staggering short position figures.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你把全部資金……拿去買看跌？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The young hero's face is bathed in harsh green and red chart glows, exuding calm authority.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "泡沫吹得越大，炸得越粉碎。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "On screen, the massive limit-up buying block of Jinling Pharma begins flashing violently as gigantic sell orders suddenly emerge.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Low-angle dramatic close-up: The master trader's index finger firmly slams the enter key down, freezing right at the critical impact moment.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "跌停倒數，三、二……",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

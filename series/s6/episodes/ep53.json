@@ -1,0 +1,408 @@
+{
+  "ep": 53,
+  "title": "系統昇華，解鎖終極印鈔神眼",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A massive electronic trading board flashes blinding emergency red light, plunging red loss numbers cascading at terrifying speed, warning alarms shrieking violently.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "每秒浮虧十億，千億防線崩了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A woman leans heavily against the doorframe, clothes stained with blood and dirt, gasping for breath with desperate urgency in her eyes.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "內鬼洩密，國債護城河塌了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "On the left, the wounded woman stumbles forward and presses a metallic encrypted hard drive tightly into the hands of the calm young man standing on the right.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這是外資空頭的全部路徑！"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man grips the hard drive, his knuckles whitening, eyes completely steady despite the flickering red reflections on his face.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "On a massive teleconference screen, an arrogant man in an expensive suit laughs maniacally while swirling a glass of wine.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，你拿什麼擋十萬億？！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sleek, flattering man leans into the video camera from behind the arrogant boss, grinning with malicious mockery.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跪下投降，豪哥留你全屍！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young man's eyes reflect the falling numbers as the room temperature seems to drop; he closes his eyes gently amidst the panic.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Deep golden numeric codes suddenly ignite like electric fire inside the young man's pupils, radiating translucent halo around his face.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "檢測國運危機，終極權限解鎖！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Surrounding panicked traders and flashing red sirens freeze in slow motion as invisible golden shockwaves ripple outward from the young man's silhouette.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young man snaps his eyes open, now shimmering with pure golden crystalline radiance, cutting through the chaos.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "價值維度之眼，強制覺醒！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "pan_left",
+      "visual": "Looking past the man's shoulder, the wall of chaotic numbers transforms into layered three-dimensional golden neural networks and vulnerable red fractures.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Golden light pulsates in his eyes as a subtle, razor-sharp sneer forms at the corner of his lips.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "原來你們死穴，是隔夜拆借。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "On the video monitor, the wealthy tycoon slams his wine glass onto the desk, glaring aggressively with menacing fury.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "三分鐘內，讓你粉身碎骨！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The sycophant points directly at the screen lens, face twisted in ugly glee, mocking aggressively.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "神仙來了也救不了大盤！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The wounded woman grips the edge of the console, pale and trembling as she stares anxiously toward the young commander.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "On the left, the woman shakes her head in horror; on the right, the man stands tall and completely unfazed.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "平準托單只剩最後五百億了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young man's gaze is chillingly calculating, devoid of any panic or hesitation, exuding sovereign dominance.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "傳統防守，只是慢性自殺。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A chilling smirk breaks across his face, golden reflections swirling intensely in his gaze.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "既然他們想吃，那就全給他。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The tycoon leans forward into the camera, veins bulging on his forehead as he bellows his final ultimatum.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "死到臨頭，還在故弄玄虛！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The young man strides forward steadily toward the master control terminal, his trench coat flaring behind him.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "His slender fingers wrap firmly around the thick red defensive emergency data cable plugged into the server rack.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman widens her eyes in utter shock, reaching out her hand frantically as if trying to stop a catastrophe.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！你拔掉的是救命線！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "With zero hesitation, the young man violently rips the glowing red emergency cable out of the socket, releasing a sharp shower of sparks.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "撤掉所有托單，放棄防守！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His golden eyes blaze with ruthless ferocity as he slams his palm onto the global terminal keyboard.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "國庫全部資金，反攻母港！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "On the left, the woman stares petrified; on the right, the young man stands immovable as the defensive lines zero out completely on the giant screens behind them.",
+      "lines": [],
+      "key": false
+    }
+  ]
+}

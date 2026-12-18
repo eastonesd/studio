@@ -1,0 +1,477 @@
+{
+  "ep": 7,
+  "title": "最後的瘋狂，張偉押上全部家當",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A professional woman in business suit grips the door frame tightly, her face pale with intense urgency under flickering low light.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪買通了上面，快撤資！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s02",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man calmly pours hot water into a chipped mug, his eyes tranquil like still water in the dim room.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "造假，只會加速他的滅亡。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman stands on the left gesturing in disbelief, while the young man sits on the right staring calmly ahead.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "明天開盤，你拿什麼翻盤？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Dramatic extreme close-up of the young man's piercing eyes reflecting the faint morning light outside the window.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "明早九點半，見證奇蹟。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A wealthy man in tailored pinstripe suit swirls red wine in a crystal glass on an opulent leather couch.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽那個窮鬼，割肉了嗎？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A fawning young man on the left bends low holding a tablet out to the smug executive reclining on the right.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥，他還在死扛破水電呢！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The arrogant tycoon laughs heartily, slamming his crystal glass down onto the reflective marble tabletop.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "再拉一個漲停，送他歸西！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The flatterer's face flushes with overwhelming avarice, eyes wide and glistening under the bright chandelier.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥，帶我一起發大財！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over-the-shoulder shot showing a smartphone screen displaying multiple huge balance transfers from pension accounts.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我把父母養老金全押上了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Close-up on his shaking, sweaty thumb hovering directly over the glowing red full-position buy confirmation button.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽你看好了，今天我開寶馬！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "He slams his thumb onto the glass screen, an ecstatic sneer twisting across his sweaty features.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你這廢物就等著要飯吧！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "The disciplined young man stands completely motionless before the monumental electronic stock display inside the hall.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "還有十秒鐘開盤。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman rushes into frame on the left, holding her digital tablet beside the calm young man on the right.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "天豪生物開盤又漲停了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up of the vintage mechanical watch on his wrist, second hand ticking steadily without deviation.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "這是最後的狂歡。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The tycoon exhales thick white cigar smoke, gesticulating wildly toward his frantic trading team behind glass partitions.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "散戶全都衝進來了，繼續頂！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The excited young man jumps and pumps his fist into the air against the glowing electronic ticker screen.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "封死了！老子發大財了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Low angle on the young man's stone-cold profile, his lips subtly parting to deliver the final verdict.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三、二、一，收網。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The trading interface reflected in his wide eyes suddenly shows massive buy orders evaporating into thin air.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "買盤巨額封單突然瞬間撤銷！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "His ecstatic expression instantly freezes into stunned horror, sweat pouring down his pale cheeks.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "怎麼回事？單子呢？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The professional woman stares at the tumbling depth chart on her tablet, completely dumbfounded by the collapse.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "幾億封單全撤了！大戶在跑！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The arrogant villain jumps up in fury, cigar dropping into his drink as veins bulge along his neck.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "誰在撤單？誰他媽在砸盤！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The young man stands with arms folded in front of the panicked, swirling room of screaming investors.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "主力出貨，韭菜下地獄。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Macro shot of the giant stock chart plunging vertically like a sharp waterfall into deep negative territory.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "五億超額巨拋單如海嘯砸落！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The young man violently tears at his hair with bloodshot eyes, screaming hysterically at the plunging numbers.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跌了！我全部家當都在裡面啊！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The resolute young man watches the flashing blood-red screens in absolute composure, immune to the chaos.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "貪婪，就是最好的毒藥。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s26",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Freeze frame on the giant board crashing straight down toward total collapse as figures freeze in sheer horror.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "巨額雪崩爆發，誰能活著出去？",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

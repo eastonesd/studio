@@ -1,0 +1,434 @@
+{
+  "ep": 46,
+  "title": "引蛇出洞，關門打狗的死囚牢",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A crystal champagne glass slips from trembling fingers, shattering violently on the marble floor with golden liquid splashing across trading monitors.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "乾杯！陸羽今天必死無疑！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Dozens of giant trading screens flash simultaneously in emergency crimson red, displaying a bold national regulatory suspension notice across all semiconductor tickers.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "特大緊急公告，全行業停牌！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Sweat beads erupt on a twisted, pale forehead as wide bloodshot eyes reflect the blinking emergency red alert from the terminal.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "怎麼可能……全體停牌？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Trembling hands furiously pound on a mechanical keyboard, the screen returning repeated error codes labeled 'Trading Frozen'.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "三千億空單，全被鎖死了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sleek smartphone vibrates violently across the desk, glowing with an incoming caller ID named 'Lu Yu'.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Violently snatching the phone, veins bulge on the neck while roaring with raw hatred into the receiver.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽！你到底使了什麼手段！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_out",
+      "visual": "A calm, collected figure slowly takes a sip from an espresso cup, lips curling into an icy, razor-sharp smirk against the sunlit glass.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "請君入甕，關門打狗。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Leaning back comfortably in a leather patio chair, casually swiping through offshore hedge fund liquidation feeds on a tablet.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "外資空頭，今天插翅難飛。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Spittle flies from bared teeth as manic laughter masks surging terror, pacing frantically in front of the monitors.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "停牌又怎樣！每天光是利息——",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A poised woman with sharp eyes taps a thick legal dossier onto the outdoor marble table, her gaze uncompromising.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "每天融券利息，高達八十億。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man drops to his knees clutching his hair in sheer panic, staring at an offshore corporate registry update designating him as the sole responsible entity.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "黑石把法人……全改成我了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Tears and snot stream down a terrified face, lunging forward to grab the edge of an executive jacket pleadingly.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "我是替罪羊！我要坐牢了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Furiously kicking the groveling figure away across the slick carpet, knocking over an expensive floor lamp.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "廢物！給我滾一邊去！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "Holding a secondary encrypted satellite phone to his ear in the dark shadow of the room, jaw clenched tightly.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "啟動黑影組，立刻做掉陸羽！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sinister, lethal glare burning in cold eyes as crimson monitor light paints half of the face in shadow.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "只要他死了，便死無對證！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A woman looks up sharply from an encrypted security communicator, face tense as red dots converge on a digital map.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，黑石的殺手出動了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Methodically adjusting a platinum watch clasp, an unshakable expression devoid of any fear.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "他們狗急跳牆，說明要輸了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The man stands up purposefully, donning a sharp dark suit coat while the woman quickly gathers the confidential evidence files.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "走，去慈善晚宴收網。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "Exterior perimeter of the lavish grand banquet hall under twilight; a black luxury executive car drives down the cobblestone approach.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Inside the moving vehicle, looking back through the dark tinted rear window at three unmarked black SUVs tailing aggressively.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "後面有三輛黑車一直在尾隨！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Firm hands grip the passenger handle calmly as sharp eyes lock onto the front windshield path ahead.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別慌，踩油門甩開他們！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Tires screech loudly on the pavement as the black sedan violently swerves through a narrow entrance alley leading to the banquet rear.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Blinding halogen high beams suddenly illuminate the woman's horrified face through the windshield from an intersecting alley.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "前方路口被重型卡車堵死了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A massive armored industrial dump truck roaring at full throttle bursts out from blind darkness, iron grill roaring toward their car door.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Freeze frame: The colossal steel bumper crushes into the car window glass forming spiderweb fractures, brilliant sparks showering inside.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽小心——！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

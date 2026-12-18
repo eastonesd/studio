@@ -1,0 +1,412 @@
+{
+  "ep": 30,
+  "title": "天台絕命戰，十億巨頭登臨巔峰",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao",
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A manic man pushes another bloody man halfway over the terrace railing against raging wind, screaming into the void.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，給我滾出來！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up of a bruised face drenched in cold sweat, looking down into the deadly height with pure terror.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "救命……陸羽救救我！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A composed young man in a trench coat steps out through the terrace door, standing completely calm under the howling wind.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪，你輸得徹徹底底。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A disheveled man waving a sharp knife with trembling hands, veins bulging on his bloodshot face.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "都是你！你這條底層臭蟲！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "An unflinching young man advances forward with sharp, razor-cold eyes, showing zero fear.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "是你的貪婪親手葬送了你。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A professional woman peeks anxiously from the rooftop doorway, clutching her phone tightly.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽小心，特警已經到了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The villain screams hysterically, his grip on the hostage slipping as madness consumes him.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "百億巨債！我要拉你們陪葬！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The protagonist halts his steps, lifting his chin with cold authority and utter contempt.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "外資早把你當棄子扔了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The ruined elite freezes in shock, his trembling pupils shrinking as reality shatters his delusion.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "不可能……我是核心操盤手！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "Taking advantage of the distraction, the battered traitor wriggles free and crawls frantically away across the concrete.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "他瘋了！別殺我！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "Tactical SWAT officers burst from behind, slamming the knife-wielding villain brutally down to the ground.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "放開我！我還沒輸！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A cowardly man curled in a puddle of water, shivering uncontrollably and laughing hysterically with glazed eyes.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "股票……漲了……哈哈……",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The protagonist glances down at the wretched scene with frosty indifference, then turns away without looking back.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "自作孽不可活。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "A dazzling luxury ballroom illuminated by sparkling crystal chandeliers, packed with flashing cameras and dressed-up elites.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "An elegant woman in an exquisite evening gown stands radiantly at the podium, speaking into the golden microphone.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "熱烈慶祝小巴資產破十億！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The protagonist steps onto the main stage next to the woman, showered in golden confetti and deafening applause.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Spotlight shines squarely on the young financial titan, his expression possessing unmatched gravitas and inner fire.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "十億，只是我們的新起點。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "Scores of journalists in the media row thrust forward their recording devices and micro-cameras eagerly.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "陸總，下一步有何打算？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Low-angle heroic close-up of the protagonist raising his gaze, projecting absolute authority over the entire financial hall.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "小巴資產，即日起進軍百億！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Close-up of the woman gazing at the young man with glowing admiration, her eyes sparkling with joyful pride.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "百億私募……他真的做到了。",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "The entire ballroom erupts into frantic standing ovations, glasses clinking as high society bows to the new king.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "High above on the shaded mezzanine balcony, a solitary figure in a dark tailored suit looks down coldly at the celebration.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up of a powerful masculine hand wearing a custom black-diamond skull luxury watch resting on the dark railing.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The gloved fingers slowly crush a glowing premium cigar into a heavy crystal ashtray until smoke stops rising.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Silhouette of the mysterious foreign tycoon smiling with predatory coldness in the dim light, eyes fixed on the protagonist below.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "小巴？獵殺名單加上他。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    }
+  ]
+}

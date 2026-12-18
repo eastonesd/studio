@@ -1,0 +1,446 @@
+{
+  "ep": 56,
+  "title": "萬億肉搏，主權級世紀大絞殺",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A massive trading terminal screen flashing violently with cascading red numbers, sparks and alarm lights strobing overhead as servers overload.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全球伺服器宕機，千億肉搏！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sharp professional woman staring at multiple monitors in sheer terror, sweat glistening on her forehead under harsh neon light.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！空頭每秒砸出一千億！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "An arrogant wealthy antagonist violently shouting into a headset, tie loosened, eyes bloodshot and frenzied with greed.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "給我砸！老子押上全部身家！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A tight angle on the antagonist slamming a crystal glass to the floor, face contorted in vicious malice.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "今天必須把陸羽徹底碾碎！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The calm protagonist sitting perfectly still in front of a flickering multi-screen setup, cold eyes reflecting plunging green candlestick charts.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "慌什麼，讓子彈再飛一會。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The woman leans urgently over the desk toward the sitting protagonist, pointing frantically at the plummeting index line.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "支撐位馬上就要被打穿了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist lifts a porcelain tea cup with unshakeable hands, blowing gently across the surface with unflinching poise.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "急躁的人，永遠賺不到大錢。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "A trading floor where bank servers emit faint white smoke, red sirens spinning frantically amid absolute chaos and panic.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "天星機房警報大作，煙霧瀰漫！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The antagonist slams both fists onto the conference table, roaring at a row of terrified traders typing rapidly.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "十萬億空單，全部給我壓死！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Extreme close-up of rapid numeric trade logs flashing by in microsecond intervals, showing monstrous multi-billion sell orders executing.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "外資空頭亮出最後致命殺招！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman clenches her trembling hands over the glowing keyboard, her pale face illuminated by the harsh crimson glare of the screen.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "匯率跌破警戒線，守不住了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "static",
+      "visual": "Over the woman's tense shoulder looking at the protagonist, who maintains a statue-like stillness amidst the chaos.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，你到底在等什麼？！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The protagonist sits upright, finger rhythmically tapping the mahogany desk, exuding total strategic command.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "等他們把最後一粒子彈打光。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A digital countdown clock glowing on the wall, numbers dropping relentlessly toward zero: '02:00'.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "距離收盤，僅剩最後兩分鐘！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The antagonist bursts into hysterical, manic laughter, tilting his head back under the blinding office spotlights.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "哈哈！陸羽，你徹底完蛋了！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The antagonist points an arrogant, mocking finger straight toward the remote monitoring camera.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "跟我鬥？你連底褲都不剩！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist slowly raises his eyes toward the critical pivot level on the central display, eyes razor sharp.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪，高興得太早了。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman gasps, her pupils dilating in sheer disbelief as an enormous sell volume smashes through support.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "天啊！核心均線徹底破位了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "The main electronic board shows a catastrophic vertical downward plunge slicing through the bold white baseline into the abyss.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "大盤指標驟然跌破生死死線！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The antagonist bares his teeth in savage triumph, screaming with veins bulging along his neck.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "死了！他死了！全場歸我！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The digital LED clock clicks into the final sixty seconds, glowing a terrifying blood red: '01:00'.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "最後六十秒，終極審判降臨！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman collapses slightly against the console, covering her mouth in agonizing despair.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "輸了……我們真的輸光了嗎？",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The antagonist throws his arms open wide in a posture of psychotic victory, screaming wildly at the ceiling.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "神仙來了也救不了你這條狗！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The protagonist's mouth curls into a lethal, predatory smirk as golden backlight outlines his sharp silhouette.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "時候到了，全體開火。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A freeze-frame cliffhanger of the protagonist raising his decisive right hand into the air, ready to strike down the execution order.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "陸羽右手抬起，獵殺時刻啟動！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

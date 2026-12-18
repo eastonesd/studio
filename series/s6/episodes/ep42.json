@@ -1,0 +1,381 @@
+{
+  "ep": 42,
+  "title": "停牌絞殺，系統最後通牒",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A man decisively raises an official red-covered credential against the glare of flashing camera lights.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "抓我？先看清楚這是什麼！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man in a luxury suit widens his eyes in disbelief, his smug smirk vanishing instantly.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man stands tall under banquet chandeliers, exuding calm authority as guards freeze in place.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "國家特聘顧問，誰敢動我！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "The villain grits his teeth, veins pulsing on his forehead as he tightly grips his wine glass.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這小子竟然留了免死底牌！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "A professional woman rushes forward from the right, thrusting a vibrating tablet into the man's view.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman looks extremely panicked, her voice trembling under dim ambient lights.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，黑石發動突襲做空了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man's eyes turn sharp and deadly, pivoting on his heel to sprint out of the banquet hall.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The villain raises a secure smartphone to his ear, laughing maniacally into the receiver.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Cruel shadows cut across the villain's vicious face as he whispers orders.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "全力砸盤，我要他死無全屍！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu",
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "pan_right",
+      "visual": "The double doors slam open as the two dash into a high-tech trading room filled with flickering monitors.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "over-shoulder",
+      "motion": "zoom_in",
+      "visual": "Looking past the man's shoulder, multiple massive screens plunge with vertical blood-red candlestick crashes.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman frantically hammers keys on the terminal, trembling under cold blue computer glare.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Tears welled up in the woman's eyes as red trading warning alerts flash across her face.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "三千億離岸空單全湧進來了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The man leans against the main console, knuckles white as he stares down the cascading crash.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man issues commands with cold, unyielding determination despite the flashing emergency lights.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "調集全部資金，死守百元關口！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The woman gasps in horror as buy orders disappear on the screen in milliseconds.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman clutches her hair in despair, staring at complete order book annihilation.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "買盤被擊穿了，根本擋不住！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A sudden piercing digital glitch ripples across the man's pupils in bright crimson.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A transparent red digital UI overlay materializes, flashing critical liquidation warnings.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "警告！持倉市值跌破警戒線！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Macro lens on the man's pupil, where digital red numbers spin rapidly toward zero.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "Red emergency lights pulse overhead, casting dramatic bloody silhouettes over the solitary trader.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "巴菲特系統即將觸發抹殺！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman turns back toward the man, her face drained of all color beside the wall-sized monitor.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "單日蒸發六十億，徹底完了！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man's fingers dig into the control desk, blood seeping from bitten lips with icy resolve.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我絕不會在同一個深淵倒下！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A terrifying neon-red digital countdown ticks down on the holographic HUD: 00:59:59.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s25",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_out",
+      "visual": "The man stands alone facing the giant plunging red candlestick screens, frozen under the ticking countdown clock.",
+      "lines": [],
+      "key": false
+    }
+  ]
+}

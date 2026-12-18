@@ -1,0 +1,458 @@
+{
+  "ep": 33,
+  "title": "黑天鵝突襲，恐慌擠兌潮",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A glass door shatters into fragments as an angry fist punches through. The man looks outside with a fanatical, hysterical sneer, dramatic red alarm lights flashing.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽滾出來退錢！騙子！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "wide",
+      "motion": "pan_left",
+      "visual": "Dozens of furious investors waving white banners and shouting in front of the glass entrance, creating an overwhelming chaotic stampede scene.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "小巴總部慘遭萬人圍堵！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A man wearing an electronic tracking anklet sits before multi-screen monitors displaying plunging green stock candles, laughing maniacally with cruel eyes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "三十億空單，給我全砸！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "He slams his palm onto the mechanical keyboard, his eyes bloodshot with obsession, monitors glowing intensely.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我要讓他今天徹底破產！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A woman holding a tablet showing crashing energy stock charts, her forehead sweating, looking extremely stressed and anxious.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "綠能板塊全線崩跌跌停了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A calm man stands behind a desk, steady posture, staring at the flashing red crisis alerts on his laptop screen without flinching.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "陳天豪把老本全壓上了。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The woman rushes in holding a thick stack of redemption request files, face pale, while the man remains composed like an unshakeable mountain.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "擠兌申請超過五十億了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s08",
+      "location": "financial_street_cafe",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Sharp focus on the man's eyes, displaying utter stillness amidst chaos, golden digital reflections shimmering faintly across his pupils.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "帳面流動資金還有多少？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman shakes her head in despair, lips trembling, tight grip crumpling the papers in her hands.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "只剩不到八個億可用！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The cowardly lackey stands bowing obsequiously beside the seated mastermind, rubbing his hands together in gloating delight.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陳總，水軍已經全面圍剿！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The mastermind lights a thick cigar, smoke curling upward, sneering at market charts on screen showing panic volume spikes.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "散戶踩踏會撕碎他的神話。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "financial_street_cafe",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "The lackey stands on top of a stone bench outside holding a megaphone, yelling toward the rioting crowd with theatrical fury.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "大家快衝！慢一步分文不剩！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "financial_street_cafe",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_right",
+      "visual": "Through the cracked window, the crowd surges forward violently, security barriers bending under extreme pressure.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "保全快頂不住了！陸羽！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The calm man steps slowly toward the window, looking down at the street without fear, hands resting firmly behind his back.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別慌，暴風雨越大越好。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman looks at him with utter bewilderment and disbelief, eyes wide open.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你瘋了？這是毀滅性擠兌！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up on the man's cold smirk. His gaze penetrates through the glass into the chaotic horizon.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別人在恐懼，就是我的機會。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s17",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "The mastermind watches stock prices plummet to historical lows, clenching his fist triumphantly in front of three glowing monitors.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "最後五億空單，給我封死！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The lackey frantically types on a laptop, his face bathed in malicious blue screen light, teeth gritted in vile satisfaction.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "賣盤壓死跌停，神仙難救！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Sudden virtual golden HUD lights ignite across the man's field of vision, numeric digits spinning at blistering speeds.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "市場恐慌指數突破極限值！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The woman watches him freeze in intense concentration, her expression shifting from panic to sheer awe.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，你到底在等什麼？",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The man closes his eyes briefly, inhaling deeply, exuding absolute aura of an omnipotent financial sovereign.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我在等所有人徹底絕望。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "financial_street_cafe",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A massive stone brick crashes through the lobby glass, sirens blaring deafeningly, mob screaming furiously outside.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "門破了！衝進去抓陸羽！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The man snaps his eyes wide open, golden holographic system prompts pulsating with blinding, divine radiance.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "神級系統觸發終極進階！",
+          "emo": "surprised"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A translucent golden interface locks onto the screen: 'Inverse Greed Level 3: Activated'. A ruthless conqueror's grin emerges on his lips.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "逆向貪婪，權限全開！",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Freeze frame on his decisive hand hovering over the execute key, eyes gleaming like a tiger waiting to devour the short-sellers, intense cliffhanger suspense.",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "百億反向獵殺，即刻爆發！",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

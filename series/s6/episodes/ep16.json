@@ -1,0 +1,459 @@
+{
+  "ep": 16,
+  "title": "黑金狂徒，以本傷人的惡意砸盤",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A close-up of a man with bloodshot, maniacal eyes slamming his fist violently onto the mahogany desk in a luxury VIP trading room. Red warning lights flash on trading monitors in the dark background.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "拿十個億黑金來砸！",
+          "emo": "angry"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man in a disheveled suit pointing aggressively at the trading wall with five monitors displaying massive red sell orders, his face contorted in vicious rage.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "我要陸羽死無葬身之地！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei",
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "On the left, an anxious man trembles while holding a contract; on the right, a furious boss glares down at him with menacing intensity under harsh fluorescent light.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "豪哥，黑金商會利息太高了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A close-up of a ruthless man gritting his teeth, his cold smirk radiating brutal confidence as sweat drips from his temple.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "贏了就能吞掉整個金融街！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A man aggressively slamming both palms onto the keyboard station, shouting ruthless commands toward the floor.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "把那隻實體防禦股砸穿！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s06",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A young man's trembling fingers frantically hammering the enter key on a mechanical keyboard as millions of share sell orders flash on his screen.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "所有空單，全線掛跌停！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A sharp, professional woman in a dim rental room staring at a laptop screen in utter shock, glowing cyan and red light reflecting in her wide pupils.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽，盤口出現百萬手拋單！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "static",
+      "visual": "Inside a modest, cramped rental room, a woman stands nervously on the left pointing at a downward spiraling candlestick chart, while a young man sits calmly on the right holding a lukewarm tea cup.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "有人在不計成本惡意砸盤！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A handsome young man staring serenely at the price waterfall on his computer screen, completely unfazed and breathing steadily.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "是陳天豪的瘋狗反撲。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s10",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A woman leaning forward frantically, gripping the edge of the wooden desk, her face filled with deep professional worry.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你的持倉回撤百分之十了！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A close-up of a young man lightly tapping his index finger on the desk in a rhythmic, disciplined cadence.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "實體製造龍頭，業績很扎實。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A wild-eyed man erupting in maniacal laughter in front of a giant downward red candlestick graph plunging straight toward limit-down.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "給我繼續砸！不要停！",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s13",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A man jumping up from his leather chair in excitement, pointing ecstatically at the collapsed moving average lines on screen.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "股價已經擊穿半年線了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "A smug antagonist lighting an expensive cigar, blowing thick smoke directly toward the camera with supreme arrogance.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "小巴？老子今天就讓你除名！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Close-up of a woman's pale face, cold sweat beading on her forehead as a smartphone screen beside her buzzes with financial alert notifications.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "帳戶回撤到百分之二十五了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "A woman holding up her smartphone showing frantic financial forum headlines with bold warning signs declaring stock crash.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "全網都在傳你爆倉割肉！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "pan_left",
+      "visual": "Close-up of a smartphone screen scrolling rapidly through viral hate comments and ridicule targeting 'Little Buffett'.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "他們說股神神話徹底破滅！",
+          "emo": "sad"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A close-up of a calm protagonist with a faint, razor-sharp smirk of utter composure, ignoring the chaotic forum comments.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "烏合之眾，只看短期波動。",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s19",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A frenzied man with veins bulging on his forehead violently grabbing the phone receiver and screaming instructions.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "把最後三億黑金全打進去！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "brokerage_vip_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "A young trader watching an epic red vertical cliff-drop bar slicing through the bottom axis of the real-time trading chart.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "分時圖走出斷崖瀑布了！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s21",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A woman staring in panic at the account equity balance dropping into massive red negative floating figures.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陸羽！總資產回撤超過三成！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "On the left, an anxious woman desperately reaches out toward the mouse; on the right, a calm young man gently blocks her hand with steady composure.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "快止損！再不走就爆倉了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "zoom_out",
+      "visual": "A medium shot of a young man slowly pulling both hands completely away from the keyboard and folding them calmly behind his head in an attitude of supreme serenity.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別人恐懼時，我貪婪。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s24",
+      "location": "cramped_rental_room",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A close-up of a shocked woman staring at the empty hands off the keyboard, her mouth agape in total bewilderment.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "你竟然雙手離開鍵盤？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Extreme close-up on the protagonist's serene face. A mysterious, confident smile plays at the corners of his lips as he gently closes his eyes, with the violent red crash chart glowing across his face.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "好戲，才剛剛開始。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    }
+  ]
+}

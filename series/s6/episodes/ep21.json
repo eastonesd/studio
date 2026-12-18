@@ -1,0 +1,427 @@
+{
+  "ep": 21,
+  "title": "億元慶功宴上的幽靈",
+  "shots": [
+    {
+      "id": "s01",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "wide",
+      "motion": "zoom_in",
+      "visual": "A lavish banquet hall decorated with gold ribbon. Suddenly, countless white funeral paper notes fall from the ceiling, burying the champagne pyramid.",
+      "lines": [],
+      "key": true
+    },
+    {
+      "id": "s02",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The heavy double doors of the banquet hall are kicked open with force, smoke billowing as a man steps in wearing a sharp tailored suit.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s03",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "A sinister, arrogant smirk spreads across the villain's face, eyes filled with murderous contempt.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "陸羽，慶功宴開得太早了吧！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s04",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A professional woman in an evening dress turns around, her eyes widening in disbelief.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "陳天豪？你不是剛被逮捕？",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s05",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The villain adjusts his luxury cufflinks swaggeringly, radiating overpowering malice.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "外資十億保釋金，誰敢留我？",
+          "emo": "happy"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s06",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist holds a glass of iced water calmly, not flinching at all, gazing back with razor-sharp composure.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "手下敗將，還敢回來狂吠？",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s07",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_left",
+      "visual": "A sleazy man scurries forward from behind the villain, pointing a finger aggressively like a loyal lapdog.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，你別不知天高地厚！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s08",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The villain raises a hand to silence his henchman, eyes glinting with venomous thrill.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "這一次，我不靠本地資金玩。",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s09",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "zoom_in",
+      "visual": "The villain violently slams a thick black confidential agreement dossier onto the glass table, shattering the edge.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "華爾街頂級空頭，已經入場！",
+          "emo": "disdain"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s10",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The woman looks down at the stamped logo on the document, her face turning pale with cold sweat.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "這是……海外黑石巨鱷基金！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s11",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao",
+        "lu_yu"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The villain leans in aggressively towards the calm protagonist on the right, towering with overwhelming menace.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "他們百億做空，專殺你這種狂徒！",
+          "emo": "happy"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s12",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist puts down his glass gently, his gaze piercing through the villain's false bravado.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "借外資的刀，砸自家的盤？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s13",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The villain chuckles throatily, his face twisted in ruthless greed.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "資本無國界，贏家通吃一切！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s14",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist's eyebrows knit tightly, an imposing aura of unyielding righteousness rising from him.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "引狼入室，你罪加一等。",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s15",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The villain raises three fingers triumphantly, his grin bordering on psychopathic glee.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "三天之內，我要你跪地討飯！",
+          "emo": "angry"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s16",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The opportunist sneers viciously, mocking with petty vindictiveness.",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽，你那破炒股法死定了！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s17",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist sweeps a cold, disgusted glare at the traitor, exuding sheer psychological dominance.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "當走狗叫得歡，遲早進去蹲。",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s18",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "zhang_wei"
+      ],
+      "camera": "medium",
+      "motion": "pan_right",
+      "visual": "The opportunist turns crimson red with humiliation, shrinking back cowardly behind the villain.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s19",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "A subtle translucent blue digital radar interface reflects across the protagonist's pupils, detecting massive market shorting anomalies.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s20",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist smirks slightly with fierce conviction, fire burning quietly in his eyes.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "外資敢來做空，就留下來陪葬。",
+          "emo": "calm"
+        }
+      ],
+      "key": true
+    },
+    {
+      "id": "s21",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "chen_tianhao"
+      ],
+      "camera": "medium",
+      "motion": "static",
+      "visual": "The villain turns his back with an arrogant sneer, checking his wristwatch.",
+      "lines": [
+        {
+          "speaker": "chen_tianhao",
+          "text": "死鴨子嘴硬，第一刀已經割下！",
+          "emo": "disdain"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s22",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "Sudden sharp red flashing notification lights illuminate the smartphone resting in the woman's palm as it vibrates violently.",
+      "lines": [],
+      "key": false
+    },
+    {
+      "id": "s23",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "The woman stares at the glowing screen, her trembling hands nearly dropping the device as pure horror grips her expression.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "怎麼可能……司法緊急凍結？！",
+          "emo": "surprised"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s24",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "lu_yu"
+      ],
+      "camera": "close-up",
+      "motion": "static",
+      "visual": "The protagonist turns his head sharply towards her, calm face stiffening slightly.",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "蘇晴，具體什麼情況？",
+          "emo": "calm"
+        }
+      ],
+      "key": false
+    },
+    {
+      "id": "s25",
+      "location": "luxury_banquet_hall",
+      "characters": [
+        "su_qing"
+      ],
+      "camera": "close-up",
+      "motion": "zoom_in",
+      "visual": "Close-up on the trembling woman holding the phone; on screen a bright red official warning reads 'ALL CORPORATE ACCOUNTS FROZEN'. Dramatic tension freezes.",
+      "lines": [
+        {
+          "speaker": "su_qing",
+          "text": "我們所有對公帳戶……全被凍結了！",
+          "emo": "afraid"
+        }
+      ],
+      "key": true
+    }
+  ]
+}
