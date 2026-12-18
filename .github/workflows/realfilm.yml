@@ -112,7 +112,8 @@ jobs:
             URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$S-$L-ep$E.mp4"
             BODY="🎬 可靈寫實版第 ${{ steps.p.outputs.ep }} 集完成（可靈扣點 ${UNITS:-?}）：$URL"
           else
-            BODY="⚠️ 可靈寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完（可靈已扣 ${UNITS:-0} 點）。日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
+            WHY=$(grep -E '^RuntimeError:' rf.log | tail -1 | sed 's/^RuntimeError: //')
+            BODY="⚠️ 可靈寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完（可靈已扣 ${UNITS:-0} 點）。${WHY:+原因：$WHY。}日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
           fi
           gh issue comment "${{ steps.p.outputs.issue }}" --body "$BODY"
       - name: 回寫日誌
