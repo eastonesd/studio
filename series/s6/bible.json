@@ -1,0 +1,100 @@
+{
+  "title": "重生之股神小巴",
+  "logline": "散戶炒股餓死重生，綁定巴菲特系統，戒貪戒恐打臉全網登頂金融帝國！",
+  "genre": "都市逆襲",
+  "tone": "緊張快節奏、極致打臉、熱血逆襲、金融博弈",
+  "style_prompt": "cinematic film still, photorealistic, 8k resolution, dramatic lighting, high contrast, anamorphic lens flare, sharp focus, 35mm photography, dynamic urban atmosphere",
+  "negative_prompt": "cartoon, 3d render, anime, illustrations, low quality, blurry, deformed, extra limbs, unrealistic skin texture, overexposed",
+  "narrator_voice": "旁白-男",
+  "characters": [
+    {
+      "id": "lu_yu",
+      "name": "陸羽",
+      "role": "主角",
+      "age": 23,
+      "gender": "male",
+      "key_features": "young man, short black hair, simple grey hoodie, determined eyes",
+      "appearance": "23-year-old East Asian male, short neat black hair, sharp focused gaze, clean shaven, wearing a slightly worn dark grey zip-up hoodie over a plain white t-shirt, dark denim jeans",
+      "tagline": "前世餓死的散戶",
+      "personality": "冷靜沉著、自律隱忍、知錯能改、底線分明",
+      "voice": "男聲-少年",
+      "seed": 514742311
+    },
+    {
+      "id": "chen_tianhao",
+      "name": "陳天豪",
+      "role": "反派",
+      "age": 28,
+      "gender": "male",
+      "key_features": "arrogant man, slicked-back brown hair, navy tailored suit",
+      "appearance": "28-year-old East Asian male, slicked-back pompadour styled dark brown hair, smug arrogant smirk, gold luxury watch on wrist, wearing a tailored navy blue three-piece suit with a silk wine-red tie",
+      "tagline": "百億私募太子爺",
+      "personality": "狂妄自大、投機好賭、心狠手辣、蔑視底層",
+      "voice": "男聲-霸氣",
+      "seed": 506647504
+    },
+    {
+      "id": "su_qing",
+      "name": "蘇晴",
+      "role": "配角",
+      "age": 24,
+      "gender": "female",
+      "key_features": "young woman, long wavy black hair, beige trench coat",
+      "appearance": "24-year-old East Asian female, long wavy jet-black hair falling over shoulders, delicate features with intelligent eyes, wearing a classic beige double-breasted trench coat over a white silk blouse, minimalist silver earrings",
+      "tagline": "天星證券分析師",
+      "personality": "專業敏銳、公正客觀、重情重義、崇尚理性",
+      "voice": "女聲-溫柔",
+      "seed": 580964669
+    },
+    {
+      "id": "zhang_wei",
+      "name": "張偉",
+      "role": "反派",
+      "age": 23,
+      "gender": "male",
+      "key_features": "young man, messy dyed-yellow hair, flashy red jacket",
+      "appearance": "23-year-old East Asian male, untidy dyed-yellow fringe hair, greasy face with mocking expression, wearing a flashy bright red streetwear jacket, fake silver chain necklace, baggy black track pants",
+      "tagline": "盲目跟風短線客",
+      "personality": "見風使舵、愛慕虛榮、嫉妒心強、極度浮躁",
+      "voice": "男聲-沉穩",
+      "seed": 798799176
+    }
+  ],
+  "locations": [
+    {
+      "id": "cramped_rental_room",
+      "name": "陸羽廉租屋",
+      "visual": "interior of small cramped studio apartment, peeling beige wallpaper, single old wooden desk with three glowing trading monitors displaying candlestick stock charts, cold blue screen glow, cluttered room, night view outside small dirty window"
+    },
+    {
+      "id": "brokerage_vip_room",
+      "name": "天星證券VIP大戶室",
+      "visual": "interior of luxury modern securities firm VIP room, floor-to-ceiling glass wall showing city skyline, massive multi-screen financial dashboard, marble floor, dark leather swivel armchairs, high-end professional lighting"
+    },
+    {
+      "id": "financial_street_cafe",
+      "name": "金融街露天咖啡廳",
+      "visual": "exterior of sleek modern coffee shop on bustling financial street, glass tables, grey parasols, towering glass skyscrapers in blurred background, warm afternoon sunlight, business people passing by"
+    },
+    {
+      "id": "luxury_banquet_hall",
+      "name": "金鼎慈善晚宴廳",
+      "visual": "interior of grand luxury hotel ballroom, giant crystal chandeliers casting golden illumination, champagne tower, round dining tables with white satin tablecloths, elite crowd in formal evening wear, opulent and lavish ambiance"
+    }
+  ],
+  "tts": {
+    "engine": "indextts",
+    "cast": {
+      "lu_yu": "m09",
+      "chen_tianhao": "m01",
+      "su_qing": "f06",
+      "zhang_wei": "m11",
+      "narrator": "m07"
+    }
+  },
+  "slug": "s6",
+  "idea": "一個因為炒股前期有獲利而資產全投入後來瀕臨破產剛大學畢業的新鮮人，最後因為沒錢吃飯活活餓死，重生一次 他獲得一個叫小巴的投資系統，系統以股神巴菲特的投資理念為核心 幫助主角建立正確的投資觀念，中間遇到的衝突包含被人嘲笑賣得低 看不起等等，系統內等級分成 散戶 普通投資人 資深投資人 王牌投資人跟股神，主角透過系統的幫助改掉散戶陋習",
+  "episode_count": 60,
+  "episode_seconds": 60,
+  "style_choice": "寫實電影感"
+}
