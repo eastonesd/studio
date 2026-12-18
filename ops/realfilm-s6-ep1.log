@@ -1,0 +1,56 @@
+▶ Claude 編寫分鏡（zh）…
+   《重生之股神小巴：餓死重生，股神系統降臨》12 鏡、共 62 秒（52 秒）
+▶ 定妝照 lu_yu（第 1 次）
+   驗收：通過｜Photoreal single young East Asian male with short neat black hair, focused gaze, clean shaven, worn dark grey zip hoodie over white tee and dark jeans; hands and face look natural with no text or wate
+▶ 定妝照 zhang_wei（第 1 次）
+   驗收：通過｜One photoreal young East Asian man with an untidy dyed-yellow fringe, shiny face, smirking expression, bright red jacket, silver chains and black track pants matches the brief, with no visible defects
+▶ 首幀 s01（第 1 次）
+   驗收：不通過｜The third monitor shows a blue/green chart instead of the briefed crimson red, and the noodle-cup labels carry garbled pseudo-text.
+▶ 首幀 s01（第 2 次）
+   驗收：通過｜Lu Yu's face, hair and grey zip hoodie over a white tee match the reference, and the photoreal red-lit cluttered apartment with three crashing-chart monitors and noodle cups fits the brief, though he 
+▶ 首幀 s02（第 1 次）
+   驗收：通過｜Lu Yu's face, hair, and grey hoodie over a white tee match the reference, and the frame delivers the gaunt sweaty close-up, chest-gripping hand, red side glow, and blue window backlight without visibl
+▶ 首幀 s03（第 1 次）
+   驗收：通過｜Lu Yu's hair, grey zip hoodie, white tee and dark jeans match the reference, and the photoreal overhead shot delivers the brief's pose, noodle cups, printouts, red-glowing phone and blue window light,
+▶ 首幀 s04（第 1 次）
+   驗收：通過｜Lu Yu's face, short black hair, grey zip hoodie and white tee match the reference, and the photoreal frame shows the brief's sunlit narrow bed, small dirty window and peeling beige wallpaper with no d
+▶ 首幀 s05（第 1 次）
+   驗收：通過｜Lu Yu's face, hair, and grey hoodie over white tee match the reference, and the photoreal vertical daylight frame shows him shocked on the bed edge holding the phone near his face, with clean hands, m
+▶ 首幀 s06（第 1 次）
+   驗收：通過｜Zhang Wei's yellow fringe, red jacket, silver chains and black track pants match the reference, and the photoreal frame shows him in the swung-open doorway with one leg raised, sneering under harsh ha
+▶ 首幀 s07（第 1 次）
+   驗收：通過｜Zhang Wei's yellow fringe, red jacket, silver chains and black tee match the reference, and the photoreal frame delivers the lean-in finger jab, smirk, side light and cluttered room with no obvious ha
+▶ 首幀 s08（第 1 次）
+   驗收：通過｜Lu Yu's face, hair and grey hoodie over white tee match the reference, he is seated on the bed edge looking up with a cool, tight expression beside a blurred red-jacketed figure, and there are no arti
+▶ 首幀 s09（第 1 次）
+   驗收：不通過｜Identity, wardrobe, desk and wallet all match, but the key action is missing: he leans on the desk with a flat stare instead of shrugging with a dismissive sneer, and the framing is wider than a mediu
+▶ 首幀 s09（第 2 次）
+   驗收：不通過｜The window shows night with city lights instead of the brief's daylight and dust, and the key shrug action is not visible.
+▶ 首幀 s09（第 3 次）
+   驗收：通過｜Zhang Wei's bleached hair, red jacket, silver chains and black outfit match the reference, and the photoreal frame includes the shrug, the worn brown wallet near his hand, the cluttered desk, the wind
+▶ 首幀 s10（第 1 次）
+   驗收：不通過｜Lu Yu's raised hand is already gripping the wallet while he leans back against the wall, so the brief's key action of Zhang Wei holding it out of reach while Lu Yu lunges forward is not shown.
+▶ 首幀 s10（第 2 次）
+   驗收：通過｜Both characters match their references, and the frame shows the wallet held high, the hand on Lu Yu's chest, and the peeling wall with no clear anatomical or text defects.
+▶ 首幀 s11（第 1 次）
+   驗收：通過｜Zhang Wei's blonde hair, red jacket and black tee match the reference, and the doorway, fluorescent backlight, fanned bills and falling wallet are all present with no visible deformities, though the f
+▶ 首幀 s12（第 1 次）
+   驗收：通過｜Lu Yu matches the reference in face, hair and grey hoodie, and the key elements are present: peeling wall, lowered head, wallet at his feet, warm glow and dust, though the framing is wider than a true
+▶ 可靈送出 s01（5 秒，720p）
+▶ 可靈送出 s02（5 秒，720p）
+▶ 本集累計可靈扣點：0；耗時 9.4 分
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 773, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 756, in main
+    report.setdefault("video", {}).update(stage_video(st, a.ep, script, redo))
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 450, in stage_video
+    j = kling("POST", "/image-to-video/kling-3.0", json={
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 244, in kling
+    raise RuntimeError("可靈連續忙線")
+RuntimeError: 可靈連續忙線
