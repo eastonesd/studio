@@ -53,8 +53,8 @@ ol{padding-left:20px;margin:8px 0}
 </main>
 <script>
 const SCOPES = "threads_basic,threads_content_publish,threads_manage_replies,threads_read_replies,threads_manage_insights,threads_keyword_search";
-// 115/12/20 eastonesd.github.io 改私人後，回呼改到 studio 自己的頁面（Meta 後台已加這個網址）
-const redirect = "https://eastonesd.github.io/studio/ec/token.html";
+// 115/12/20 eastonesd.github.io 改私人後，回呼改到 studio.eastone.tw（自家網域）（Meta 後台已加這個網址）
+const redirect = "https://studio.eastone.tw/ec/token";
 const $ = id => document.getElementById(id);
 $("redirect").textContent = redirect;
 try{ $("appid").value = localStorage.getItem("threads-app-id") || ""; }catch{}
