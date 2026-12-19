@@ -53,8 +53,8 @@ ol{padding-left:20px;margin:8px 0}
 </main>
 <script>
 const SCOPES = "threads_basic,threads_content_publish,threads_manage_replies,threads_read_replies,threads_manage_insights,threads_keyword_search";
-// Meta 後台登記的回呼網址是舊的 /ec/token.html（ec 倉庫刪除後由 eastonesd.github.io 的 404 轉到這裡，?code 會保留）
-const redirect = "https://eastonesd.github.io/ec/token.html";
+// 115/12/20 eastonesd.github.io 改私人後，回呼改到 studio 自己的頁面（Meta 後台已加這個網址）
+const redirect = "https://eastonesd.github.io/studio/ec/token.html";
 const $ = id => document.getElementById(id);
 $("redirect").textContent = redirect;
 try{ $("appid").value = localStorage.getItem("threads-app-id") || ""; }catch{}
