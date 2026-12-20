@@ -1,6 +1,6 @@
 {
-  "name": "東石工坊 STUDIO",
-  "short_name": "東石工坊",
+  "name": "Studio",
+  "short_name": "Studio",
   "description": "AI 短劇（SAGA）與數位商品（DPF）兩條產線。",
   "start_url": "./",
   "scope": "./",
