@@ -30,7 +30,8 @@
       <li>權限全部勾選，按「繼續／允許」。</li>
       <li>回到這頁看到「完成」就好了，Discord 也會通知。</li>
     </ol>
-    <a class="btn" href="https://czjfgvyevbaputokstdv.supabase.co/functions/v1/yt-auth">重新授權</a>
+    <a class="btn" id="go" href="#" role="button">重新授權</a>
+    <p class="err" id="msg" role="alert" hidden></p>
   </div>
   <div id="ok" hidden>
     <p class="ok">✅ 已收到 Google 的授權，正在存檔。</p>
@@ -45,7 +46,31 @@
     <a class="btn" href="yt-auth.html">再試一次</a>
   </div>
 </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js"></script>
+<script src="https://arthur.eastone.tw/config.js"></script>
 <script>
+  // 115/12/22 資安：要先登入東石工坊（主人或助理）才能開始授權，外人按了沒有用
+  const FN = "https://czjfgvyevbaputokstdv.supabase.co/functions/v1/yt-auth";
+  const CFG = window.JARVIS_CONFIG || {};
+  const SB = window.supabase && CFG.supabaseUrl ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseKey) : null;
+  const goBtn = document.getElementById("go"), msg = document.getElementById("msg");
+  const say = (t) => { msg.textContent = t; msg.hidden = false; };
+  let busy = false;
+  goBtn.addEventListener("click", async (e) => {
+    e.preventDefault();
+    if (busy) return;
+    busy = true; msg.hidden = true; goBtn.textContent = "準備中…";
+    try {
+      const sess = SB ? (await SB.auth.getSession()).data.session : null;
+      if (!sess) { say("請先在這台裝置登入東石工坊，再回到這頁按一次「重新授權」。"); return; }
+      const r = await fetch(FN, { method: "POST", headers: { Authorization: "Bearer " + sess.access_token, "Content-Type": "application/json" }, body: "{}" });
+      const j = await r.json().catch(() => ({}));
+      if (j.url) { location.href = j.url; return; }
+      say(j.error || "無法開始授權，請稍後再試。");
+    } catch { say("連線失敗，請檢查網路後再試一次。"); }
+    finally { busy = false; goBtn.textContent = "重新授權"; }
+  });
+
   const q = new URLSearchParams(location.search), s = q.get("s");
   if (s) {
     document.getElementById("start").hidden = true;
