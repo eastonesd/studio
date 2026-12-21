@@ -22,7 +22,7 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOKEN_FILE = ROOT / ".yt" / "refresh.json"
 CODE_FILE = ROOT / ".yt" / "code.json"
-REDIRECT = "https://kocyedkngpxckixtudku.supabase.co/functions/v1/yt-auth"
+REDIRECT = "https://czjfgvyevbaputokstdv.supabase.co/functions/v1/yt-auth"
 SCOPES = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly"
 CHANNEL_MARK = "故事放映室"      # 第一次只接受名稱含這幾個字的頻道，之後鎖定頻道 ID（防止別人的帳號被換進來）
 
