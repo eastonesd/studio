@@ -1,11 +1,10 @@
 name: dongkui-post
 
-# dongkui.c 排程發文：週三、週日 20:00，另外每天 12:00 檢查一次（給特別貼文用；沒到期就不發）。GitHub 排程可能晚幾分鐘。
+# dongkui.c 排程發文：每天早上 07:00 檢查一次，週三、週日有貼文就發（主人 115/12/26 改早上 7 點）。GitHub 排程可能晚幾分鐘。
 # 貼文內容在 content/dongkui/queue.json；發過的記在 posted.json。
 on:
   schedule:
-    - cron: "0 12 * * 0,3"
-    - cron: "0 4 * * *"
+    - cron: "0 23 * * *"
   workflow_dispatch:
     inputs:
       check:
