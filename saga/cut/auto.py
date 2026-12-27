@@ -137,7 +137,26 @@ def fix(e, M):
     if not e["scenes"]: bad.append("scenes missing")
     return bad
 
-def plan(M, script, claude, img_block, work: Path, lang, log=print):
+def eyeball(segs, cut, claude, img_block, work, log):
+    """成片逐段抽 4 格給 Claude 看：有沒有燒進的字、道具跳接。只抽秒數會漏掉半秒的鏡頭，所以以「段」為單位"""
+    import cv2, numpy as np
+    fr, f = render.frames(str(cut)); t = 0.0; rows = []; bad = {}
+    for s in segs:
+        if s["src"] != "black":
+            ims = [cv2.resize(fr[min(len(fr) - 1, int((t + s["d"] * q) * f))], (225, 400), interpolation=cv2.INTER_AREA) for q in (.06, .35, .65, .94)]
+            r = np.hstack(ims); cv2.rectangle(r, (0, 0), (70, 24), (0, 0, 0), -1); cv2.putText(r, s["id"], (5, 18), cv2.FONT_HERSHEY_SIMPLEX, .6, (0, 255, 255), 2, cv2.LINE_AA); rows.append(r)
+        t += s["d"]
+    for k in range(0, len(rows), 8):
+        c = rows[k:k + 8]; c += [np.zeros_like(rows[0])] * (len(c) % 2); p = work / f"eye{k}.jpg"
+        cv2.imwrite(str(p), np.vstack([np.hstack(c[i:i + 2]) for i in range(0, len(c), 2)]), [cv2.IMWRITE_JPEG_QUALITY, 88])
+        a = claude([{"type": "text", "text": """Each block of 4 frames is one segment of a finished cut (segment id in yellow, frames in time order; subtitles are added later, so ANY floating lettering is a defect).
+List segments that show (a) floating or burned-in lettering, even partly cut off by the frame edge, or (b) no face, no clear prop and no readable action while a person is meant to be talking (e.g. only a torso). Ignore stock charts, numbers on banknotes, the yellow id.
+Return JSON only: {"<segment id>": "<what is wrong and where in the frame>"} or {}."""}, img_block(p, 1800)], max_tokens=1500)
+        try: bad.update({i: w for i, w in json.loads(a[a.find("{"):a.rfind("}") + 1]).items() if any(s["id"] == i for s in segs)})
+        except Exception as x: log(f"   成片目檢略過一頁（{type(x).__name__}）")
+    return bad
+
+def plan(M, script, claude, img_block, work: Path, lang, log=print, note=""):
     guide = GUIDE.replace("%SFX%", ", ".join(sound.SFX_NAMES)).replace("%AMB%", ", ".join(sound.AMB_NAMES)).replace("%MUS%", ", ".join(sound.MUS_NAMES)).replace("%SUB%", "" if lang == "zh" else ', "sub": Traditional Chinese translation')
     content = [{"type": "text", "text": guide + "\n\nEXAMPLE of an edit list made by a human editor for another episode (style reference; its takes and lines are different):\n" + (HERE / "example.json").read_text() + "\n\nNOW THIS EPISODE. Takes:"}]
     for s in script["shots"]:
@@ -147,7 +166,7 @@ def plan(M, script, claude, img_block, work: Path, lang, log=print):
         ln = [{"id": n, **L, "dur": round(M["dur"][n], 2), "voiced": M["voiced"][n]} for n, L in M["lines"].items() if L["shot"] == i]
         content += [{"type": "text", "text": f"TAKE {i}: length {M['len'][i]:.2f}s, location {s.get('location')}, characters {s.get('characters')}. {s['frame']} Action: {s['motion']}\nLines: {json.dumps(ln, ensure_ascii=False)}"}, img_block(j)]
     content.append({"type": "text", "text": "Return the JSON edit list."})
-    best = None; note = ""
+    best = None
     for k in range(5):
         r = claude(content + ([{"type": "text", "text": note}] if note else []), SYS, 32000); r = r[r.find("{"):r.rfind("}") + 1]
         try: e = json.loads(r); bad = fix(e, M)
@@ -180,7 +199,15 @@ def make(st, slug, ep, script, lang, out: Path, h, redo=()):
         (st.dir / name).write_text(json.dumps(e, ensure_ascii=False)); st.put(st.dir / name)
     segs = [dict(s, src=s.get("key", s["src"])) for s in e["segs"]]
     cut, mix = work / "cut.mp4", work / "mix.wav"
-    render.render(segs, M["src"], str(cut)); h.log("   畫面完成；各聲軌音量", sound.mixdown(e, M["wav"], mix))
+    render.render(segs, M["src"], str(cut))
+    for k in range(3):   # 成片目檢：看到亂碼就退回剪輯師重排
+        w = eyeball(segs, cut, h.claude, h.img_block, work, h.log); h.log(f"   成片目檢第 {k+1} 次：" + ("乾淨" if not w else "；".join(f"{i} {x}" for i, x in w.items())[:700]))
+        if not w or k == 2: break
+        clean = {**e, "segs": [{a: b for a, b in s.items() if a != "key"} for s in e["segs"]]}
+        e = plan(M, script, h.claude, h.img_block, work, lang, h.log, "Your previous list:\n" + json.dumps(clean, ensure_ascii=False) + "\n\nThe rendered cut was checked. Fix only these segments (other crop, other moment, other take) and return the full JSON:\n- " + "\n- ".join(f"{i}: {x}" for i, x in w.items()))
+        (st.dir / name).write_text(json.dumps(e, ensure_ascii=False)); st.put(st.dir / name)
+        segs = [dict(s, src=s.get("key", s["src"])) for s in e["segs"]]; render.render(segs, M["src"], str(cut))
+    h.log("   畫面完成；各聲軌音量", sound.mixdown(e, M["wav"], mix))
     t = script["title"]; main, _, tail = t.partition("：" if "：" in t else ":")
     bible = read_json(h.ROOT / "series" / slug / "bible.json")
     if lang == "zh": title, sub, end, es = title_lines(main), f"第 {ep} 集", "未完待續", ""

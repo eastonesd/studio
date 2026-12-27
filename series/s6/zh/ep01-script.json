@@ -186,13 +186,13 @@
         "lu_yu",
         "zhang_wei"
       ],
-      "frame": "Vertical 9:16 medium two-shot in profile-to-three-quarter angles: Lu Yu in dark grey hoodie on the left lunges forward reaching for the wallet; Zhang Wei in red jacket on the right holds the wallet high out of reach, other hand planted on Lu Yu's chest. Both faces clearly visible, tense. Peeling beige wall right behind Lu Yu. Harsh side light.",
-      "motion": "static camera; Lu Yu speaks desperately, then Zhang Wei speaks and pushes him back against the wall (impact implied, no injury)",
+      "frame": "Vertical 9:16 medium two-shot, daylight. On the left Lu Yu in the dark grey hoodie lunges upward with his whole body, right arm stretched to the limit, fingertips stopping a hand's width short of a worn brown wallet. His face is turned three-quarters to camera, FURIOUS and DESPERATE: brows slammed together, eyes blazing at the wallet, mouth wide open mid-shout, teeth visible, neck tendons straining. Absolutely no smile. On the right Zhang Wei in the red jacket holds the wallet high at arm's length, leaning back, his other palm planted on Lu Yu's chest holding him off, looking down at him with a contemptuous smirk, lips closed. Both whole faces large and clear. Peeling beige wall behind.",
+      "motion": "static camera; Lu Yu shouts in rage and jumps and grabs for the wallet again and again but cannot reach it, Zhang Wei keeps pulling it higher; then Zhang Wei speaks and shoves him back",
       "lines": [
         {
           "speaker": "lu_yu",
           "text": "放下！那是我最後的飯錢！",
-          "delivery": "急、怒、破音"
+          "delivery": "暴怒大吼、急得破音，像命根子被搶"
         },
         {
           "speaker": "zhang_wei",
@@ -209,8 +209,8 @@
       "characters": [
         "zhang_wei"
       ],
-      "frame": "Vertical 9:16 medium close-up of Zhang Wei standing in the open doorway, red jacket, fanning five crumpled blue Taiwanese 100-dollar bills in front of his grinning face, the empty brown wallet dropping from his other hand. Hallway fluorescent light behind him, face large and clear facing camera.",
-      "motion": "static camera; Zhang Wei speaks while waving the bills, laughs loudly, turns and slams the door",
+      "frame": "Vertical 9:16 medium close-up of Zhang Wei standing in the open doorway, red jacket, daylight room behind him. At chest height, well below his chin, he holds a fan of five crumpled RED Taiwanese 100-dollar banknotes (the NT$100 note is red / pinkish-red, never blue), his whole grinning face and mouth clearly visible above them. His other hand holds an open empty brown wallet. Hallway fluorescent light, face large and clear facing camera.",
+      "motion": "static camera; Zhang Wei speaks while tapping the red banknotes, then closes his fist on them and pushes them into his jacket pocket; empty hands, he laughs, turns and slams the door",
       "lines": [
         {
           "speaker": "zhang_wei",

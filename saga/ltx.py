@@ -2,7 +2,7 @@
 產線順序：分鏡 → 定妝 → 首幀 → 配音 → 這裡 → 自動剪輯。對嘴在生成時一起完成，不另外處理。
 每集顯卡費用上限 RF_LTX_USD（預設 4 美元）：每批送出前先估，會超過就停。"""
 from __future__ import annotations
-import base64, json, os, subprocess, tempfile, time
+import base64, json, os, re, subprocess, tempfile, time
 from pathlib import Path
 
 REPO = "Lightricks/LTX-2.5"
@@ -17,7 +17,7 @@ NEG = 'has_subtitles, subtitles, captions, burned-in text, Chinese characters, w
 PROMPT_SYS = "You write prompts for LTX-2.5, an audio-driven image-to-video model, for a realistic live-action vertical drama. Return JSON only."
 PROMPT_TASK = """For every shot below write ONE prompt (80–150 words, English, one flowing paragraph, present tense). The model already sees the first frame and hears the recorded voice; the prompt must tell it what happens next.
 Lessons from our tests:
-- Open with who speaks and that they speak right away, lips clearly forming every word. If the line is English, quote it. If it is Chinese, NEVER write Chinese characters or pinyin and never quote it (the model burns garbled subtitles into the picture): write that the person speaks Mandarin and give the meaning and tone in plain English without quotation marks. State the pauses between phrases. After the last word the mouth closes.
+- The recorded voice already drives the mouth. NEVER write what is being said: no quotes, no translation, no paraphrase, no summary of the meaning, no name of the language. The model paints any dialogue it reads into the picture as garbled subtitles. Describe only HOW the person talks: volume, speed, pauses (in seconds), emotion, jaw, lips opening and closing on every syllable, breath. Say who talks right away and that the mouth closes after the last word.
 - State the emotion from the very first moment. If the first frame shows a different expression, say it changes immediately.
 - If a hand or object covers the mouth, have it lowered at once so the whole mouth stays visible.
 - With two speakers say who talks first and that the other keeps the mouth closed and listens, then the turn changes.
@@ -25,6 +25,7 @@ Lessons from our tests:
 - The model loves to push in and cut heads and props off: say "The camera is locked on a tripod, no zoom" and which prop or person must stay in frame. Only use a gentle move if the action needs it.
 - Never mention subtitles, captions, text or writing at all, not even to forbid them.
 - Say where the eyes look, at the height of the other person's face; never at the ceiling or sky.
+- Props: a held object has exactly one fate in the shot (stays in the hand, or goes into a pocket, or is put down). Never throw, scatter, drop or wave paper or money, and never ask that a prop 'stays in frame' if it is put away.
 - One simple action, physically plausible, continuing the first frame. Describe concrete bodies and faces, never abstract ideas. No new people.
 - End with: Realistic live-action footage, natural skin.
 Shots (JSON, "at"/"dur" are seconds in the clip):
@@ -34,7 +35,7 @@ Return {"<shot id>": "<prompt>", ...}"""
 QC_TASK = """These are 10 frames in order (left to right, top row first) from one generated shot of a realistic drama.
 Intended: %s
 On-screen speech: %s
-Reject ONLY for a defect a viewer would notice: a face morphing into someone else, broken hands or bodies, the speaker's head cut off or mouth hidden for most of the line, clearly wrong emotion, a face or body turned away for most of the line, extra people, ANY burned-in subtitle or overlay text, or the speaker's mouth never opening.
+Reject ONLY for a defect a viewer would notice: a face morphing into someone else, broken hands or bodies, the speaker's head cut off or mouth hidden for most of the line, clearly wrong emotion, a face or body turned away for most of the line, extra people, a prop that vanishes, multiplies or jumps back into a hand, ANY burned-in subtitle or overlay text, or the speaker's mouth never opening.
 The camera moving although it was meant to be static, small missing gestures and a slightly different ending are NOT reasons to reject: an editor will crop and trim.
 Return JSON {"ok": true|false, "why": "<short, in Traditional Chinese>", "fix": "<one English sentence to add to the prompt>"}"""
 
@@ -134,7 +135,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
             h.log(f"   驗收 {i}：{'通過' if q['ok'] else '不通過'}｜{q.get('why', '')}")
             rep.setdefault(i, []).append(("✓ " if q["ok"] else "✗ ") + str(q.get("why", "")))
             if q["ok"] or i not in best: best[i] = f
-            if not q["ok"]: prompts[i] += " " + str(q.get("fix", "")); seed[i] = 131 + rnd; again.append(s)
+            if not q["ok"]: prompts[i] += " " + re.sub(r"[^.]*\b(subtitle|caption|text|lettering|words?)\w*\b[^.]*\.?", "", str(q.get("fix", "")), flags=re.I)   # 提到字幕反而誘發字幕; seed[i] = 131 + rnd; again.append(s)
         wait = again
         if not wait: break
     for s in todo:
