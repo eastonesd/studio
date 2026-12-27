@@ -1,7 +1,67 @@
-▶ 美術 set-cramped_rental_room-floor（第 1 次）：通過｜Photorealistic empty studio shot from a very low floor-level angle, showing worn vinyl tiles, cables, desk legs, bed base, peeling wallpaper and a grilled window, with no people or text.
-▶ 美術 set-cramped_rental_room-desk-green（第 1 次）：不通過｜The brief's key visual is broken: the left and middle monitors show rising lines rather than a steep plunge, there are no clear candlestick bars, and no emerald glow falls on the desk.
-▶ 美術 set-cramped_rental_room-desk-green（第 2 次）：通過｜Photorealistic empty studio with three green plunging-chart monitors on a wooden desk against the left wall, an emerald glow, keyboard, mouse and cables, peeling wallpaper, right-side window daylight,
-▶ 首幀 s01（第 1 次）：通過｜The expression is a smug half-smirk rather than a clear contemptuous sneer, which is minor；The frame cuts slightly below the waist at mid-thigh, which is minor and within one step
-▶ 首幀 s13（第 1 次）：通過｜A small wisp of steam floats in the background near the desk rather than rising clearly from the puddle (minor)
-▶ 記帳：ep02 2.75（claude 1.05、圖片 1.70）；ep03 1.87（claude 0.67、圖片 1.19）；ep04 2.85（claude 1.15、圖片 1.69）；合計約 7.46 美元
-▶ 本集累計可靈扣點：0；耗時 2.8 分
+   配音過長（18.8 秒，上限 6.2），改用第 2 種寫法
+   配音過長（8.8 秒，上限 6.2），改用第 3 種寫法
+▶ 配音 s01 第 1 句（Orus）
+   配音過長（17.5 秒，上限 4.2），改用第 2 種寫法
+   配音過長（6.0 秒，上限 4.2），改用第 3 種寫法
+▶ 配音 s02 第 1 句（Orus）
+   配音過長（12.8 秒，上限 4.2），改用第 2 種寫法
+   配音過長（5.7 秒，上限 4.2），改用第 3 種寫法
+▶ 配音 s02 第 2 句（Orus）
+   配音過長（18.2 秒，上限 4.5），改用第 2 種寫法
+   配音過長（9.2 秒，上限 4.5），改用第 3 種寫法
+▶ 配音 s03 第 1 句（Algenib）
+   配音過長（11.3 秒，上限 3.2），改用第 2 種寫法
+   配音過長（4.1 秒，上限 3.2），改用第 3 種寫法
+▶ 配音 s04 第 1 句（Orus）
+   配音過長（18.0 秒，上限 3.9），改用第 2 種寫法
+   配音過長（5.8 秒，上限 3.9），改用第 3 種寫法
+▶ 配音 s04 第 2 句（Orus）
+   配音過長（21.6 秒，上限 4.2），改用第 2 種寫法
+   配音過長（8.8 秒，上限 4.2），改用第 3 種寫法
+▶ 配音 s05 第 1 句（Charon）
+   配音過長（18.5 秒，上限 4.9），改用第 2 種寫法
+   配音過長（9.2 秒，上限 4.9），改用第 3 種寫法
+▶ 配音 s05 第 2 句（Charon）
+   配音過長（18.1 秒，上限 4.5），改用第 2 種寫法
+   配音過長（7.5 秒，上限 4.5），改用第 3 種寫法
+▶ 配音 s06 第 1 句（Charon）
+   配音過長（15.7 秒，上限 4.2），改用第 2 種寫法
+   配音過長（6.1 秒，上限 4.2），改用第 3 種寫法
+▶ 配音 s07 第 1 句（Orus）
+   配音過長（15.1 秒，上限 3.9），改用第 2 種寫法
+   配音過長（4.6 秒，上限 3.9），改用第 3 種寫法
+▶ 配音 s07 第 2 句（Orus）
+   配音過長（17.2 秒，上限 3.5），改用第 2 種寫法
+   配音過長（5.7 秒，上限 3.5），改用第 3 種寫法
+▶ 配音 s08 第 1 句（Algenib）
+   配音過長（15.2 秒，上限 3.9），改用第 2 種寫法
+   配音過長（6.6 秒，上限 3.9），改用第 3 種寫法
+▶ 配音 s08 第 2 句（Algenib）
+   配音過長（16.9 秒，上限 5.9），改用第 2 種寫法
+   配音過長（8.4 秒，上限 5.9），改用第 3 種寫法
+▶ 配音 s09 第 1 句（Orus）
+   配音過長（15.9 秒，上限 3.5），改用第 2 種寫法
+   配音過長（7.0 秒，上限 3.5），改用第 3 種寫法
+▶ 配音 s10 第 1 句（Algenib）
+   配音過長（16.4 秒，上限 3.2），改用第 2 種寫法
+▶ 記帳：ep02 2.96（claude 1.05、圖片 1.70、配音 0.21）；ep03 1.87（claude 0.67、圖片 1.19）；ep04 2.85（claude 1.15、圖片 1.69）；合計約 7.67 美元
+▶ 本集累計可靈扣點：0；耗時 10.1 分
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 855, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 833, in main
+    report["voices"] = stage_voice(st, a.ep, script, {x[2:] for x in redo if x.startswith("v-")} if a.stage == "retake" else redo)  # retake：v-s10 才重錄 s10 的配音
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 567, in stage_voice
+    tts(ln["text"], v, ln.get("delivery", "natural, dramatic"), out)
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 230, in tts
+    _tts_once(pr, voice, out)
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 169, in _tts_once
+    j = gemini(TTS_MODEL, {
+        ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 144, in gemini
+    raise RuntimeError(f"Gemini {model} 連續忙線")
+RuntimeError: Gemini gemini-3.8-flash-tts 連續忙線
