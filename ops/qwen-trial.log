@@ -1,62 +1,51 @@
 ▶ Qwen 配音
-   配音模型就緒（40 秒）
-   14 句完成，顯卡 216 秒，約 0.11 美元
-   s01-l1 design：{"right": 1.0, "sim": 0.95, "secs": 3.2, "heard": "全部报仓账户归零"}
-   s01-l1 clone：{"right": 1.0, "sim": 0.98, "secs": 2.64, "heard": "全部报仓账户归零"}
-   s02-l1 design：{"right": 1.0, "sim": 0.98, "secs": 3.04, "heard": "名牌全是骗我的"}
-   s02-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 2.8, "heard": "名牌全是骗我的"}
-   s03-l1 design：{"right": 1.0, "sim": 0.95, "secs": 2.88, "heard": "二十八岁活活饿死"}
-   s03-l1 clone：{"right": 1.0, "sim": 0.98, "secs": 3.52, "heard": "二十八岁活活饿死"}
-   s04-l1 design：{"right": 1.0, "sim": 0.97, "secs": 2.24, "heard": "我……没死?"}
-   s04-l1 clone：{"right": 1.0, "sim": 0.98, "secs": 1.84, "heard": "我没死"}
-   s05-l1 design：{"right": 1.0, "sim": 0.98, "secs": 2.4, "heard": "五年前我重生了"}
-   s05-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 2.24, "heard": "五年前我重生了"}
-   s06-l1 design：{"right": 1.0, "sim": 0.98, "secs": 3.92, "heard": "鹿鱼 装死哦 还钱啦"}
-   s06-l1 clone：{"right": 0.88, "sim": 0.99, "secs": 4.16, "heard": "陆宇 装死哦 还钱了"}
-   s07-l1 design：{"right": 1.0, "sim": 0.98, "secs": 3.28, "heard": "欠豪哥的三十万今天交出来"}
-   s07-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 2.8, "heard": "欠豪哥的三十万今天交出来"}
-   s08-l1 design：{"right": 1.0, "sim": 0.98, "secs": 2.96, "heard": "那只股票是你抱我买的"}
-   s08-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 2.56, "heard": "那只股票是你抱我买的"}
-   s09-l1 design：{"right": 1.0, "sim": 0.98, "secs": 5.12, "heard": "愿赌服输啦哟还藏钱"}
-   s09-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 3.36, "heard": "愿赌服输啦哟还藏钱"}
-   s10-l1 design：{"right": 1.0, "sim": 0.98, "secs": 3.2, "heard": "放下那是我最後的飯前"}
-   s10-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 2.64, "heard": "放下那是我最后的饭钱"}
-   s10-l2 design：{"right": 1.0, "sim": 0.98, "secs": 1.92, "heard": "穷鬼还想吃饭"}
-   s10-l2 clone：{"right": 1.0, "sim": 0.99, "secs": 1.6, "heard": "穷鬼还想吃饭"}
-   s11-l1 design：{"right": 1.0, "sim": 0.99, "secs": 3.52, "heard": "才五百 三天内凑齐 不然你完了"}
-   s11-l1 clone：{"right": 1.0, "sim": 0.99, "secs": 4.64, "heard": "才五百三天内凑齐不然你完了"}
-   s12-l1 design：{"right": 1.0, "sim": 0.96, "secs": 5.6, "heard": "定巴菲特系统已绑定"}
-   s12-l1 clone：{"right": 1.0, "sim": 0.98, "secs": 3.92, "heard": "顶巴菲特系统已绑定"}
-   s12-l2 design：{"right": 1.0, "sim": 0.98, "secs": 3.28, "heard": "張偉 我們走著瞧"}
-   s12-l2 clone：{"right": 0.86, "sim": 0.99, "secs": 2.16, "heard": "张伟 我们走着瞧"}
+   配音模型就緒（4 秒）
+   14 句完成，顯卡 250 秒，約 0.12 美元
+   s01-l1 design：{"right": 1.0, "hz": 76, "secs": 2.72, "heard": "全部报仓账户归零"}
+   s01-l1 clone：{"right": 1.0, "hz": 74, "secs": 2.96, "heard": "全部包仓 账户归零"}
+   s02-l1 design：{"right": 1.0, "hz": 147, "secs": 3.2, "heard": "名牌全是骗我的"}
+   s02-l1 clone：{"right": 1.0, "hz": 0, "secs": 2.24, "heard": "名牌全是骗我的"}
+   s03-l1 design：{"right": 1.0, "hz": 80, "secs": 2.48, "heard": "二十八岁活活饿死"}
+   s03-l1 clone：{"right": 1.0, "hz": 77, "secs": 3.36, "heard": "二十八岁活活饿死"}
+   s04-l1 design：{"right": 1.0, "hz": 217, "secs": 2.0, "heard": "我…沒死"}
+   s04-l1 clone：{"right": 1.0, "hz": 212, "secs": 2.72, "heard": "我 没死"}
+   s05-l1 design：{"right": 1.0, "hz": 250, "secs": 2.08, "heard": "五年前?我重生了!"}
+   s05-l1 clone：{"right": 1.0, "hz": 0, "secs": 2.24, "heard": "五年前 我重生了"}
+   s06-l1 design：{"right": 0.88, "hz": 280, "secs": 3.92, "heard": "鹿鱼 装死哦 还钱了"}
+   s06-l1 clone：{"right": 1.0, "hz": 226, "secs": 3.44, "heard": "鹿鱼 装死哦 还钱啦"}
+   s07-l1 design：{"right": 1.0, "hz": 265, "secs": 3.28, "heard": "欠豪哥的三十万今天交出来"}
+   s07-l1 clone：{"right": 1.0, "hz": 127, "secs": 2.96, "heard": "欠豪哥的三十万今天交出来"}
+   s08-l1 design：{"right": 1.0, "hz": 178, "secs": 3.12, "heard": "那只股票是你抱我买的"}
+   s08-l1 clone：{"right": 1.0, "hz": 143, "secs": 3.04, "heard": "那只股票是你抱我买的"}
+   s09-l1 design：{"right": 0.89, "hz": 287, "secs": 3.6, "heard": "愿赌服输了哟 还藏钱"}
+   s09-l1 clone：{"right": 1.0, "hz": 188, "secs": 3.04, "heard": "愿赌服输啦哟 还藏钱"}
+   s10-l1 design：{"right": 1.0, "hz": 226, "secs": 2.48, "heard": "放下那是我最後的飯錢"}
+   s10-l1 clone：{"right": 1.0, "hz": 0, "secs": 2.32, "heard": "放下那是我最后的饭钱"}
+   s10-l2 design：{"right": 1.0, "hz": 226, "secs": 1.28, "heard": "窮鬼還想吃飯"}
+   s10-l2 clone：{"right": 1.0, "hz": 200, "secs": 1.68, "heard": "穷鬼还想吃饭"}
+   s11-l1 design：{"right": 1.0, "hz": 211, "secs": 3.68, "heard": "才五百三天内凑齐不然你完了"}
+   s11-l1 clone：{"right": 1.0, "hz": 119, "secs": 3.68, "heard": "才五百三天内凑齐不然你完了"}
+   s12-l1 design：{"right": 1.0, "hz": 88, "secs": 4.48, "heard": "顶巴菲特系统已绑定"}
+   s12-l1 clone：{"right": 1.0, "hz": 77, "secs": 3.84, "heard": "钉 巴菲特系统已绑定"}
+   s12-l2 design：{"right": 0.71, "hz": 297, "secs": 2.0, "heard": "政委 我们走着瞧"}
+   s12-l2 clone：{"right": 1.0, "hz": 0, "secs": 2.56, "heard": "張偉 我們走著瞧"}
 ▶ Qwen 首幀
-   圖像模型就緒（201 秒）
-   畫 12 張：載入 149 秒、作畫 83 秒，約 0.21 美元
-   驗收 s01：不通過｜The frame shows garbled visible text on the monitors and noodle cups, five monitors instead of three with rising rather than plunging charts, and odd white patches on the hoodie that break wardrobe co
-   驗收 s02：不通過｜This is a medium shot rather than the tight close-up the brief calls for, Lu Yu does not look gaunt, and his hoodie reads as a torn black jacket with artificial-looking faceted shading instead of the 
-   驗收 s03：不通過｜Lu Yu lies on his back rather than his side, the noodle cups are full instead of empty, and the angle is high-oblique rather than a true overhead top-down shot.
-   驗收 s04：通過｜Lu Yu's short black hair, clean-shaven face and grey zip hoodie over a white tee match the reference, he lies eyes-shut in sunlight by a dirty window and peeling wallpaper, and there are no anatomy, C
-   驗收 s05：不通過｜The frame is rendered in an anime/painted style rather than live-action photography, and the monitors are on, showing charts, when the brief requires them off.
-   驗收 s06：通過｜Zhang Wei matches the reference (yellow fringe, red jacket, silver chains, striped black track pants) and stands in the kicked-open doorway with one leg raised under fluorescent hallway light, though 
-   驗收 s07：通過｜Zhang Wei's yellow hair with dark roots, red jacket, silver chains and striped track pants match the reference, and the low-angle lean, finger jab at the lens, side morning light and cluttered room ar
-   驗收 s08：不通過｜The frame is a wide medium shot rather than the briefed close-up, he gazes into the lens instead of up at off-screen Zhang Wei, and the half-face hard shadow is missing.
-   驗收 s09：不通過｜The key action is missing because he leans on the desk instead of shrugging, the framing is wider than a medium close-up, and odd dark speckle artifacts mar his cheek.
-   驗收 s10：不通過｜The key action is wrong: Zhang Wei's free hand rests on his own chest instead of holding Lu Yu off, Lu Yu's finger touches the wallet instead of stopping short, and Zhang Wei grins with teeth showing 
-   驗收 s11：不通過｜A black crack-like streak mars the right side of his face, which is absent from the reference and reads as a rendering artifact; the shot is also wider than the requested medium close-up.
-   驗收 s12：不通過｜This is a wide shot rather than the briefed close-up, and the room is not dim since the bright window and glowing monitors dominate, leaving his lowered face lit rather than in shadow.
-   畫 9 張：載入 0 秒、作畫 61 秒，約 0.07 美元
-   驗收 s01：不通過｜The candlestick charts are rising instead of plunging, there are five-plus monitors instead of three plus a blue screen spoiling the red-only lighting, the hoodie has odd white paint-like patches, and
-   驗收 s02：不通過｜The frame is a medium shot rather than the briefed tight close-up, and the hoodie is black and heavily shredded instead of the reference's worn dark grey zip hoodie.
-   驗收 s03：不通過｜Lu Yu lies on his back gripping the phone instead of on his side with it near his open hand, the angle is high rather than top-down, and the cups and printouts carry visible text.
-   驗收 s05：不通過｜The frame is an illustrated, painted style rather than live-action, and it breaks the brief: the monitors are on showing charts instead of off, plus legible text appears on the phone and screens.
-   驗收 s08：不通過｜Identity and wardrobe match, but the frame is a medium-wide shot rather than the briefed close-up, and the half-face hard shadow and upward eyeline to off-screen Zhang Wei are missing.
-   驗收 s09：不通過｜The key shrugging action is missing because he leans on the desk instead, and an unexplained black splatter mark on his cheek breaks face continuity with the reference.
-   驗收 s10：不通過｜Zhang Wei's free palm rests on his own chest instead of holding Lu Yu off, and Lu Yu's fingertip touches the wallet rather than stopping a hand's width short, so the key action is wrong.
-   驗收 s11：不通過｜A black streak artifact runs down his face from hairline to neck, and the fan shows roughly seven or eight banknotes instead of the five in the brief.
-   驗收 s12：通過｜Lu Yu matches the reference in hair, dark hoodie, white tee and jeans, and the key elements are present: floor sitting against the peeling wall, empty wallet, warm glow and dust, though the framing is
-▶ Qwen 定妝照
-   圖像模型就緒（217 秒）
-   畫 2 張：載入 88 秒、作畫 8 秒，約 0.10 美元
-   chen_tianhao：(True, 'Exactly one photoreal East Asian man with a slicked-back dark brown pompadour, smug smirk, gold watch, navy three-piece suit and wine-red silk tie, with no visible deformities or text.')
-   su_qing：(True, 'One photoreal East Asian woman with long wavy jet-black hair, a beige double-breasted trench over a white blouse, and small silver hoops matches the brief with no artifacts or text, though she may rea')
-▶ Qwen 試作完成，顯卡約 0.64 美元
+— fast
+   圖像模型就緒（7 秒）
+   畫 6 張：載入 93 秒、作畫 72 秒，約 0.16 美元
+   驗收 s02：不通過｜The 'bony hand' is rendered as a literal exposed skeleton and the neck and chest have a CGI-looking lattice texture, which counts as a deformed hand and body that the brief never asked for.
+   驗收 s03：不通過｜The hoodie has an unnatural peeling, flaking artifact texture, the noodle cups show garbled visible text, there are only three cups instead of dozens, and he lies on his back rather than his side.
+   驗收 s05：不通過｜The phone is rendered as a duplicated, detached glowing screen floating beside the handset, the lock-screen date is not visible, and the background is a tidy bedroom rather than a cluttered studio wit
+   驗收 s09：通過｜Zhang Wei's blond hair, red jacket, black tee and silver chain match the brief, and the shrug, leather wallet on the desk, window daylight and dust are all present with no visible anatomical defects o
+   驗收 s10：不通過｜Key blocking is missing: Zhang Wei holds the wallet close to his face instead of high at arm's length, his other palm is not on Lu Yu's chest, and his eyes are closed rather than looking down; there i
+   驗收 s11：不通過｜The banknotes are mainland Chinese RMB 100-yuan notes (Mao portrait), not the Taiwanese NT$100 notes the brief requires, and the fan appears to hold six notes instead of five.
+— full
+   圖像模型就緒（5 秒）
+   畫 6 張：載入 34 秒、作畫 395 秒，約 0.38 美元
+   驗收 s02：不通過｜Lu Yu's white crew-neck T-shirt from the reference is missing, leaving bare chest under the hoodie, which is a clear wardrobe continuity break even though the face, hair, hand, lighting and action mat
+   驗收 s03：不通過｜Key brief elements are missing: he lies on his back instead of his side, there are only a couple of cups rather than dozens of noodle cups, and the hoodie is heavily torn with a reddish stain that sug
+   驗收 s05：不通過｜The setting is a plain bedroom instead of a cluttered studio with monitors, the lock screen shows no date, and the actor looks noticeably older and more weathered than the youthful reference.
+   驗收 s09：不通過｜The candidate's face looks noticeably older and more weathered than the youthful reference, and his head is bowed in a wince rather than a three-quarter dismissive sneer.
+   驗收 s10：不通過｜Lu Yu is gripping the wallet instead of falling short, Zhang Wei holds it at his chest rather than high with a palm on Lu Yu's chest, and the hands around his waist look tangled and extra.
+   驗收 s11：不通過｜He holds about seven or eight Chinese RMB 100-yuan notes with Mao's portrait instead of five red Taiwanese NT$100 notes, held up near his chin rather than at chest height.
+▶ Qwen 試作完成，顯卡約 0.82 美元
