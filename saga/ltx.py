@@ -35,7 +35,7 @@ Return {"<shot id>": "<prompt>", ...}"""
 QC_TASK = """These are 10 frames in order (left to right, top row first) from one generated shot of a realistic drama.
 Intended: %s
 On-screen speech: %s
-Reject ONLY for a defect a viewer would notice: a face morphing into someone else, broken hands or bodies, the speaker's head cut off or mouth hidden for most of the line, clearly wrong emotion, a face or body turned away for most of the line, extra people, a prop that vanishes, multiplies or jumps back into a hand, ANY burned-in subtitle or overlay text, or the speaker's mouth never opening.
+Reject ONLY for a defect a viewer would notice: a face morphing into someone else, broken hands or bodies, the speaker's head cut off or mouth hidden for most of the line, clearly wrong emotion, a face or body turned away for most of the line, extra people, a prop that vanishes, multiplies or jumps back into a hand, ANY burned-in subtitle or overlay text, or the speaker's mouth never opening. Follow every held object frame by frame: if it ends up with the wrong person or against the intended action, reject.
 The camera moving although it was meant to be static, small missing gestures and a slightly different ending are NOT reasons to reject: an editor will crop and trim.
 Return JSON {"ok": true|false, "why": "<short, in Traditional Chinese>", "fix": "<one English sentence to add to the prompt>"}"""
 
@@ -129,9 +129,12 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
                 if i not in best: again.append(s)
                 continue
             f = st.dir / f"ltx-{i}-r{rnd}.mp4"; f.write_bytes(res[i]); j = st.dir / f"ltx-{i}-q.jpg"; _sheet(f, j)
-            try:
-                q = h._extract_json(h.claude([{"type": "text", "text": QC_TASK % (s["motion"], json.dumps([x["ln"]["text"] for x in talk(s)], ensure_ascii=False) or "none")}, h.img_block(j, 1500)], max_tokens=600))
-            except Exception as x: q = {"ok": True, "why": f"驗收略過（{type(x).__name__}）"}
+            q = None
+            for _ in range(3):   # 驗收一定要有結論，讀不懂就再問
+                try:
+                    q = h._extract_json(h.claude([{"type": "text", "text": QC_TASK % (s["motion"], json.dumps([x["ln"]["text"] for x in talk(s)], ensure_ascii=False) or "none") + "\nInside the JSON strings use no double quotes."}, h.img_block(j, 1500)], max_tokens=1500)); q["ok"]; break
+                except Exception as x: h.log(f"   驗收 {i} 讀不懂（{type(x).__name__}），再問一次"); q = None
+            q = q or {"ok": False, "why": "驗收三次都沒有結論", "fix": ""}
             h.log(f"   驗收 {i}：{'通過' if q['ok'] else '不通過'}｜{q.get('why', '')}")
             rep.setdefault(i, []).append(("✓ " if q["ok"] else "✗ ") + str(q.get("why", "")))
             if q["ok"] or i not in best: best[i] = f

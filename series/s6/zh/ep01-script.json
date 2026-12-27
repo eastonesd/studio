@@ -187,7 +187,7 @@
         "zhang_wei"
       ],
       "frame": "Vertical 9:16 medium two-shot, daylight. On the left Lu Yu in the dark grey hoodie lunges upward with his whole body, right arm stretched to the limit, fingertips stopping a hand's width short of a worn brown wallet. His face is turned three-quarters to camera, FURIOUS and DESPERATE: brows slammed together, eyes blazing at the wallet, mouth wide open mid-shout, teeth visible, neck tendons straining. Absolutely no smile. On the right Zhang Wei in the red jacket holds the wallet high at arm's length, leaning back, his other palm planted on Lu Yu's chest holding him off, looking down at him with a contemptuous smirk, lips closed. Both whole faces large and clear. Peeling beige wall behind.",
-      "motion": "static camera; Lu Yu shouts in rage and jumps and grabs for the wallet again and again but cannot reach it, Zhang Wei keeps pulling it higher; then Zhang Wei speaks and shoves him back",
+      "motion": "static camera; Lu Yu shouts in rage and claws upward but NEVER touches the wallet; the wallet stays in Zhang Wei's raised fist from the first frame to the last (reject if Lu Yu ever holds it); then Zhang Wei talks with a sneer, face visible",
       "lines": [
         {
           "speaker": "lu_yu",
