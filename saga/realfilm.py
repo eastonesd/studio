@@ -131,11 +131,11 @@ def img_block(path: Path, max_side: int = 1280) -> dict:
 def gemini(model: str, body: dict) -> dict:
     key = os.environ["GEMINI_API_KEY"].strip()
     ledger.check()
-    for attempt in range(5):
+    for attempt in range(9):
         r = requests.post(f"{GEMINI}/models/{model}:generateContent", json=body, timeout=300,
                           headers={"x-goog-api-key": key})
         if r.status_code in (429, 500, 503):
-            time.sleep(15 * (attempt + 1))
+            time.sleep(min(90, 15 * (attempt + 1)))
             continue
         if r.status_code != 200:
             raise RuntimeError(f"Gemini {model} HTTP {r.status_code}: {r.text[:400]}")
@@ -165,9 +165,10 @@ def nano_banana(prompt: str, refs: list[Path], out: Path, aspect: str = "9:16") 
     return False
 
 
-def _tts_once(prompt: str, voice: str, out: Path):
+def _tts_once(text: str, voice: str, out: Path, style: str = ""):
+    """3.8 版會把 text 整段照唸：演法一定要放 speechMetadata.style，不能寫進 text"""
     j = gemini(TTS_MODEL, {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"role": "user", "parts": [{"text": text, **({"speechMetadata": {"style": style}} if style else {})}]}],
         "generationConfig": {"responseModalities": ["AUDIO"],
                              "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
     part = j["candidates"][0]["content"]["parts"][0]
@@ -216,23 +217,17 @@ def spoken_secs(text: str) -> float:
 
 
 def tts(text: str, voice: str, style: str, out: Path):
-    """語音模型容易把表演指示也唸出來：用導演筆記格式，並以長度檢查；太長就退回只唸台詞"""
-    if LANG == "zh":
-        limit = len(re.sub(r"[^\w]", "", text)) / 3.0 + 1.2
-        prompts = [f"只唸出「台詞」底下那一句，絕對不要唸出筆記。\n### 導演筆記\n口音：台灣國語，自然口語\n表演：{style}\n### 台詞\n{text}",
-                   f"用台灣國語、{style.strip().rstrip('。.')}地說：{text}", text]
-    else:
-        limit = len(text.split()) / 1.8 + 1.2
-        prompts = [f"Read aloud ONLY the line under TRANSCRIPT. Never read the notes.\n"
-                   f"### DIRECTOR'S NOTES\nPerformance: {style}\n### TRANSCRIPT\n{text}",
-                   f"Say {style.strip().rstrip('.')}: {text}", text]
-    for i, pr in enumerate(prompts):
-        _tts_once(pr, voice, out)
+    """演法放風格欄；長度明顯超過台詞就再錄一次，最後退回不給演法"""
+    style = style.strip().rstrip("。.")
+    limit = (len(re.sub(r"[^\w]", "", text)) / 2.4 + 1.6) if LANG == "zh" else (len(text.split()) / 1.6 + 1.5)
+    for i, sty in enumerate([style, style, ""]):
+        _tts_once(text, voice, out, sty)
         d = dur(out)
         if d <= limit:
+            log(f"   配音 {d:.1f} 秒｜{sty or '（無演法）'}")
             return
-        log(f"   配音過長（{d:.1f} 秒，上限 {limit:.1f}），改用第 {i + 2} 種寫法")
-    log("   ⚠️ 三種寫法都偏長，保留最後一版")
+        log(f"   配音過長（{d:.1f} 秒，上限 {limit:.1f}），重錄")
+    log("   ⚠️ 三次都偏長，保留最後一版")
 
 
 # ── 可靈 ───────────────────────────────────────────────────────
