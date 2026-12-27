@@ -45,7 +45,7 @@ jobs:
        github.event.comment.user.login == github.repository_owner &&
        contains(github.event.issue.labels.*.name, '新劇'))
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 340
     env:
       GH_TOKEN: ${{ github.token }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -84,7 +84,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json; j = json.load(open("ops/realfilm.json"))
-          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","kling"),("usd","4"),("voice","gemini"),("cast","gemini")]:
+          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","kling"),("usd","4"),("voice","gemini"),("cast","gemini"),("batch",""),("cap","")]:
               print(f"{k}={j.get(k, d)}")
           PY
           elif [ "${{ github.event_name }}" = "issue_comment" ]; then
@@ -106,10 +106,17 @@ jobs:
           RF_LTX_USD: ${{ steps.p.outputs.usd }}
           RF_VOICE: ${{ steps.p.outputs.voice }}
           RF_CAST: ${{ steps.p.outputs.cast }}
+          RF_BATCH: ${{ steps.p.outputs.batch }}
+          RF_CAP: ${{ steps.p.outputs.cap }}
         run: |
-          python -m saga.realfilm "${{ steps.p.outputs.stage }}" --slug "${{ steps.p.outputs.slug }}" \
-            --ep "${{ steps.p.outputs.ep }}" --secs "${{ steps.p.outputs.secs }}" --redo "${{ steps.p.outputs.redo }}" --lang "${{ steps.p.outputs.lang }}" 2>&1 | tee rf.log
-          exit ${PIPESTATUS[0]}
+          # ep 可寫多集："2,3,4"，依序做；每集各有一份日誌
+          RC=0; : > rf.log
+          for E in $(echo "${{ steps.p.outputs.ep }}" | tr ',' ' '); do
+            python -m saga.realfilm "${{ steps.p.outputs.stage }}" --slug "${{ steps.p.outputs.slug }}" \
+              --ep "$E" --secs "${{ steps.p.outputs.secs }}" --redo "${{ steps.p.outputs.redo }}" --lang "${{ steps.p.outputs.lang }}" 2>&1 | tee "rf-$E.log"
+            C=${PIPESTATUS[0]}; [ "$C" -ne 0 ] && RC=$C; cat "rf-$E.log" >> rf.log
+          done
+          exit $RC
       - name: 回報到劇集
         if: always() && steps.p.outputs.issue != ''
         run: |
@@ -127,6 +134,6 @@ jobs:
       - name: 回寫日誌
         if: always()
         run: |
-          mkdir -p ops && cp rf.log "ops/realfilm-${{ steps.p.outputs.slug }}-ep${{ steps.p.outputs.ep }}.log" 2>/dev/null || true
+          mkdir -p ops && for f in rf-*.log; do [ -f "$f" ] && cp "$f" "ops/realfilm-${{ steps.p.outputs.slug }}-ep${f#rf-}"; done || true
           git config user.name "saga-bot"; git config user.email "saga-bot@users.noreply.github.com"
           git add -f ops/*.log; git diff --cached --quiet || (git commit -qm "仿真人產線日誌 [skip ci]" && git pull -q --rebase && git push -q)

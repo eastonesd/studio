@@ -23,6 +23,7 @@ from pathlib import Path
 
 import requests
 
+from . import ledger
 from .llm import _extract_json
 from .paths import read_json
 
@@ -30,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / "build" / "rf"
 LANG = os.environ.get("RF_LANG", "en")  # en＝英語版（DramaBox）；zh＝台灣國語版
 CLAUDE_MODEL = os.environ.get("RF_CLAUDE_MODEL", "claude-opus-5-5")
-IMAGE_MODEL = os.environ.get("RF_IMAGE_MODEL", "gemini-nano-banana-2.1")
+IMAGE_MODEL = os.environ.get("RF_IMAGE_MODEL", "gemini-nano-banana-3")
 TTS_MODEL = os.environ.get("RF_TTS_MODEL", "gemini-3.8-flash-tts")
 ENGINE = os.environ.get("RF_ENGINE") or "kling"  # kling＝可靈（付費）；ltx＝LTX-2.5 開源模型，跑 Modal 顯卡
 KLING_BASE = "https://api-singapore.klingai.com"
@@ -102,6 +103,7 @@ def claude(content, system: str = "", max_tokens: int = 16000) -> str:
             "messages": [{"role": "user", "content": content}]}
     if system:
         body["system"] = system
+    ledger.check()
     for attempt in range(4):
         r = requests.post("https://api.anthropic.com/v1/messages", json=body, timeout=600,
                           headers={"x-api-key": key, "anthropic-version": "2023-06-01"})
@@ -110,6 +112,7 @@ def claude(content, system: str = "", max_tokens: int = 16000) -> str:
             continue
         if r.status_code != 200:
             raise RuntimeError(f"Claude HTTP {r.status_code}: {r.text[:400]}")
+        ledger.claude(CLAUDE_MODEL, r.json().get("usage", {}))
         return "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
     raise RuntimeError("Claude 連續忙線")
 
@@ -127,6 +130,7 @@ def img_block(path: Path, max_side: int = 1280) -> dict:
 # ── Gemini（Nano Banana／配音）─────────────────────────────────
 def gemini(model: str, body: dict) -> dict:
     key = os.environ["GEMINI_API_KEY"].strip()
+    ledger.check()
     for attempt in range(5):
         r = requests.post(f"{GEMINI}/models/{model}:generateContent", json=body, timeout=300,
                           headers={"x-goog-api-key": key})
@@ -135,6 +139,7 @@ def gemini(model: str, body: dict) -> dict:
             continue
         if r.status_code != 200:
             raise RuntimeError(f"Gemini {model} HTTP {r.status_code}: {r.text[:400]}")
+        ledger.gemini(model, r.json().get("usageMetadata", {}))
         return r.json()
     raise RuntimeError(f"Gemini {model} 連續忙線")
 
@@ -309,6 +314,10 @@ SCRIPT_TASK_ZH = """把第 {ep} 集改編成約 {secs} 秒的直式寫實真人�
 - 台灣細節要正確：100 元鈔票是紅色、500 元是咖啡色、1000 元是藍色；frame 提到鈔票必須寫明顏色與面額。
 - 道具要連戲：同一鏡只給道具一個去向（拿著、收進口袋或放下），不要甩、拋、撒；下一鏡的道具位置要接得上。
 - 角色維持原本的中文名字；另給每個角色一個 "en_name"（姓名拼音，例如 "Chen Feng"），只給畫面提示用。
+- 這是既有劇本：劇情順序、角色關係、關鍵台詞的意思、開場鉤子和結尾懸念都照本集大綱與舊版分鏡，不可新增或刪掉情節；只把舊版較碎的鏡頭合併、台詞修順。
+- 台股漲是紅色、跌是綠色。畫面不要靠螢幕上的文字說故事：手機和螢幕只看得到走勢線、色塊，不寫可讀的字；重要數字放在台詞裡。系統出現時用柔和的金色光映在主角臉上表現，不畫浮空介面。
+- 不直接拍跳樓、自傷或血；威脅只用台詞和表情。
+- 兩人有肢體接觸時，frame 要寫清楚誰的哪隻手放在誰身上哪裡。每鏡只有一個主要動作。
 - 只回傳 JSON：
 {{"title": "劇名：副標", "logline": "...", "characters": {{"<id>": {{"en_name": "...", "voice_gender": "male|female", "voice_age": "20s|30s|50s", "voice_quality": "例如 低沉沙啞"}}}},
   "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "time": "day|night", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
@@ -332,6 +341,9 @@ def stage_script(st: Store, slug: str, ep: int, secs: int, force: bool) -> dict:
                                 bible=json.dumps(bible, ensure_ascii=False),
                                 outline=json.dumps(outline, ensure_ascii=False),
                                 old=json.dumps(old, ensure_ascii=False)[:12000])
+    prev = f"ep{ep - 1:02d}-script.json"
+    if st.has(prev):
+        prompt += "\n\n上一集最後兩鏡（這一集的服裝、位置、道具要接得上）：\n" + json.dumps(read_json(st.get(prev))["shots"][-2:], ensure_ascii=False)
     log("▶ Claude 編寫分鏡（" + LANG + "）…")
     t0 = time.time()
     script = _extract_json(claude(prompt, SCRIPT_SYS_ZH if LANG == "zh" else SCRIPT_SYS))
@@ -438,34 +450,8 @@ def frame_prompt(slug: str, script: dict, s: dict, cast: dict) -> tuple[str, lis
 
 
 def stage_frames(st: Store, slug: str, ep: int, script: dict, cast: dict, redo: set) -> dict:
-    bible = read_json(ROOT / "series" / slug / "bible.json")
-    locs = {l["id"]: l["visual"] for l in bible.get("locations", [])}
-    chars = {c["id"]: c for c in bible["characters"]}
-    names = script.get("characters", {})
-    report = {}
-    for s in script["shots"]:
-        name = f"ep{ep:02d}-{s['id']}.png"
-        if s["id"] in redo:
-            st.drop(name)
-        if st.has(name):
-            continue
-        prompt, who = frame_prompt(slug, script, s, cast)
-        out = st.dir / name
-        tries = []
-        for attempt in range(3):
-            log(f"▶ 首幀 {s['id']}（第 {attempt + 1} 次）")
-            if not nano_banana(prompt, [cast[c] for c in who], out):
-                tries.append("no image")
-                continue
-            ok, why = qc(out, [(names.get(c, {}).get("en_name", c), cast[c]) for c in who], s["frame"])
-            tries.append(("✓ " if ok else "✗ ") + why)
-            log(f"   驗收：{'通過' if ok else '不通過'}｜{why}")
-            if ok:
-                break
-            prompt += f"\nThe previous attempt was rejected: {why} Fix that."
-        report[s["id"]] = tries
-        st.put(out)
-    return report
+    from . import art  # 場景照、道具照、構圖與肢體驗收
+    return art.frames(st, slug, ep, script, cast, redo, sys.modules[__name__])
 
 
 # ── 4. 可靈 3.0 動畫 ───────────────────────────────────────────
@@ -566,6 +552,9 @@ def stage_voice(st: Store, ep: int, script: dict, redo: set) -> dict:
         from . import qwen
         return qwen.stage_voice(st, ep, script, redo, sys.modules[__name__])
     voices = script.setdefault("voices", cast_voices(script))
+    pin = ROOT / "series" / st.tag.split("-")[1] / LANG / "voices.json"  # 整季固定：同一角色每集同一把聲音
+    if pin.exists():
+        voices.update(read_json(pin))
     for s in script["shots"]:
         for i, ln in enumerate(s.get("lines", [])):
             name = f"ep{ep:02d}-{s['id']}-l{i + 1}.wav"
@@ -814,7 +803,7 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
 # ── 主流程 ─────────────────────────────────────────────────────
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx", "reshoot", "retake"])
+    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx", "reshoot", "retake", "preview", "shoot"])
     ap.add_argument("--slug", required=True)
     ap.add_argument("--ep", type=int, required=True)
     ap.add_argument("--secs", type=int, default=60)
@@ -827,10 +816,11 @@ def main(argv=None):
         LANG = a.lang
         os.environ["RF_LANG"] = LANG
     st = Store(a.slug)
+    ledger.open_(st, a.ep)
     t0 = time.time()
     rep_name = f"ep{a.ep:02d}-report.json"
     report = read_json(st.get(rep_name)) if st.has(rep_name) else {}
-    stages = {"retake": ["script", "voice", "ltx", "assemble"], "reshoot": ["script", "ltx", "assemble"], "all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"] if ENGINE != "ltx" else ["script", "cast", "frames", "voice", "ltx", "assemble"], "post": ["voice", "lipsync", "assemble"]}.get(a.stage, [a.stage])
+    stages = {"retake": ["script", "voice", "ltx", "assemble"], "reshoot": ["script", "ltx", "assemble"], "all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"] if ENGINE != "ltx" else ["script", "cast", "frames", "voice", "ltx", "assemble"], "post": ["voice", "lipsync", "assemble"], "preview": ["script", "cast", "frames"], "shoot": ["script", "voice", "ltx", "assemble"]}.get(a.stage, [a.stage])
     script = stage_script(st, a.slug, a.ep, a.secs, "script" in redo)
     try:
         if {"cast", "frames", "lipsync"} & set(stages):
@@ -855,6 +845,8 @@ def main(argv=None):
         p = st.dir / rep_name
         p.write_text(json.dumps(report, ensure_ascii=False, indent=2))
         st.put(p)
+        ledger.save()
+        log("▶ 記帳：" + ledger.text())
         units = sum(v.get("units", 0) for k in ("video", "lipsync") for v in report.get(k, {}).values())
         log(f"▶ 本集累計可靈扣點：{units}；耗時 {(time.time() - t0) / 60:.1f} 分")
 

@@ -4,6 +4,7 @@
 from __future__ import annotations
 import base64, json, os, re, subprocess, tempfile, time
 from pathlib import Path
+from . import ledger
 
 REPO = "Lightricks/LTX-2.5"
 FILES = ["diffusion_models/ltx-2.5-22b-dev-transformer-bf16.safetensors", "text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
@@ -110,7 +111,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
     pin = h.ROOT / "series" / st.tag.split("-")[1] / h.LANG / f"ep{ep:02d}-ltx.json"   # 人工指定的提示詞優先
     if pin.exists(): prompts.update({k: v for k, v in json.loads(pin.read_text()).items() if k in prompts})
     h.log(f"▶ LTX 生成 {len(todo)} 鏡（最多 {PAR} 張顯卡同時）")
-    cap, spent, rep, seed = float(os.environ.get("RF_LTX_USD") or "4"), 0.0, {}, {}
+    cap, spent, rep, seed = min(float(os.environ.get("RF_LTX_USD") or "4"), ledger.left() - 1.0), 0.0, {}, {}
     talk = lambda s: [x for x in plans[s["id"]]["lines"] if x["ln"]["speaker"] in s.get("characters", [])]
 
     def job(s):
@@ -122,7 +123,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
 
     best, wait = {}, list(todo)
     for rnd in range(2):
-        res, usd = generate([job(s) for s in wait], cap - spent, h.log); spent += usd; again = []
+        res, usd = generate([job(s) for s in wait], cap - spent, h.log); spent += usd; ledger.add("顯卡", usd); ledger.save(); again = []
         for s in wait:
             i = s["id"]
             if i not in res:
