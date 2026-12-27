@@ -25,7 +25,7 @@ jobs:
       - run: sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.txt
       - name: 試作
         run: |
-          python -m saga.qwen trial $(python3 -c "import json;j=json.load(open('ops/qwen-trial.json'));print('--slug',j['slug'],'--ep',j['ep'],'--parts',j['parts'])") 2>&1 | tee q.log
+          python -m saga.qwen trial $(python3 -c "import json;j=json.load(open('ops/qwen-trial.json'));print('--slug',j['slug'],'--ep',j['ep'],'--parts',j['parts'],*(['--only',j['only']] if j.get('only') else []))") 2>&1 | tee q.log
           exit ${PIPESTATUS[0]}
       - name: 回寫日誌
         if: always()

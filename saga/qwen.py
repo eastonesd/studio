@@ -6,11 +6,21 @@ from __future__ import annotations
 import argparse, base64, builtins, io, json, math, os, re, subprocess, sys, time
 from pathlib import Path
 
-EDIT, EDIT_LORA = "Qwen/Qwen-Image-Edit-2511", ("lightx2v/Qwen-Image-Edit-2511-Lightning", "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors")
+EDIT, EDIT_LORA = "Qwen/Qwen-Image-Edit-2511", ("lightx2v/Qwen-Image-Edit-2511-Lightning", "Qwen-Image-Edit-2511-Lightning-8steps-V1.0-bf16.safetensors")
 T2I, T2I_LORA = "Qwen/Qwen-Image-2512", ("lightx2v/Qwen-Image-2512-Lightning", "Qwen-Image-2512-Lightning-4steps-V1.0-bf16.safetensors")
 DESIGN, BASE, ASR = "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", "Qwen/Qwen3-TTS-12Hz-1.7B-Base", "openai/whisper-large-v3-turbo"
 A100, A10 = 0.000747 + 0.00012, 0.000306 + 0.00008   # 每秒美元（顯卡＋CPU／記憶體概估）
 COST = {"usd": 0.0}
+NEG = "anime, cartoon, illustration, painting, 3d render, plastic skin, oversharpened, oversaturated, extra monitors, text, watermark, deformed hands"
+SLIM = """Rewrite each shot for Qwen-Image-Edit, which builds a NEW photo from reference photos of the actors. It follows short, concrete prompts and ignores long ones; whatever is described at length fills the frame.
+For each shot write 50-90 words of English:
+1. Framing first and unmistakable, with where the frame cuts the body: "Extreme close-up, the face fills the frame, cut at the collarbone" / "Straight top-down shot from the ceiling" / "Two-shot from the waist up".
+2. Who is where, by "the man in Picture 1" etc. in the order of the refs list. Say the face, hair and clothes stay the same as in the picture.
+3. The body action, each hand, the prop (exact count and colour), facial expression, where the eyes look.
+4. One short clause on place and light: only what is visible in this framing. In close-ups the background is "blurred". Never list monitors, charts or clutter unless they are the subject.
+End with: "Realistic photo from a live-action TV drama, 35mm film look, natural skin, muted colours." No other style words. Never ask for text.
+Shots: %s
+Return JSON {"<id>": "<prompt>"}"""
 
 
 def _app(kind: str):
@@ -35,11 +45,11 @@ def _fetch(modal, app, vol):
 
 class Painter:
     """with Painter(log) as p: p([{id,prompt,refs:[bytes],w,h,seed}]) → {id: png}；模型只載入一次"""
-    def __init__(self, log=print, t2i=False): self.log, self.t2i = log, t2i
+    def __init__(self, log=print, t2i=False, full=False): self.log, self.t2i, self.full = log, t2i, full   # full：不用加速，24 步
 
     def __enter__(self):
         modal, vol, self.app = _app("img"); fetch = _fetch(modal, self.app, vol)
-        repo, lora = (T2I, T2I_LORA) if self.t2i else (EDIT, EDIT_LORA); t2i = self.t2i
+        repo, lora = (T2I, T2I_LORA) if self.t2i else (EDIT, EDIT_LORA); t2i, full = self.t2i, self.full; neg = NEG if full else " "
 
         @self.app.function(gpu="A100-80GB", volumes={"/w": vol}, timeout=1500, max_containers=1, retries=0, memory=65536, scaledown_window=90, serialized=True)
         def paint(jobs):
@@ -48,15 +58,18 @@ class Painter:
             t0 = time.time(); p = getattr(builtins, "_qp", None)
             if p is None:
                 from diffusers import FlowMatchEulerDiscreteScheduler, QwenImageEditPlusPipeline, QwenImagePipeline
-                s = FlowMatchEulerDiscreteScheduler.from_config({"base_image_seq_len": 256, "base_shift": math.log(3), "invert_sigmas": False, "max_image_seq_len": 8192, "max_shift": math.log(3),
-                    "num_train_timesteps": 1000, "shift": 1.0, "shift_terminal": None, "stochastic_sampling": False, "time_shift_type": "exponential", "use_beta_sigmas": False,
-                    "use_dynamic_shifting": True, "use_exponential_sigmas": False, "use_karras_sigmas": False})
-                p = (QwenImagePipeline if t2i else QwenImageEditPlusPipeline).from_pretrained(repo, scheduler=s, torch_dtype=torch.bfloat16)
-                p.load_lora_weights(lora[0], weight_name=lora[1]); p.fuse_lora(); p.unload_lora_weights(); p.to("cuda"); p.set_progress_bar_config(disable=True); builtins._qp = p
+                C = QwenImagePipeline if t2i else QwenImageEditPlusPipeline
+                if full: p = C.from_pretrained(repo, torch_dtype=torch.bfloat16)
+                else:
+                    s = FlowMatchEulerDiscreteScheduler.from_config({"base_image_seq_len": 256, "base_shift": math.log(3), "invert_sigmas": False, "max_image_seq_len": 8192, "max_shift": math.log(3),
+                        "num_train_timesteps": 1000, "shift": 1.0, "shift_terminal": None, "stochastic_sampling": False, "time_shift_type": "exponential", "use_beta_sigmas": False,
+                        "use_dynamic_shifting": True, "use_exponential_sigmas": False, "use_karras_sigmas": False})
+                    p = C.from_pretrained(repo, scheduler=s, torch_dtype=torch.bfloat16); p.load_lora_weights(lora[0], weight_name=lora[1]); p.fuse_lora(); p.unload_lora_weights()
+                p.to("cuda"); p.set_progress_bar_config(disable=True); builtins._qp = p
             load, out = time.time() - t0, {}
             for j in jobs:
                 kw = {} if t2i else {"image": [Image.open(io.BytesIO(b)).convert("RGB") for b in j["refs"]]}
-                im = p(prompt=j["prompt"], negative_prompt=" ", true_cfg_scale=1.0, num_inference_steps=4, width=j["w"], height=j["h"],
+                im = p(prompt=j["prompt"], negative_prompt=neg, true_cfg_scale=4.0 if full else 1.0, num_inference_steps=24 if full else (4 if t2i else 8), width=j["w"], height=j["h"],
                        generator=torch.Generator("cuda").manual_seed(j["seed"]), **kw).images[0]
                 b = io.BytesIO(); im.save(b, "PNG"); out[j["id"]] = b.getvalue()
             return out, load, time.time() - t0
@@ -95,17 +108,20 @@ def speak(lines: list[dict], anchors: dict, log=print, n=6):
             import librosa
             got = asr({"raw": librosa.resample(np.asarray(x, dtype=np.float32), orig_sr=sr, target_sr=16000), "sampling_rate": 16000}, generate_kwargs={"language": "chinese", "task": "transcribe"})["text"]
             return difflib.SequenceMatcher(None, py(text), py(got)).ratio(), got
-        def best(cands, sr, text, ref):
+        def pitch(x, sr):
+            import librosa
+            f, v, _ = librosa.pyin(np.asarray(x, dtype=np.float32), fmin=65, fmax=500, sr=sr, frame_length=2048); f = f[v & ~np.isnan(f)]; return float(np.median(f)) if len(f) else 0.0
+        def best(cands, sr, text, ref, hi=1e9):
             chars = len(re.sub(r"[^\w]", "", text)); rows = []
             for x in cands:
                 r, got = right(x, sr, text); d = len(x) / sr; sim = float(emb(x, sr) @ ref) if ref is not None else 0.0
-                long = max(0.0, d - (chars / 2.2 + 1.5)); rows.append((2.0 * min(r, .95) + sim - .5 * long, x, r, sim, d, got))
+                long = max(0.0, d - (chars / 2.2 + 1.5)); f = pitch(x, sr); rows.append((2.0 * min(r, .95) + sim - .5 * long - max(0.0, f / hi - 1) * 3, x, r, f, d, got))
             return max(rows, key=lambda z: z[0])
         des = load(DESIGN); A = "你听好了，这件事情我只说一次。今天的账，我们慢慢算，谁都跑不掉。"; ref, aw = {}, {}
         for c, a in anchors.items():
             if a.get("wav"): x, sr = sf.read(io.BytesIO(a["wav"]), dtype="float32")
             else:
-                xs, sr = des.generate_voice_design(text=[A] * 4, language=["Chinese"] * 4, instruct=[a["desc"] + "语气自然平稳，像真人演员在对戏。"] * 4); x = best(xs, sr, A, None)[1]
+                xs, sr = des.generate_voice_design(text=[A] * 4, language=["Chinese"] * 4, instruct=[a["desc"] + "语气自然平稳，像真人演员在对戏。"] * 4); x = best(xs, sr, A, None, a.get("hi", 1e9) * .7)[1]
             ref[c] = emb(x, sr); aw[c] = wav(x, sr)
             anchors[c]["prompt"] = base.create_voice_clone_prompt(ref_audio=(np.asarray(x), sr), ref_text=A)
         out = {}
@@ -114,7 +130,7 @@ def speak(lines: list[dict], anchors: dict, log=print, n=6):
             xs, sr = des.generate_voice_design(text=[t] * n, language=["Chinese"] * n, instruct=[a["desc"] + "这一句的演法：" + cc.convert(l["style"]) + "。情绪要演足，像电视剧演员。"] * n)
             ys, sr2 = base.generate_voice_clone(text=[t] * 3, language=["Chinese"] * 3, voice_clone_prompt=a["prompt"])
             for k, zs, s in (("design", xs, sr), ("clone", ys, sr2)):
-                _, x, r, sim, d, got = best(zs, s, t, ref[l["who"]]); o[k] = wav(x, s); o[k + "_q"] = dict(right=round(r, 2), sim=round(sim, 2), secs=round(d, 2), heard=got)
+                _, x, r, f, d, got = best(zs, s, t, ref[l["who"]], a.get("hi", 1e9)); o[k] = wav(x, s); o[k + "_q"] = dict(right=round(r, 2), hz=round(f), secs=round(d, 2), heard=got)
             out[l["id"]] = o
         return out, aw, time.time() - t0
 
@@ -138,13 +154,18 @@ def frames(shots, prompts: dict, refs: dict, check, painter, log=print, rounds=2
     return best, rep
 
 
+def slim(h, script, cast) -> dict:
+    info = [{"id": s["id"], "refs": [script["characters"].get(c, {}).get("en_name", c) for c in s.get("characters", []) if c in cast], "time": s.get("time"), "shot": s["frame"]} for s in script["shots"]]
+    return h._extract_json(h.claude(SLIM % json.dumps(info, ensure_ascii=False), "Return JSON only."))
+
+
 def voice_desc(cid: str, c: dict) -> str:
     if cid == "narrator": return "成年男性旁白，声音低沉、冷、有磁性，台湾国语口音，不卷舌。"
     age = str(c.get("voice_age", "20s")).replace("s", "多岁"); sex = "女性" if str(c.get("voice_gender", "")).startswith("f") else "男性"
-    return f"{age}的年轻{sex}，声音{c.get('voice_quality', '自然')}，台湾国语口音，不卷舌、不带北京腔。"
+    return f"{age}的年轻{sex}，声音{c.get('voice_quality', '自然')}，台湾国语口音，不卷舌、不带北京腔。" + ("嗓音是成年男声的中低音，激动时变大声、变粗，但不变尖。" if sex == "男性" else "")
 
 
-def trial(slug: str, ep: int, parts: set):
+def trial(slug: str, ep: int, parts: set, only=()):
     os.environ["RF_LANG"] = "zh"
     from . import realfilm as h
     from .paths import read_json
@@ -153,22 +174,23 @@ def trial(slug: str, ep: int, parts: set):
     def save(name, b): p = st.dir / name; p.write_bytes(b); st.put(p); return p
     if "voice" in parts:
         h.log("▶ Qwen 配音"); lines = [{"id": f"{s['id']}-l{i + 1}", "text": l["text"], "who": l["speaker"], "style": l.get("delivery", "")} for s in script["shots"] for i, l in enumerate(s.get("lines", []))]
-        out, aw = speak(lines, {c: {"desc": voice_desc(c, script["characters"].get(c, {}))} for c in {l["who"] for l in lines}}, h.log)
+        out, aw = speak(lines, {c: {"desc": voice_desc(c, script["characters"].get(c, {})), "hi": 1e9 if str(script["characters"].get(c, {}).get("voice_gender", "")).startswith("f") else 230} for c in {l["who"] for l in lines}}, h.log)
         for c, b in aw.items(): save(f"qwen-voice-{c}.wav", b)
         for i, o in out.items():
             for k in ("design", "clone"): save(f"{P}{i}-{k}.wav", o[k]); h.log(f"   {i} {k}：{json.dumps(o[k + '_q'], ensure_ascii=False)}")
         rep["voice"] = {i: {k: v for k, v in o.items() if k.endswith("_q")} for i, o in out.items()}
     if "frames" in parts:
         h.log("▶ Qwen 首幀"); cast = {c: st.get(f"cast-{c}.png") for s in script["shots"] for c in s.get("characters", []) if st.has(f"cast-{c}.png")}
-        pr, refs = {}, {}
-        for s in script["shots"]:
-            pr[s["id"]], who = h.frame_prompt(slug, script, s, cast); pr[s["id"]] = pr[s["id"]].replace("reference image", "Picture"); refs[s["id"]] = [cast[c] for c in who]
-        by = {s["id"]: s for s in script["shots"]}
-        def check(i, b):
-            p = st.dir / f"{P}{i}.png"; p.write_bytes(b); s = by[i]
-            return h.qc(p, [(script["characters"].get(c, {}).get("en_name", c), cast[c]) for c in s["characters"] if c in cast], s["frame"])
-        with Painter(h.log) as paint: best, rep["frames"] = frames(script["shots"], pr, refs, check, paint, h.log)
-        for i, b in best.items(): save(f"{P}{i}.png", b)
+        shots = [s for s in script["shots"] if not only or s["id"] in only]; pr = slim(h, {**script, "shots": shots}, cast)
+        refs = {s["id"]: [cast[c] for c in s.get("characters", []) if c in cast] for s in shots}; by = {s["id"]: s for s in shots}
+        save(f"{P}prompts.json", json.dumps(pr, ensure_ascii=False, indent=1).encode())
+        for mode in ("fast", "full"):
+            h.log(f"— {mode}")
+            def check(i, b):
+                p = st.dir / f"{P}{i}-{mode}.png"; p.write_bytes(b); s = by[i]
+                return h.qc(p, [(script["characters"].get(c, {}).get("en_name", c), cast[c]) for c in s["characters"] if c in cast], s["frame"])
+            with Painter(h.log, full=mode == "full") as paint: best, rep[mode] = frames(shots, pr, refs, check, paint, h.log, rounds=1)
+            for i, b in best.items(): save(f"{P}{i}-{mode}.png", b)
     if "cast" in parts:   # 之後要登場的新角色，試做定妝照
         h.log("▶ Qwen 定妝照"); new = [c for c in chars if not st.has(f"cast-{c}.png")][:2]
         with Painter(h.log, t2i=True) as paint:
@@ -178,5 +200,5 @@ def trial(slug: str, ep: int, parts: set):
 
 
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("mode"); a.add_argument("--slug", default="s6"); a.add_argument("--ep", type=int, default=1); a.add_argument("--parts", default="voice,frames,cast"); x = a.parse_args()
-    trial(x.slug, x.ep, set(x.parts.split(",")))
+    a = argparse.ArgumentParser(); a.add_argument("mode"); a.add_argument("--slug", default="s6"); a.add_argument("--ep", type=int, default=1); a.add_argument("--parts", default="voice,frames,cast"); a.add_argument("--only", default=""); x = a.parse_args()
+    trial(x.slug, x.ep, set(x.parts.split(",")), {i for i in x.only.split(",") if i})
