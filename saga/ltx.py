@@ -23,8 +23,10 @@ Lessons from our tests:
 - With two speakers say who talks first and that the other keeps the mouth closed and listens, then the turn changes.
 - If nobody on screen speaks (narration only): say everyone's mouth stays closed, nobody talks. Never mention or quote narration.
 - The model loves to push in and cut heads and props off: say "The camera is locked on a tripod, no zoom" and which prop or person must stay in frame. Only use a gentle move if the action needs it.
-- One simple action, physically plausible, continuing the first frame. Describe concrete bodies and faces, never abstract ideas. No text, no new people.
-- End with: Realistic live-action footage, natural skin, clean image with no subtitles, no captions, no on-screen text.
+- Never mention subtitles, captions, text or writing at all, not even to forbid them.
+- Say where the eyes look, at the height of the other person's face; never at the ceiling or sky.
+- One simple action, physically plausible, continuing the first frame. Describe concrete bodies and faces, never abstract ideas. No new people.
+- End with: Realistic live-action footage, natural skin.
 Shots (JSON, "at"/"dur" are seconds in the clip):
 %s
 Return {"<shot id>": "<prompt>", ...}"""
@@ -104,6 +106,8 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
     content = [{"type": "text", "text": PROMPT_TASK % json.dumps(info, ensure_ascii=False)}]
     for s in todo: content += [{"type": "text", "text": f"First frame of {s['id']}:"}, h.img_block(st.get(f"ep{ep:02d}-{s['id']}.png"), 640)]
     prompts = h._extract_json(h.claude(content, PROMPT_SYS))
+    pin = h.ROOT / "series" / st.tag.split("-")[1] / h.LANG / f"ep{ep:02d}-ltx.json"   # 人工指定的提示詞優先
+    if pin.exists(): prompts.update({k: v for k, v in json.loads(pin.read_text()).items() if k in prompts})
     h.log(f"▶ LTX 生成 {len(todo)} 鏡（最多 {PAR} 張顯卡同時）")
     cap, spent, rep, seed = float(os.environ.get("RF_LTX_USD") or "4"), 0.0, {}, {}
     talk = lambda s: [x for x in plans[s["id"]]["lines"] if x["ln"]["speaker"] in s.get("characters", [])]
@@ -113,7 +117,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(st.get(f"ep{ep:02d}-{i}.png")), "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}", str(png)], check=True)
         h.track(dict(plans[i], lines=talk(s)), raw, min_len=plans[i]["frames"] / FPS + .3)   # 旁白不餵給模型，免得畫面上的人跟著張嘴
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-ar", "48000", "-ac", "2", str(wav)], check=True)
-        return {"id": i, "png": png.read_bytes(), "wav": wav.read_bytes(), "frames": plans[i]["frames"], "prompt": prompts[i], "seed": seed.get(i, 7)}
+        return {"id": i, "png": png.read_bytes(), "wav": wav.read_bytes(), "frames": plans[i]["frames"], "prompt": prompts[i], "seed": seed.get(i, int(os.environ.get("RF_LTX_SEED") or 7))}
 
     best, wait = {}, list(todo)
     for rnd in range(2):
@@ -130,7 +134,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
             h.log(f"   驗收 {i}：{'通過' if q['ok'] else '不通過'}｜{q.get('why', '')}")
             rep.setdefault(i, []).append(("✓ " if q["ok"] else "✗ ") + str(q.get("why", "")))
             if q["ok"] or i not in best: best[i] = f
-            if not q["ok"]: prompts[i] += " " + str(q.get("fix", "")); seed[i] = 21 + rnd; again.append(s)
+            if not q["ok"]: prompts[i] += " " + str(q.get("fix", "")); seed[i] = 131 + rnd; again.append(s)
         wait = again
         if not wait: break
     for s in todo:

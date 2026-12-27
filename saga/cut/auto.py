@@ -17,6 +17,7 @@ GUIDE = """HOW TO CUT
 - Put a title card (src "black", ~1.5 s) after the opening hook (within the first 12 s), and an end card (src "black", 2.6 s) as the last segment.
 - Hard moments (door kick, slap, reveal): 0.2–0.4 s black silence before, then "hit":20–40 camera shake and "fl":0.12 flash.
 - Subtitles sit at 69–78% of the screen height. In every close or medium shot of a face, the eyes belong at 30–40% and the whole mouth and chin above 64% of the visible frame: put cy BELOW the face (about the collarbone), e.g. a face centred at y=.36 with zoom 1.8 needs cy≈.45. Never centre the crop on the face itself.
+- Some takes have garbled writing burned in by the generator (floating subtitles). It must NEVER be visible: use moments without it, or crop so that it is fully outside the visible frame (check c, c2 and zoom: visible half-height is .5/zoom, half-width .5/zoom). Numbers and charts on props are fine.
 - Keep story order. Skip frames that look wrong (closed door, distorted faces, blurry morphing).
 
 SEGMENT FIELDS
@@ -158,6 +159,12 @@ def plan(M, script, claude, img_block, work: Path, lang, log=print):
     if best and not any(re.search(r"never heard|repeats|out of order|unknown|past the end|missing", b) for b in best[2]): return best[1]  # 只剩小瑕疵就照用
     raise RuntimeError("自動剪輯師排不出合格的剪輯表：" + ("；".join(best[2][:3]) if best else "沒有可讀的回覆"))
 
+def title_lines(t):
+    """中文片名斷行：在「之」「的」後面斷，否則對半，不拆成一長一短"""
+    if len(t) <= 6: return [t]
+    k = next((i + 1 for i, ch in enumerate(t) if ch in "之的" and 2 <= i + 1 <= len(t) - 2), (len(t) + 1) // 2)
+    return [t[:k], t[k:]]
+
 def make(st, slug, ep, script, lang, out: Path, h, redo=()):
     """h：realfilm 模組（借用 claude／img_block／shot_plan／log）"""
     from .. import hframes
@@ -176,7 +183,7 @@ def make(st, slug, ep, script, lang, out: Path, h, redo=()):
     render.render(segs, M["src"], str(cut)); h.log("   畫面完成；各聲軌音量", sound.mixdown(e, M["wav"], mix))
     t = script["title"]; main, _, tail = t.partition("：" if "：" in t else ":")
     bible = read_json(h.ROOT / "series" / slug / "bible.json")
-    if lang == "zh": title, sub, end, es = [main[i:i+4] for i in range(0, len(main), 4)] if len(main) > 6 else [main], f"第 {ep} 集", "未完待續", ""
+    if lang == "zh": title, sub, end, es = title_lines(main), f"第 {ep} 集", "未完待續", ""
     else:
         w = main.upper().split(); k = (len(w) + 1) // 2; title, sub, end, es = [" ".join(w[:k])] + ([" ".join(w[k:])] if w[k:] else []), bible["title"].split("：")[0], "TO BE CONTINUED", "待續"
     overlay.project(e, M["dur"], cut, mix, work / "hf", title, sub, end, es, lang, voiced=M["voiced"])
