@@ -84,7 +84,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json; j = json.load(open("ops/realfilm.json"))
-          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","kling"),("usd","4")]:
+          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","kling"),("usd","4"),("voice","gemini"),("cast","gemini")]:
               print(f"{k}={j.get(k, d)}")
           PY
           elif [ "${{ github.event_name }}" = "issue_comment" ]; then
@@ -104,6 +104,8 @@ jobs:
         env:
           RF_ENGINE: ${{ steps.p.outputs.engine }}
           RF_LTX_USD: ${{ steps.p.outputs.usd }}
+          RF_VOICE: ${{ steps.p.outputs.voice }}
+          RF_CAST: ${{ steps.p.outputs.cast }}
         run: |
           python -m saga.realfilm "${{ steps.p.outputs.stage }}" --slug "${{ steps.p.outputs.slug }}" \
             --ep "${{ steps.p.outputs.ep }}" --secs "${{ steps.p.outputs.secs }}" --redo "${{ steps.p.outputs.redo }}" --lang "${{ steps.p.outputs.lang }}" 2>&1 | tee rf.log

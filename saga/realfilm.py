@@ -356,6 +356,23 @@ def stage_cast(st: Store, slug: str, script: dict, redo: set) -> dict[str, Path]
     chars = {c["id"]: c for c in bible["characters"]}
     used = sorted({c for s in script["shots"] for c in s.get("characters", []) if c in chars})
     refs = {}
+    if os.environ.get("RF_CAST") == "qwen":
+        for cid in used:
+            if cid in redo:
+                st.drop(f"cast-{cid}.png")
+        new = [c for c in used if not st.has(f"cast-{c}.png")]
+        if new:
+            from . import qwen
+
+            def check(cid, b):
+                p = st.dir / f"cast-{cid}.png"
+                p.write_bytes(b)
+                return qc(p, [], f"Casting photo. Must match: {chars[cid]['appearance']}. Exactly one photoreal person.")
+            for cid, b in qwen.portraits([{"id": c, "prompt": cast_prompt(chars[c])} for c in new], check, log).items():
+                p = st.dir / f"cast-{cid}.png"
+                p.write_bytes(b)
+                st.put(p)
+        redo = set()
     for cid in used:
         name = f"cast-{cid}.png"
         if cid in redo:
@@ -545,6 +562,9 @@ def cast_voices(script: dict) -> dict:
 
 
 def stage_voice(st: Store, ep: int, script: dict, redo: set) -> dict:
+    if os.environ.get("RF_VOICE") == "qwen":
+        from . import qwen
+        return qwen.stage_voice(st, ep, script, redo, sys.modules[__name__])
     voices = script.setdefault("voices", cast_voices(script))
     for s in script["shots"]:
         for i, ln in enumerate(s.get("lines", [])):

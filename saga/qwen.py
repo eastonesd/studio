@@ -1,16 +1,20 @@
-"""Qwen 開源模型做首幀圖、定妝照與配音，跑在 Modal 雲端顯卡（取代 Gemini）。三個模型都是 Apache 2.0，可商用；
+"""Qwen 開源模型做首幀圖、定妝照與配音，跑在 Modal 雲端顯卡。三個模型都是 Apache 2.0，可商用；
 Qwen-Image-2.1 較新但只准研究用，不可換上。
     python -m saga.qwen trial --slug s6 --ep 1 [--parts voice,frames,cast]   # 另存 qwen- 開頭，不動原素材
-圖：同一鏡最多兩輪，Claude 驗收。聲音：每句唸多個版本，選「字唸對、長度正常、最像該角色」的一個。"""
+已接進產線：配音（10 國語言，ops 設 "voice":"qwen"）、定妝照（"cast":"qwen"）。
+每鏡首幀 115/12/28 試作不合格（動作、道具數量、台幣樣式常畫錯，24 步版每張又比 Gemini 貴），仍用 Gemini，程式留著等新模型。
+聲音：每句唸多個版本，選「字唸對、長度正常、最像該角色」的一個。"""
 from __future__ import annotations
-import argparse, base64, builtins, io, json, math, os, re, subprocess, sys, time
-from pathlib import Path
+import argparse, json, os, subprocess, sys, time
 
 EDIT, EDIT_LORA = "Qwen/Qwen-Image-Edit-2511", ("lightx2v/Qwen-Image-Edit-2511-Lightning", "Qwen-Image-Edit-2511-Lightning-8steps-V1.0-bf16.safetensors")
 T2I, T2I_LORA = "Qwen/Qwen-Image-2512", ("lightx2v/Qwen-Image-2512-Lightning", "Qwen-Image-2512-Lightning-4steps-V1.0-bf16.safetensors")
 DESIGN, BASE, ASR = "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", "Qwen/Qwen3-TTS-12Hz-1.7B-Base", "openai/whisper-large-v3-turbo"
 A100, A10 = 0.000747 + 0.00012, 0.000306 + 0.00008   # 每秒美元（顯卡＋CPU／記憶體概估）
 COST = {"usd": 0.0}
+# 配音支援的 10 種語言：代碼 → (Qwen 名稱, 驗收用聽寫模型的名稱, 中文名)
+LANGS = {"zh": ("Chinese", "chinese", "國語"), "en": ("English", "english", "英語"), "ja": ("Japanese", "japanese", "日語"), "ko": ("Korean", "korean", "韓語"), "de": ("German", "german", "德語"),
+         "fr": ("French", "french", "法語"), "ru": ("Russian", "russian", "俄語"), "pt": ("Portuguese", "portuguese", "葡萄牙語"), "es": ("Spanish", "spanish", "西班牙語"), "it": ("Italian", "italian", "義大利語")}
 NEG = "anime, cartoon, illustration, painting, 3d render, plastic skin, oversharpened, oversaturated, extra monitors, text, watermark, deformed hands"
 SLIM = """Rewrite each shot for Qwen-Image-Edit, which builds a NEW photo from reference photos of the actors. It follows short, concrete prompts and ignores long ones; whatever is described at length fills the frame.
 For each shot write 50-90 words of English:
@@ -86,9 +90,9 @@ class Painter:
 
 
 def speak(lines: list[dict], anchors: dict, log=print, n=6):
-    """lines：[{id,text,who,style}]；anchors：{角色: {desc, wav 或 None}}。
+    """lines：[{id,text,who,style,lang}]，lang 見 LANGS，預設 zh；anchors：{角色: {desc, wav 或 None}}。
     回傳 {id: {design: wav, clone: wav, …分數}}, {角色: 定聲 wav}"""
-    modal, vol, app = _app("tts"); fetch = _fetch(modal, app, vol); models = (DESIGN, BASE, ASR)
+    modal, vol, app = _app("tts"); fetch = _fetch(modal, app, vol); models = (DESIGN, BASE, ASR); langs = LANGS
 
     @app.function(gpu="A10G", volumes={"/w": vol}, timeout=2400, retries=0, memory=24576, scaledown_window=5, serialized=True)
     def run(lines, anchors):
@@ -104,17 +108,18 @@ def speak(lines: list[dict], anchors: dict, log=print, n=6):
         base = load(BASE); asr = pipeline("automatic-speech-recognition", ASR, torch_dtype=torch.float16, device="cuda:0")
         def emb(x, sr):
             e = base.create_voice_clone_prompt(ref_audio=(x, sr), x_vector_only_mode=True)[0].ref_spk_embedding.float().flatten(); return e / e.norm()
-        def right(x, sr, text):
+        def right(x, sr, text, lg="zh"):
             import librosa
-            got = asr({"raw": librosa.resample(np.asarray(x, dtype=np.float32), orig_sr=sr, target_sr=16000), "sampling_rate": 16000}, generate_kwargs={"language": "chinese", "task": "transcribe"})["text"]
-            return difflib.SequenceMatcher(None, py(text), py(got)).ratio(), got
+            got = asr({"raw": librosa.resample(np.asarray(x, dtype=np.float32), orig_sr=sr, target_sr=16000), "sampling_rate": 16000}, generate_kwargs={"language": langs[lg][1], "task": "transcribe"})["text"]
+            f = py if lg == "zh" else (lambda z: re.sub(r"[\W_]", "", z.lower()))
+            return difflib.SequenceMatcher(None, f(text), f(got)).ratio(), got
         def pitch(x, sr):
             import librosa
             f, v, _ = librosa.pyin(np.asarray(x, dtype=np.float32), fmin=65, fmax=500, sr=sr, frame_length=2048); f = f[v & ~np.isnan(f)]; return float(np.median(f)) if len(f) else 0.0
-        def best(cands, sr, text, ref, hi=1e9):
-            chars = len(re.sub(r"[^\w]", "", text)); rows = []
+        def best(cands, sr, text, ref, hi=1e9, lg="zh"):
+            chars = len(re.sub(r"[^\w]", "", text)) / (1 if lg in ("zh", "ja", "ko") else 3); rows = []
             for x in cands:
-                r, got = right(x, sr, text); d = len(x) / sr; sim = float(emb(x, sr) @ ref) if ref is not None else 0.0
+                r, got = right(x, sr, text, lg); d = len(x) / sr; sim = float(emb(x, sr) @ ref) if ref is not None else 0.0
                 long = max(0.0, d - (chars / 2.2 + 1.5)); f = pitch(x, sr); rows.append((2.0 * min(r, .95) + sim - .5 * long - max(0.0, f / hi - 1) * 3, x, r, f, d, got))
             return max(rows, key=lambda z: z[0])
         des = load(DESIGN); A = "你听好了，这件事情我只说一次。今天的账，我们慢慢算，谁都跑不掉。"; ref, aw = {}, {}
@@ -126,11 +131,11 @@ def speak(lines: list[dict], anchors: dict, log=print, n=6):
             anchors[c]["prompt"] = base.create_voice_clone_prompt(ref_audio=(np.asarray(x), sr), ref_text=A)
         out = {}
         for l in lines:
-            t = cc.convert(l["text"]); a = anchors[l["who"]]; o = {}
-            xs, sr = des.generate_voice_design(text=[t] * n, language=["Chinese"] * n, instruct=[a["desc"] + "这一句的演法：" + cc.convert(l["style"]) + "。情绪要演足，像电视剧演员。"] * n)
-            ys, sr2 = base.generate_voice_clone(text=[t] * 3, language=["Chinese"] * 3, voice_clone_prompt=a["prompt"])
+            lg = l.get("lang", "zh"); L = langs[lg][0]; t = cc.convert(l["text"]) if lg == "zh" else l["text"]; a = anchors[l["who"]]; o = {}
+            xs, sr = des.generate_voice_design(text=[t] * n, language=[L] * n, instruct=[(a["desc"] if lg == "zh" else a["desc"].replace("台湾国语口音，不卷舌、不带北京腔。", "母语者的自然口音。")) + "这一句的演法：" + cc.convert(l["style"]) + "。情绪要演足，像电视剧演员。"] * n)
+            ys, sr2 = base.generate_voice_clone(text=[t] * 3, language=[L] * 3, voice_clone_prompt=a["prompt"])
             for k, zs, s in (("design", xs, sr), ("clone", ys, sr2)):
-                _, x, r, f, d, got = best(zs, s, t, ref[l["who"]], a.get("hi", 1e9)); o[k] = wav(x, s); o[k + "_q"] = dict(right=round(r, 2), hz=round(f), secs=round(d, 2), heard=got)
+                _, x, r, f, d, got = best(zs, s, t, ref[l["who"]], a.get("hi", 1e9), lg); o[k] = wav(x, s); o[k + "_q"] = dict(right=round(r, 2), hz=round(f), secs=round(d, 2), heard=got)
             out[l["id"]] = o
         return out, aw, time.time() - t0
 
@@ -165,6 +170,45 @@ def voice_desc(cid: str, c: dict) -> str:
     return f"{age}的年轻{sex}，声音{c.get('voice_quality', '自然')}，台湾国语口音，不卷舌、不带北京腔。" + ("嗓音是成年男声的中低音，激动时变大声、变粗，但不变尖。" if sex == "男性" else "")
 
 
+def anchor(st, cid: str, c: dict) -> dict:
+    p = st.get(f"qwen-voice-{cid}.wav") if st.has(f"qwen-voice-{cid}.wav") else None   # 定聲檔：同一角色整季用同一把聲音
+    return {"desc": voice_desc(cid, c), "hi": 1e9 if str(c.get("voice_gender", "")).startswith("f") else 230, "wav": p.read_bytes() if p else None}
+
+
+def stage_voice(st, ep: int, script: dict, redo: set, h) -> dict:
+    """取代 Gemini 配音。RF_QWEN_VOICE：design＝情緒足（預設）；clone＝音色最一致"""
+    todo = []
+    for s in script["shots"]:
+        for i, l in enumerate(s.get("lines", [])):
+            name = f"ep{ep:02d}-{s['id']}-l{i + 1}.wav"
+            if s["id"] in redo or "voices" in redo: st.drop(name)
+            if not st.has(name): todo.append({"id": name, "text": l["text"], "who": l["speaker"], "style": l.get("delivery", ""), "lang": h.LANG})
+    if not todo: return {"engine": "qwen"}
+    who = {l["who"] for l in todo}; h.log(f"▶ Qwen 配音 {len(todo)} 句（{LANGS[h.LANG][2]}）"); kind = os.environ.get("RF_QWEN_VOICE") or "design"
+    out, aw = speak(todo, {c: anchor(st, c, script.get("characters", {}).get(c, {})) for c in who}, h.log)
+    for c, b in aw.items():
+        if not st.has(f"qwen-voice-{c}.wav"): p = st.dir / f"qwen-voice-{c}.wav"; p.write_bytes(b); st.put(p)
+    for n, o in out.items():
+        k = kind if o[kind + "_q"]["right"] >= .8 else max(("design", "clone"), key=lambda z: o[z + "_q"]["right"])
+        raw, p = st.dir / ("raw-" + n), st.dir / n; raw.write_bytes(o[k]); h.clean_voice(raw, p); level(p); st.put(p); h.log(f"   {n}：{json.dumps(o[k + '_q'], ensure_ascii=False)}")
+    return {"engine": "qwen", "kind": kind, "usd": round(COST["usd"], 2)}
+
+
+def level(p):   # 每句音量拉齊
+    t = p.with_suffix(".lv.wav"); subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(p), "-af", "loudnorm=I=-18:TP=-2:LRA=11", "-ar", "24000", str(t)], check=True); t.replace(p)
+
+
+def portraits(jobs: list[dict], check, log=print) -> dict:
+    """定妝照：[{id,prompt}]，每人一次畫 3 個版本，取第一個過關的。check(id, bytes) → (過, 原因)"""
+    with Painter(log, t2i=True) as paint: got = paint([{"id": f"{j['id']}#{k}", "prompt": j["prompt"], "refs": [], "w": 1104, "h": 1472, "seed": 7 + 50 * k} for j in jobs for k in range(3)])
+    out = {}
+    for j in jobs:
+        for k in range(3):
+            b = got[f"{j['id']}#{k}"]; ok, why = check(j["id"], b); log(f"   定妝照 {j['id']} 第 {k + 1} 版：{'通過' if ok else '不通過'}｜{why}"); out.setdefault(j["id"], b)
+            if ok: out[j["id"]] = b; break
+    return out
+
+
 def trial(slug: str, ep: int, parts: set, only=()):
     os.environ["RF_LANG"] = "zh"
     from . import realfilm as h
@@ -179,6 +223,13 @@ def trial(slug: str, ep: int, parts: set, only=()):
         for i, o in out.items():
             for k in ("design", "clone"): save(f"{P}{i}-{k}.wav", o[k]); h.log(f"   {i} {k}：{json.dumps(o[k + '_q'], ensure_ascii=False)}")
         rep["voice"] = {i: {k: v for k, v in o.items() if k.endswith("_q")} for i, o in out.items()}
+    if "langs" in parts:   # 同一句台詞、同一把聲音，十種語言各唸一次
+        h.log("▶ 十國語言試唸"); src = "放下！那是我最後的飯錢！"
+        tr = h._extract_json(h.claude(f"Translate this furious, desperate drama line for a dub, natural spoken register, same length: {src}\nReturn JSON only, keys: {', '.join(k for k in LANGS if k != 'zh')}", max_tokens=1500)); tr["zh"] = src
+        out, _ = speak([{"id": k, "text": t, "who": "lu_yu", "style": "暴怒大吼、急得破音", "lang": k} for k, t in tr.items()], {"lu_yu": anchor(st, "lu_yu", script["characters"]["lu_yu"])}, h.log)
+        for k, o in out.items():
+            for m in ("design", "clone"): p = save(f"qwen-lang-{k}-{m}.wav", o[m]); h.log(f"   {LANGS[k][2]} {m}：{tr[k]}｜{json.dumps(o[m + '_q'], ensure_ascii=False)}")
+        save("qwen-lang.json", json.dumps(tr, ensure_ascii=False).encode())
     if "frames" in parts:
         h.log("▶ Qwen 首幀"); cast = {c: st.get(f"cast-{c}.png") for s in script["shots"] for c in s.get("characters", []) if st.has(f"cast-{c}.png")}
         shots = [s for s in script["shots"] if not only or s["id"] in only]; pr = slim(h, {**script, "shots": shots}, cast)
