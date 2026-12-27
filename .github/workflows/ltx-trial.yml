@@ -1,0 +1,35 @@
+name: LTX 小考
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [ops/ltx-trial.json]
+permissions:
+  contents: write
+concurrency:
+  group: ltx-trial
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -q ffmpeg && pip install -q modal requests
+      - name: 小考
+        run: |
+          python -m saga.ltx_trial $(python3 -c "import json;j=json.load(open('ops/ltx-trial.json'));print(j['mode'],j.get('shots',''))") 2>&1 | tee ltx.log
+          exit ${PIPESTATUS[0]}
+      - name: 回寫日誌
+        if: always()
+        run: |
+          cp ltx.log ops/ltx-trial.log || true
+          git config user.name "saga-bot"; git config user.email "saga-bot@users.noreply.github.com"
+          git add -f ops/ltx-trial.log; git diff --cached --quiet || (git commit -qm "LTX 小考日誌 [skip ci]" && git pull -q --rebase && git push -q)
