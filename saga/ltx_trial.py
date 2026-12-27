@@ -18,6 +18,17 @@ W, H, FPS = 704, 1280, 24
 def access() -> int:
     return requests.head(f"https://huggingface.co/{REPO}/resolve/main/{FILES[3]}", headers={"Authorization": "Bearer " + os.environ.get("HF_TOKEN", "").strip()}, allow_redirects=True, timeout=60).status_code
 
+def token_ok() -> str:
+    t = os.environ.get("HF_TOKEN", "").strip()
+    if not t: return "沒有設定"
+    r = requests.get("https://huggingface.co/api/whoami-v2", headers={"Authorization": "Bearer " + t}, timeout=60)
+    return "有效" if r.status_code == 200 else f"無效（HTTP {r.status_code}）"
+
+def modal_ok() -> str:
+    if not os.environ.get("MODAL_TOKEN_ID"): return "沒有設定"
+    r = subprocess.run(["modal", "app", "list", "--json"], capture_output=True, text=True)
+    return "可連線" if r.returncode == 0 else "連不上：" + r.stderr.strip()[-200:]
+
 def run(ids):
     import modal
     vol = modal.Volume.from_name("ltx25-weights", create_if_missing=True)
@@ -70,6 +81,7 @@ def run(ids):
     return 0 if len(rep) == len(jobs) else 1
 
 if __name__ == "__main__":
+    print(f"▶ HF 通行碼：{token_ok()}；Modal：{modal_ok()}", flush=True)
     c = access(); print(f"▶ 模型檔權限：HTTP {c}", flush=True)
     if c != 200: print("⛔ 還沒取得 LTX-2.5 授權，或 HF_TOKEN 沒有讀取權限；沒有開顯卡。"); sys.exit(2)
     if len(sys.argv) > 1 and sys.argv[1] == "run": sys.exit(run((sys.argv[2] if len(sys.argv) > 2 else "s05,s07,s10,s12").split(",")))
