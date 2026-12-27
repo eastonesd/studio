@@ -135,6 +135,10 @@ def gemini(model: str, body: dict) -> dict:
         r = requests.post(f"{GEMINI}/models/{model}:generateContent", json=body, timeout=300,
                           headers={"x-goog-api-key": key})
         if r.status_code in (429, 500, 503):
+            why = re.sub(r"\s+", " ", r.text)[:700]
+            log(f"   Gemini HTTP {r.status_code}（第 {attempt + 1} 次）：{why if attempt == 0 else why[:120]}")
+            if re.search(r"PerDay", r.text):
+                raise RuntimeError(f"Gemini {model} 今天的額度用完了：{why[:400]}")
             time.sleep(min(90, 15 * (attempt + 1)))
             continue
         if r.status_code != 200:
