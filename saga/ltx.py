@@ -135,7 +135,9 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
             h.log(f"   驗收 {i}：{'通過' if q['ok'] else '不通過'}｜{q.get('why', '')}")
             rep.setdefault(i, []).append(("✓ " if q["ok"] else "✗ ") + str(q.get("why", "")))
             if q["ok"] or i not in best: best[i] = f
-            if not q["ok"]: prompts[i] += " " + re.sub(r"[^.]*\b(subtitle|caption|text|lettering|words?)\w*\b[^.]*\.?", "", str(q.get("fix", "")), flags=re.I)   # 提到字幕反而誘發字幕; seed[i] = 131 + rnd; again.append(s)
+            if not q["ok"]:   # 修正句若提到字幕就拿掉：提到反而會誘發字幕
+                fix = re.sub(r"[^.]*\b(subtitle|caption|text|lettering|word)\w*\b[^.]*\.?", "", str(q.get("fix", "")), flags=re.I).strip()
+                prompts[i] += " " + fix; seed[i] = 131 + rnd; again.append(s)
         wait = again
         if not wait: break
     for s in todo:
