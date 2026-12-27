@@ -1,24 +1,21 @@
-   配音過長（21.8 秒，上限 4.5），改用第 2 種寫法
-   配音過長（7.8 秒，上限 4.5），改用第 3 種寫法
-▶ 配音 s10 第 1 句（Algenib）
-   配音過長（15.2 秒，上限 3.2），改用第 2 種寫法
-   配音過長（5.6 秒，上限 3.2），改用第 3 種寫法
-▶ 配音 s10 第 2 句（Orus）
 ▶ LTX 生成 2 鏡（最多 4 張顯卡同時）
-   模型檔就緒（4 秒）
+   模型檔就緒（5 秒）
+   ✓ s09：顯卡 176 秒，約 0.15 美元
    ✓ s10：顯卡 191 秒，約 0.17 美元
-   ✓ s11：顯卡 205 秒，約 0.18 美元
-   驗收 s10：通過｜驗收略過（JSONDecodeError）
-   驗收 s11：通過｜人物臉部前後一致，說話時嘴巴明顯開合，手部與身體沒有變形，畫面也沒有字幕或疊加文字。鈔票被捏起後收起，道具沒有憑空跳回手中。結尾沒有笑，屬於可剪輯的小差異。
-▶ LTX 完成 2／2 鏡，顯卡約 0.34 美元
+   驗收 s09：通過｜人物臉孔前後一致，說話時嘴巴明顯張合，表情嘲諷後轉為貪婪笑容；錢包從桌上被他抓起並一直握在手中，沒有消失或重複，也無字幕或多餘人物。
+   驗收 s10：不通過｜後半段陸宇的手指明顯碰觸並搭在錢包邊角上，看起來像兩人同時抓著錢包，違反陸宇絕不碰到錢包的設定
+   模型檔就緒（6 秒）
+   ✓ s10：顯卡 209 秒，約 0.18 美元
+   驗收 s10：通過｜錢包從頭到尾都在張偉高舉的手中，陸宇只是伸手去抓，始終沒碰到。陸宇憤怒吼叫的表情清楚，張偉冷笑說話時臉部可見、嘴有張開。沒有多餘人物，也沒有字幕或明顯的肢體崩壞。
+▶ LTX 完成 2／2 鏡，顯卡約 0.50 美元
 ▶ 自動剪輯師看素材、排剪輯表…
-   剪輯表第 1 版：42 段、52.1 秒、待修 0 處
-   成片目檢第 1 次：B2 Torso-only close-up of the chest and jacket with a hand pressed to the chest across all four frames. No face is visible (the head is cut off above the top edge of the frame), so the talking man between B1 and B3 has no visible speaker, prop or clear action.；H2 Torso-only framing in all four frames (white T-shirt and dark hoodie fill the frame, cut off at the top). No face, no clear prop and no readable action while the person is meant to be talking.；I2 Burned-in garbled white lettering 'oh, astil tih hii' across the middle of all four frames, running from center to the right edge and cut off there
-   剪輯表第 1 版：42 段、52.1 秒、待修 0 處
-   成片目檢第 2 次：G2 No face visible in any frame: only the red jacket torso, chains and a large blurred fist filling the lower-left/center. The gesture is not clearly readable while the speaker is meant to be talking.；I2 Burned-in garbled lettering 'oh, astil tih hii' floating across the middle of all four frames, over the monitors and desk and running off the right edge.
-   剪輯表第 1 版：42 段、52.1 秒、待修 0 處
+   剪輯表第 1 版：42 段、52.4 秒、待修 0 處
+   成片目檢第 1 次：D2 No face in any of the four frames. The shot shows only a blurry, out-of-focus fist and the red-jacket torso with chains filling the frame, while the speaker is meant to be talking. No clear prop and no readable action.
+   剪輯表第 1 版：42 段、52.4 秒、待修 0 處
+   成片目檢第 2 次：A4 Torso-only shot in all four frames: the face is cropped off above the top edge, leaving only the chest, the T-shirt and a hand resting on the chest in the centre. There is no face, prop or clearly readable action while the person is meant to be talking.
+   剪輯表第 1 版：42 段、52.4 秒、待修 0 處
    成片目檢第 3 次：乾淨
-   畫面完成；各聲軌音量 {'vo': -24.1, 'mus': -13.7, 'fx': -15.2, 'amb': -41.7}
+   畫面完成；各聲軌音量 {'vo': -24.1, 'mus': -13.2, 'fx': -15.6, 'amb': -41.8}
    HyperFrames 檢查：    "errorCount": 0,
     "warningCount": 0,
     "infoCount": 0,
@@ -35,9 +32,9 @@
     "findingFiles": []
   },
   "saved": {
-    "id": "87114bf3-8903-4a47-8409-a20acfd81d9d",
+    "id": "78fa5a11-6770-4576-b052-b15bde3e7c78",
     "revision": null,
-    "report": "/home/runner/work/studio/studio/build/rf/s6/cut01/hf/.hyperframes/artifacts/checks/87114bf3-8903-4a47-8409-a20acfd81d9d.json",
+    "report": "/home/runner/work/studio/studio/build/rf/s6/cut01/hf/.hyperframes/artifacts/checks/78fa5a11-6770-4576-b052-b15bde3e7c78.json",
     "attribution": "unversioned"
   },
   "_meta": {
@@ -46,6 +43,6 @@
   }
 }
 
-   144.9 MB · 52.2s video · rendered in 2m 4.3s
-▶ 成片（自動剪輯師）s6-zh-ep01.mp4：52.2 秒，剪輯 13.7 分
-▶ 本集累計可靈扣點：0；耗時 18.6 分
+   147.3 MB · 52.4s video · rendered in 2m 34.6s
+▶ 成片（自動剪輯師）s6-zh-ep01.mp4：52.5 秒，剪輯 15.2 分
+▶ 本集累計可靈扣點：0；耗時 23.4 分
