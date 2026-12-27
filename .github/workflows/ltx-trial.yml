@@ -25,6 +25,7 @@ jobs:
       - run: sudo apt-get install -y -q ffmpeg && pip install -q modal requests
       - name: 小考
         run: |
+          export RF_TRIAL_ROUND=$(python3 -c "import json;print(json.load(open('ops/ltx-trial.json')).get('round',1))") RF_TRIAL_SPENT=$(python3 -c "import json;print(json.load(open('ops/ltx-trial.json')).get('spent',0))")
           python -m saga.ltx_trial $(python3 -c "import json;j=json.load(open('ops/ltx-trial.json'));print(j['mode'],j.get('shots',''))") 2>&1 | tee ltx.log
           exit ${PIPESTATUS[0]}
       - name: 回寫日誌

@@ -7,7 +7,8 @@ import json, os, subprocess, sys, tempfile, time
 from pathlib import Path
 import requests
 
-REPO = "Lightricks/LTX-2.5"; TAG = "rf-s1"; OUT = "ltx-trial"
+REPO = "Lightricks/LTX-2.5"; TAG = "rf-s1"
+R2 = os.environ.get("RF_TRIAL_ROUND") == "2"; OUT = "ltx-trial2" if R2 else "ltx-trial"
 FILES = ["diffusion_models/ltx-2.5-22b-dev-transformer-bf16.safetensors", "text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
          "vae/ltx-2.5-video-vae-conv-bf16.safetensors", "vae/ltx-2.5-audio-vae-bf16.safetensors",
          "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors", "loras/ltx-2.5-22b-distilled-lora-450-bf16.safetensors"]
@@ -15,6 +16,12 @@ RATE = 0.000694 + 0.00012   # A100 80GB 每秒＋CPU／記憶體概估（美元�
 CAP = float(os.environ.get("RF_TRIAL_USD", "5"))
 W, H, FPS = 704, 1280, 24
 COMMIT = "c3a7efb18256cba2d76cc32f5b47811d7c9ad642"  # 驗過能裝能跑的版本
+
+PROMPTS = {  # 第二輪：先講誰在說話、說話的情緒，鏡頭鎖住
+ "s05": "A man in a black wool coat sits in the back seat of a parked car and talks quietly to the person beside him. He speaks right away, his lips clearly forming every word: \"Good.\" He pauses, then says softly, amused and deadly: \"I'd hate to show up empty-handed.\" After the last word he closes his mouth and gives a faint smirk. The camera is locked on a tripod, medium close-up, no zoom, the red gift box stays in frame. Realistic live-action footage, natural skin.",
+ "s07": "A woman in an emerald dress stands in a luxurious penthouse talking mockingly to a friend. She speaks right away, her lips clearly forming every word: \"Chen Feng?\" She scoffs, then says carelessly: \"That fall guy's probably rotting in a cell.\" While talking she lowers her raised hand to chest height so her whole mouth stays visible, then smirks. The camera is locked on a tripod, no zoom. Realistic live-action footage, natural skin.",
+ "s10": "A terrified woman on stage stares past the camera as if she sees a ghost. Her smile is gone from the very first moment, her eyes are wide and she trembles. She stammers right away, her lips clearly forming every word: \"Ch-Chen Feng? You... you're supposed to be dead!\" She lowers the microphone below her chin so her whole mouth is visible, stays frightened to the end and never smiles. The camera is locked on a tripod, no zoom. Realistic live-action footage, natural skin.",
+}
 
 def access() -> int:
     return requests.head(f"https://huggingface.co/{REPO}/resolve/main/{FILES[3]}", headers={"Authorization": "Bearer " + os.environ.get("HF_TOKEN", "").strip()}, allow_redirects=True, timeout=60).status_code
@@ -32,6 +39,7 @@ def modal_ok() -> str:
 
 def run(ids):
     import modal
+    cap = CAP - float(os.environ.get("RF_TRIAL_SPENT", "0"))
     vol = modal.Volume.from_name("ltx25-weights", create_if_missing=True)
     sec = modal.Secret.from_dict({"HF_TOKEN": os.environ["HF_TOKEN"].strip()})
     img = (modal.Image.debian_slim(python_version="3.12").apt_install("git", "ffmpeg").pip_install("uv", "huggingface_hub")
@@ -53,7 +61,7 @@ def run(ids):
         p = subprocess.run(["/opt/ltx/.venv/bin/python", "-m", "ltx_pipelines.a2vid_two_stage", "--transformer-path", m + files[0], "--text-encoder-path", m + files[1],
             "--video-vae-path", m + files[2], "--audio-vae-path", m + files[3], "--spatial-upsampler-path", m + files[4], "--distilled-lora", m + files[5], "1.0",
             "--image", str(d / "f.png"), "0", "1.0", "--audio-path", str(d / "a.wav"), "--num-frames", str(job["frames"]), "--frame-rate", str(job["fps"]),
-            "--width", str(job["w"]), "--height", str(job["h"]), "--seed", "42", "--prompt", job["prompt"], "--output-path", str(d / "o.mp4")],
+            "--width", str(job["w"]), "--height", str(job["h"]), "--seed", str(job.get("seed", 42)), *job.get("extra", []), "--prompt", job["prompt"], "--output-path", str(d / "o.mp4")],
             cwd="/opt/ltx", capture_output=True, text=True)
         o = d / "o.mp4"
         return {"id": job["id"], "secs": time.time() - t0, "mp4": o.read_bytes() if o.exists() else b"", "log": (p.stdout + p.stderr)[-2500:]}
@@ -67,12 +75,12 @@ def run(ids):
         dl(f"ep01-{i}-l1.wav"); subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(work / f"ep01-{i}-l1.wav"), "-af", "adelay=250:all=1,apad", "-t", str(n / FPS + .1), "-ar", "48000", "-ac", "2", str(wav)], check=True)
         l = s["lines"][0]; who = names.get(l["speaker"], {}).get("en_name", "narrator")
         jobs.append({"id": i, "png": png.read_bytes(), "wav": wav.read_bytes(), "frames": n, "fps": FPS, "w": W, "h": H,
-                     "prompt": f"{s['motion']} {s['frame']} {who} says, {l['delivery']}: \"{l['text']}\" Only {who} speaks, lips precisely matching the words. Realistic live-action footage, natural skin, subtle natural motion, stable identity, no text."})
+                     "seed": 7 if R2 else 42, "extra": ["--a2v-guidance-scale", "5.0"] if R2 else [], "prompt": PROMPTS[i] if R2 and i in PROMPTS else f"{s['motion']} {s['frame']} {who} says, {l['delivery']}: \"{l['text']}\" Only {who} speaks, lips precisely matching the words. Realistic live-action footage, natural skin, subtle natural motion, stable identity, no text."})
     spent, rep = 0.0, []
     with modal.enable_output(), app.run():
         t = time.time(); fetch.remote(FILES); print(f"▶ 模型檔就緒（{time.time()-t:.0f} 秒）", flush=True)
         for j in jobs:
-            if spent + (max([r["usd"] for r in rep] or [1.25])) > CAP: print(f"⛔ 已用約 {spent:.2f} 美元，接近上限 {CAP}，停在 {j['id']} 之前", flush=True); break
+            if spent + (max([r["usd"] for r in rep] or [1.25])) > cap: print(f"⛔ 已用約 {spent:.2f} 美元，接近剩餘額度 {cap:.2f}，停在 {j['id']} 之前", flush=True); break
             t = time.time()
             try: r = gen.remote(j, FILES)
             except Exception as e: spent += (time.time() - t) * RATE; print(f"✗ {j['id']} 失敗：{str(e)[:600]}", flush=True); break
