@@ -344,6 +344,13 @@ def stage_script(st: Store, slug: str, ep: int, secs: int, force: bool) -> dict:
 
 
 # ── 2. 定妝照 ──────────────────────────────────────────────────
+def cast_prompt(c: dict) -> str:
+    return (f"{STYLE}\nCharacter casting photo of a real actor for a live-action drama: {c['appearance']}. "
+            f"Age {c.get('age')}. Personality shows in the expression: {c.get('personality', '')}. "
+            "Three-quarter body, standing, facing camera, plain neutral grey studio backdrop, soft key light. "
+            "One person only.")
+
+
 def stage_cast(st: Store, slug: str, script: dict, redo: set) -> dict[str, Path]:
     bible = read_json(ROOT / "series" / slug / "bible.json")
     chars = {c["id"]: c for c in bible["characters"]}
@@ -357,10 +364,7 @@ def stage_cast(st: Store, slug: str, script: dict, redo: set) -> dict[str, Path]
             refs[cid] = st.get(name)
             continue
         c = chars[cid]
-        prompt = (f"{STYLE}\nCharacter casting photo of a real actor for a live-action drama: {c['appearance']}. "
-                  f"Age {c.get('age')}. Personality shows in the expression: {c.get('personality', '')}. "
-                  "Three-quarter body, standing, facing camera, plain neutral grey studio backdrop, soft key light. "
-                  "One person only.")
+        prompt = cast_prompt(c)
         out = st.dir / name
         for attempt in range(3):
             log(f"▶ 定妝照 {cid}（第 {attempt + 1} 次）")
@@ -398,6 +402,24 @@ def qc(img: Path, refs: list[tuple[str, Path]], brief: str) -> tuple[bool, str]:
         return True, f"驗收略過（{type(e).__name__}）"
 
 
+def frame_prompt(slug: str, script: dict, s: dict, cast: dict) -> tuple[str, list]:
+    bible = read_json(ROOT / "series" / slug / "bible.json")
+    locs = {l["id"]: l["visual"] for l in bible.get("locations", [])}
+    chars = {c["id"]: c for c in bible["characters"]}
+    names = script.get("characters", {})
+    who = [c for c in s.get("characters", []) if c in cast]
+    desc = "; ".join(f"{names.get(c, {}).get('en_name', chars[c]['name'])} = the person in reference image {i + 1} "
+                     f"({chars[c]['appearance']})" for i, c in enumerate(who))
+    setting, tod = locs.get(s.get("location"), s.get("location", "")), s.get("time", "")
+    if tod:  # 場景設定常寫死日夜，以分鏡的時間為準
+        setting = re.sub(r"[^,]*\b(night|daylight|afternoon|sunlight)\b[^,]*(,|$)", "", setting).strip(" ,")
+        setting += (". It is DAYTIME: every window shows bright daylight, no night sky anywhere" if tod == "day" else ". It is NIGHT: every window is dark, no daylight anywhere")
+    prompt = (f"{STYLE}\nVertical 9:16 frame from an episode. Setting: {setting}.\n"
+              f"Shot: {s['frame']}\n" + (f"Characters (keep faces, hair and wardrobe IDENTICAL to the references): {desc}\n" if who else "")
+              + "Natural candid moment, not posed for the camera unless the shot says so.")
+    return prompt, who
+
+
 def stage_frames(st: Store, slug: str, ep: int, script: dict, cast: dict, redo: set) -> dict:
     bible = read_json(ROOT / "series" / slug / "bible.json")
     locs = {l["id"]: l["visual"] for l in bible.get("locations", [])}
@@ -410,16 +432,7 @@ def stage_frames(st: Store, slug: str, ep: int, script: dict, cast: dict, redo: 
             st.drop(name)
         if st.has(name):
             continue
-        who = [c for c in s.get("characters", []) if c in cast]
-        desc = "; ".join(f"{names.get(c, {}).get('en_name', chars[c]['name'])} = the person in reference image {i + 1} "
-                         f"({chars[c]['appearance']})" for i, c in enumerate(who))
-        setting, tod = locs.get(s.get("location"), s.get("location", "")), s.get("time", "")
-        if tod:  # 場景設定常寫死日夜，以分鏡的時間為準
-            setting = re.sub(r"[^,]*\b(night|daylight|afternoon|sunlight)\b[^,]*(,|$)", "", setting).strip(" ,")
-            setting += (". It is DAYTIME: every window shows bright daylight, no night sky anywhere" if tod == "day" else ". It is NIGHT: every window is dark, no daylight anywhere")
-        prompt = (f"{STYLE}\nVertical 9:16 frame from an episode. Setting: {setting}.\n"
-                  f"Shot: {s['frame']}\n" + (f"Characters (keep faces, hair and wardrobe IDENTICAL to the references): {desc}\n" if who else "")
-                  + "Natural candid moment, not posed for the camera unless the shot says so.")
+        prompt, who = frame_prompt(slug, script, s, cast)
         out = st.dir / name
         tries = []
         for attempt in range(3):

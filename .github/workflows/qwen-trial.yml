@@ -1,0 +1,35 @@
+name: Qwen 試作
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [ops/qwen-trial.json]
+permissions:
+  contents: write
+concurrency:
+  group: qwen-trial
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.txt
+      - name: 試作
+        run: |
+          python -m saga.qwen trial $(python3 -c "import json;j=json.load(open('ops/qwen-trial.json'));print('--slug',j['slug'],'--ep',j['ep'],'--parts',j['parts'])") 2>&1 | tee q.log
+          exit ${PIPESTATUS[0]}
+      - name: 回寫日誌
+        if: always()
+        run: |
+          cp q.log ops/qwen-trial.log || true
+          git config user.name "saga-bot"; git config user.email "saga-bot@users.noreply.github.com"
+          git add -f ops/qwen-trial.log; git diff --cached --quiet || (git commit -qm "Qwen 試作日誌 [skip ci]" && git pull -q --rebase && git push -q)
