@@ -737,10 +737,10 @@ def stage_assemble(st: Store, slug: str, ep: int, script: dict) -> Path:
     return out
 
 
-def recut(st: Store, slug: str, ep: int, script: dict, name: str) -> Path:
+def recut(st: Store, slug: str, ep: int, script: dict, name: str, redo=()) -> Path:
     """自動剪輯師（saga/cut）：多鏡位、跨鏡台詞、配樂音效、調色"""
     from .cut import auto
-    out = auto.make(st, slug, ep, script, LANG, st.dir / name, sys.modules[__name__])
+    out = auto.make(st, slug, ep, script, LANG, st.dir / name, sys.modules[__name__], redo)
     st.put(out)
     return out
 
@@ -802,7 +802,7 @@ def main(argv=None):
         if "lipsync" in stages:
             report.setdefault("lipsync", {}).update(stage_lipsync(st, a.ep, script, cast, redo))
         if "recut" in stages:  # 只重剪，另存新檔，不覆蓋原成片
-            report["recut"] = recut(st, a.slug, a.ep, script, f"{a.slug}-{LANG}-ep{a.ep:02d}-cut.mp4").name
+            report["recut"] = recut(st, a.slug, a.ep, script, f"{a.slug}-{LANG}-ep{a.ep:02d}-cut.mp4", redo).name
         if "assemble" in stages:
             report["final"] = finish(st, a.slug, a.ep, script).name
     finally:

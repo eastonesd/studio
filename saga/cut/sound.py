@@ -45,7 +45,7 @@ def string(m,d,a=.5,r=.7,br=1100,vib=1):
         ph=2*np.pi*f*(1+dt)*x+vib*.035*f/100*np.sin(2*np.pi*(5+.3*k)*x+k)*np.minimum(x/.8,1)+rng.uniform(0,6)
         z=sum(np.sin(h*ph)/h**1.15 for h in range(1,min(16,int(7000/f))+1));y[:,k%2]+=z;y[:,1-k%2]+=.4*z
     y=flt(y,None,br); 
-    A=int(a*SR);Rr=int(min(r,d*.6)*SR);y[:A]*=np.linspace(0,1,A)[:,None];y[-Rr:]*=np.linspace(1,0,Rr)[:,None];return y*.1
+    A=int(min(a,d*.45)*SR);Rr=int(min(r,d*.5)*SR);y[:A]*=np.linspace(0,1,A)[:,None];y[-Rr:]*=np.linspace(1,0,Rr)[:,None];return y*.1
 def spic(m,g=1): x=tm(.24);return string(m,.24,.006,.15,2600,0)*np.exp(-x*9)[:,None]*2.2*g
 def taiko(): x=tm(.9);return np.tanh(1.8*(np.sin(2*np.pi*np.cumsum(52+55*np.exp(-x*28))/SR)*np.exp(-x*6.5)+flt(nz(.9),200,1400)*np.exp(-x*40)*.5))
 def piano(m,d=1.8,g=1): x=tm(d);f=m2f(m);return sum(np.sin(2*np.pi*f*h*(1+.0004*h*h)*x)*np.exp(-x*(1.7+h*.9))/h**1.3 for h in range(1,9))*g*.4*np.minimum(x/.003,1)
@@ -59,7 +59,7 @@ def SFX(k):
     'door_burst':lambda:(np.concatenate([(boom(2.6,85,32)+np.pad(door()*1.1,(0,int(2.6*SR)-int(.7*SR))))+np.pad(flt(nz(1.2),900,7000)*np.exp(-tm(1.2)*6)*.3,(0,int(2.6*SR)-int(1.2*SR)))]),1.,.38,BIG),
     'metal_groan':lambda:(groan(),.55,.35,BIG),'gasp':lambda:(gasp(),.5,.5,HALL),'applause':lambda:(clap(2.4),.2,.35,HALL),
     'heartbeat':lambda:(np.concatenate([taiko()[:int(.24*SR)],taiko()*.6]),.5,.15,BIG),
-    'ding':lambda:(piano(88,2.2)+.6*np.pad(piano(95,2.),(int(.12*SR),0))[:int(2.2*SR)],.55,.4,BIG),
+    'ding':lambda:(piano(88,2.2)+.6*np.pad(piano(95,2.08),(int(.12*SR),0))[:int(2.2*SR)],.55,.4,BIG),
     'alarm':lambda:(np.concatenate([np.tanh(3*np.sin(2*np.pi*880*tm(.14)))*.5,np.zeros(int(.09*SR))]*3),.22,.12,ROOM),
     'phone':lambda:(np.concatenate([np.sin(2*np.pi*1320*tm(.09))*.5,np.sin(2*np.pi*1760*tm(.12))*.5]),.3,.1,ROOM),
     'keys':lambda:(np.concatenate([flt(nz(.05),1500,6000)*np.exp(-tm(.05)*120) if i%3 else np.zeros(int(.07*SR)) for i in range(16)]),.35,.08,ROOM),

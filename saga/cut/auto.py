@@ -16,6 +16,7 @@ GUIDE = """HOW TO CUT
 - Let voices run across cuts: start a line on the speaker, continue it over the listener's reaction or an insert, come back. Insert silent reactions after a shocking line. Cut on movement.
 - Put a title card (src "black", ~1.5 s) after the opening hook (within the first 12 s), and an end card (src "black", 2.6 s) as the last segment.
 - Hard moments (door kick, slap, reveal): 0.2–0.4 s black silence before, then "hit":20–40 camera shake and "fl":0.12 flash.
+- Subtitles sit at 69–78% of the screen height. In every close or medium shot of a face, the eyes belong at 30–40% and the whole mouth and chin above 64% of the visible frame: put cy BELOW the face (about the collarbone), e.g. a face centred at y=.36 with zoom 1.8 needs cy≈.45. Never centre the crop on the face itself.
 - Keep story order. Skip frames that look wrong (closed door, distorted faces, blurry morphing).
 
 SEGMENT FIELDS
@@ -157,12 +158,13 @@ def plan(M, script, claude, img_block, work: Path, lang, log=print):
     if best and not any(re.search(r"never heard|repeats|out of order|unknown|past the end|missing", b) for b in best[2]): return best[1]  # 只剩小瑕疵就照用
     raise RuntimeError("自動剪輯師排不出合格的剪輯表：" + ("；".join(best[2][:3]) if best else "沒有可讀的回覆"))
 
-def make(st, slug, ep, script, lang, out: Path, h):
+def make(st, slug, ep, script, lang, out: Path, h, redo=()):
     """h：realfilm 模組（借用 claude／img_block／shot_plan／log）"""
     from .. import hframes
     from ..paths import read_json
     work = st.dir / f"cut{ep:02d}"; work.mkdir(exist_ok=True); M = gather(st, ep, script, h.shot_plan)
     name = f"ep{ep:02d}-edl.json"; e = None
+    if redo and 'edl' in redo: st.drop(name)
     if st.has(name):
         e = read_json(st.get(name))
         if fix(e, M): e = None
