@@ -1,51 +1,24 @@
-▶ Qwen 配音
+▶ 十國語言試唸
    配音模型就緒（4 秒）
-   14 句完成，顯卡 250 秒，約 0.12 美元
-   s01-l1 design：{"right": 1.0, "hz": 76, "secs": 2.72, "heard": "全部报仓账户归零"}
-   s01-l1 clone：{"right": 1.0, "hz": 74, "secs": 2.96, "heard": "全部包仓 账户归零"}
-   s02-l1 design：{"right": 1.0, "hz": 147, "secs": 3.2, "heard": "名牌全是骗我的"}
-   s02-l1 clone：{"right": 1.0, "hz": 0, "secs": 2.24, "heard": "名牌全是骗我的"}
-   s03-l1 design：{"right": 1.0, "hz": 80, "secs": 2.48, "heard": "二十八岁活活饿死"}
-   s03-l1 clone：{"right": 1.0, "hz": 77, "secs": 3.36, "heard": "二十八岁活活饿死"}
-   s04-l1 design：{"right": 1.0, "hz": 217, "secs": 2.0, "heard": "我…沒死"}
-   s04-l1 clone：{"right": 1.0, "hz": 212, "secs": 2.72, "heard": "我 没死"}
-   s05-l1 design：{"right": 1.0, "hz": 250, "secs": 2.08, "heard": "五年前?我重生了!"}
-   s05-l1 clone：{"right": 1.0, "hz": 0, "secs": 2.24, "heard": "五年前 我重生了"}
-   s06-l1 design：{"right": 0.88, "hz": 280, "secs": 3.92, "heard": "鹿鱼 装死哦 还钱了"}
-   s06-l1 clone：{"right": 1.0, "hz": 226, "secs": 3.44, "heard": "鹿鱼 装死哦 还钱啦"}
-   s07-l1 design：{"right": 1.0, "hz": 265, "secs": 3.28, "heard": "欠豪哥的三十万今天交出来"}
-   s07-l1 clone：{"right": 1.0, "hz": 127, "secs": 2.96, "heard": "欠豪哥的三十万今天交出来"}
-   s08-l1 design：{"right": 1.0, "hz": 178, "secs": 3.12, "heard": "那只股票是你抱我买的"}
-   s08-l1 clone：{"right": 1.0, "hz": 143, "secs": 3.04, "heard": "那只股票是你抱我买的"}
-   s09-l1 design：{"right": 0.89, "hz": 287, "secs": 3.6, "heard": "愿赌服输了哟 还藏钱"}
-   s09-l1 clone：{"right": 1.0, "hz": 188, "secs": 3.04, "heard": "愿赌服输啦哟 还藏钱"}
-   s10-l1 design：{"right": 1.0, "hz": 226, "secs": 2.48, "heard": "放下那是我最後的飯錢"}
-   s10-l1 clone：{"right": 1.0, "hz": 0, "secs": 2.32, "heard": "放下那是我最后的饭钱"}
-   s10-l2 design：{"right": 1.0, "hz": 226, "secs": 1.28, "heard": "窮鬼還想吃飯"}
-   s10-l2 clone：{"right": 1.0, "hz": 200, "secs": 1.68, "heard": "穷鬼还想吃饭"}
-   s11-l1 design：{"right": 1.0, "hz": 211, "secs": 3.68, "heard": "才五百三天内凑齐不然你完了"}
-   s11-l1 clone：{"right": 1.0, "hz": 119, "secs": 3.68, "heard": "才五百三天内凑齐不然你完了"}
-   s12-l1 design：{"right": 1.0, "hz": 88, "secs": 4.48, "heard": "顶巴菲特系统已绑定"}
-   s12-l1 clone：{"right": 1.0, "hz": 77, "secs": 3.84, "heard": "钉 巴菲特系统已绑定"}
-   s12-l2 design：{"right": 0.71, "hz": 297, "secs": 2.0, "heard": "政委 我们走着瞧"}
-   s12-l2 clone：{"right": 1.0, "hz": 0, "secs": 2.56, "heard": "張偉 我們走著瞧"}
-▶ Qwen 首幀
-— fast
-   圖像模型就緒（7 秒）
-   畫 6 張：載入 93 秒、作畫 72 秒，約 0.16 美元
-   驗收 s02：不通過｜The 'bony hand' is rendered as a literal exposed skeleton and the neck and chest have a CGI-looking lattice texture, which counts as a deformed hand and body that the brief never asked for.
-   驗收 s03：不通過｜The hoodie has an unnatural peeling, flaking artifact texture, the noodle cups show garbled visible text, there are only three cups instead of dozens, and he lies on his back rather than his side.
-   驗收 s05：不通過｜The phone is rendered as a duplicated, detached glowing screen floating beside the handset, the lock-screen date is not visible, and the background is a tidy bedroom rather than a cluttered studio wit
-   驗收 s09：通過｜Zhang Wei's blond hair, red jacket, black tee and silver chain match the brief, and the shrug, leather wallet on the desk, window daylight and dust are all present with no visible anatomical defects o
-   驗收 s10：不通過｜Key blocking is missing: Zhang Wei holds the wallet close to his face instead of high at arm's length, his other palm is not on Lu Yu's chest, and his eyes are closed rather than looking down; there i
-   驗收 s11：不通過｜The banknotes are mainland Chinese RMB 100-yuan notes (Mao portrait), not the Taiwanese NT$100 notes the brief requires, and the fan appears to hold six notes instead of five.
-— full
-   圖像模型就緒（5 秒）
-   畫 6 張：載入 34 秒、作畫 395 秒，約 0.38 美元
-   驗收 s02：不通過｜Lu Yu's white crew-neck T-shirt from the reference is missing, leaving bare chest under the hoodie, which is a clear wardrobe continuity break even though the face, hair, hand, lighting and action mat
-   驗收 s03：不通過｜Key brief elements are missing: he lies on his back instead of his side, there are only a couple of cups rather than dozens of noodle cups, and the hoodie is heavily torn with a reddish stain that sug
-   驗收 s05：不通過｜The setting is a plain bedroom instead of a cluttered studio with monitors, the lock screen shows no date, and the actor looks noticeably older and more weathered than the youthful reference.
-   驗收 s09：不通過｜The candidate's face looks noticeably older and more weathered than the youthful reference, and his head is bowed in a wince rather than a three-quarter dismissive sneer.
-   驗收 s10：不通過｜Lu Yu is gripping the wallet instead of falling short, Zhang Wei holds it at his chest rather than high with a palm on Lu Yu's chest, and the hands around his waist look tangled and extra.
-   驗收 s11：不通過｜He holds about seven or eight Chinese RMB 100-yuan notes with Mao's portrait instead of five red Taiwanese NT$100 notes, held up near his chin rather than at chest height.
-▶ Qwen 試作完成，顯卡約 0.82 美元
+   10 句完成，顯卡 162 秒，約 0.09 美元
+   英語 design：Drop it! That's the last of my food money!｜{"right": 1.0, "hz": 152, "secs": 2.64, "heard": " Drop it! That's the last of my food money."}
+   英語 clone：Drop it! That's the last of my food money!｜{"right": 1.0, "hz": 209, "secs": 3.44, "heard": " Drop it! That's the last of my food money."}
+   日語 design：置けよ！それが最後の飯代なんだ！｜{"right": 0.79, "hz": 270, "secs": 3.44, "heard": "開けよ!それが最後の御台なんだ!"}
+   日語 clone：置けよ！それが最後の飯代なんだ！｜{"right": 0.79, "hz": 220, "secs": 3.2, "heard": "受けよ!それが最後の命題なんだ!"}
+   韓語 design：내려놔! 그게 내 마지막 밥값이야!｜{"right": 0.96, "hz": 340, "secs": 3.2, "heard": " 내놔! 그게 내 마지막 밥값이야!"}
+   韓語 clone：내려놔! 그게 내 마지막 밥값이야!｜{"right": 1.0, "hz": 159, "secs": 2.96, "heard": " 내려놔! 그게 내 마지막 밥값이야!"}
+   德語 design：Leg das hin! Das ist mein letztes Essensgeld!｜{"right": 1.0, "hz": 335, "secs": 4.32, "heard": " Leg das hin! Das ist mein letztes Essensgeld!"}
+   德語 clone：Leg das hin! Das ist mein letztes Essensgeld!｜{"right": 0.97, "hz": 0, "secs": 3.28, "heard": " Leg das hin! Das ist mein letztes Essensge!"}
+   法語 design：Pose ça ! C'est mon dernier argent pour manger !｜{"right": 0.93, "hz": 177, "secs": 2.8, "heard": " Brousse ça! C'est mon dernier argent pour manger!"}
+   法語 clone：Pose ça ! C'est mon dernier argent pour manger !｜{"right": 0.69, "hz": 280, "secs": 3.2, "heard": " Pose ça! C'est mon Dénier en tant qu'on m'a dit!"}
+   俄語 design：Положи! Это мои последние деньги на еду!｜{"right": 1.0, "hz": 298, "secs": 2.88, "heard": " Положи! Это мои последние деньги на еду!"}
+   俄語 clone：Положи! Это мои последние деньги на еду!｜{"right": 1.0, "hz": 228, "secs": 3.12, "heard": " Положи! Это мои последние деньги на еду!"}
+   葡萄牙語 design：Larga isso! É meu último dinheiro pra comida!｜{"right": 1.0, "hz": 315, "secs": 2.88, "heard": " Larga isso! É meu último dinheiro pra comida!"}
+   葡萄牙語 clone：Larga isso! É meu último dinheiro pra comida!｜{"right": 0.96, "hz": 285, "secs": 3.84, "heard": " Larga isso! Em meu último dinheiro pra comida!"}
+   西班牙語 design：¡Suéltalo! ¡Es mi último dinero para comer!｜{"right": 1.0, "hz": 288, "secs": 3.12, "heard": " ¡Suéltalo! ¡Es mi último dinero para comer!"}
+   西班牙語 clone：¡Suéltalo! ¡Es mi último dinero para comer!｜{"right": 0.98, "hz": 183, "secs": 3.12, "heard": " Suétalo, es mi último dinero para comer."}
+   義大利語 design：Posalo! Sono i miei ultimi soldi per mangiare!｜{"right": 0.96, "hz": 243, "secs": 3.68, "heard": " Passalo! Sono i miei ultimi soldi per mangiare!"}
+   義大利語 clone：Posalo! Sono i miei ultimi soldi per mangiare!｜{"right": 0.93, "hz": 277, "secs": 3.52, "heard": " Posso lo, sono i miei ultimi sordi per mangiare!"}
+   國語 design：放下！那是我最後的飯錢！｜{"right": 1.0, "hz": 0, "secs": 3.04, "heard": "放下那是我最後的飯錢"}
+   國語 clone：放下！那是我最後的飯錢！｜{"right": 1.0, "hz": 0, "secs": 3.04, "heard": "放下那是我最后的饭钱"}
+▶ Qwen 試作完成，顯卡約 0.09 美元
