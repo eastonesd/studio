@@ -14,6 +14,7 @@ FILES = ["diffusion_models/ltx-2.5-22b-dev-transformer-bf16.safetensors", "text_
 RATE = 0.000694 + 0.00012   # A100 80GB 每秒＋CPU／記憶體概估（美元）
 CAP = float(os.environ.get("RF_TRIAL_USD", "5"))
 W, H, FPS = 704, 1280, 24
+COMMIT = "c3a7efb18256cba2d76cc32f5b47811d7c9ad642"  # 驗過能裝能跑的版本
 
 def access() -> int:
     return requests.head(f"https://huggingface.co/{REPO}/resolve/main/{FILES[3]}", headers={"Authorization": "Bearer " + os.environ.get("HF_TOKEN", "").strip()}, allow_redirects=True, timeout=60).status_code
@@ -34,7 +35,9 @@ def run(ids):
     vol = modal.Volume.from_name("ltx25-weights", create_if_missing=True)
     sec = modal.Secret.from_dict({"HF_TOKEN": os.environ["HF_TOKEN"].strip()})
     img = (modal.Image.debian_slim(python_version="3.12").apt_install("git", "ffmpeg").pip_install("uv", "huggingface_hub")
-           .run_commands("git clone --depth 1 https://github.com/Lightricks/LTX-2 /opt/ltx", "cd /opt/ltx && UV_LINK_MODE=copy uv sync --python 3.12"))
+           .run_commands("git clone --depth 1 https://github.com/Lightricks/LTX-2 /opt/ltx", f"cd /opt/ltx && git fetch -q --depth 1 origin {COMMIT} && git checkout -q {COMMIT} && uv venv --python 3.12 .venv && VIRTUAL_ENV=/opt/ltx/.venv UV_LINK_MODE=copy uv pip install --no-sources "
+                         "torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 -e packages/ltx-core -e packages/ltx-pipelines",
+                         "/opt/ltx/.venv/bin/python -m ltx_pipelines.a2vid_two_stage --help > /dev/null"))
     app = modal.App("saga-ltx-trial", image=img)
 
     @app.function(volumes={"/w": vol}, secrets=[sec], timeout=3600, cpu=4, serialized=True)
