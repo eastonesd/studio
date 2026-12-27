@@ -1,0 +1,247 @@
+{
+  "title": "重生之股神小巴：餓死重生，股神系統降臨",
+  "logline": "散戶陸羽聽明牌炒股爆倉，在租屋處活活餓死，重生回到五年前被逼債的那天；錢被搶光的瞬間，腦中響起冰冷機械音——巴菲特系統綁定成功！",
+  "characters": {
+    "lu_yu": {
+      "en_name": "Lu Yu",
+      "voice_gender": "male",
+      "voice_age": "20s",
+      "voice_quality": "清亮偏冷，壓得住情緒，爆發時沙啞"
+    },
+    "zhang_wei": {
+      "en_name": "Zhang Wei",
+      "voice_gender": "male",
+      "voice_age": "20s",
+      "voice_quality": "油腔滑調，尖酸帶笑，音量大"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16, night, pitch-dark cramped studio apartment with peeling beige wallpaper. Three old monitors on a wooden desk flash harsh crimson red with plunging candlestick charts and margin-call warning boxes. In the lower third, a gaunt, hollow-cheeked Lu Yu, 28 years old, sunken eyes, stubble, in a worn dark grey zip-up hoodie over a stained white t-shirt, sits hunched in front of the screens. His face is lit only by flickering red light. Empty instant noodle cups are stacked on the desk and floor. High contrast, cinematic, photorealistic.",
+      "motion": "slow push-in toward the flashing red screens past his shoulder; the red light pulses across his frozen face",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全部爆倉，帳戶歸零。",
+          "delivery": "低沉、冷、一字一頓"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "id": "s02",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 tight close-up of gaunt Lu Yu, 28, sunken cheeks, cracked lips, cold sweat on his forehead, worn dark grey hoodie collar visible. He grips the chest of his hoodie with one bony hand, face turned three-quarters to camera. Red monitor glow from the side, deep shadows, faint blue window light from behind.",
+      "motion": "static camera; Lu Yu speaks through gritted teeth, his eyes lose focus and he slowly slumps out of frame downward",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "明牌……全是騙我的……",
+          "delivery": "氣若游絲、悔恨、越說越弱"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "id": "s03",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 overhead top-down wide shot: gaunt Lu Yu in a worn dark grey hoodie lies motionless on his side on a dirty floor, surrounded by dozens of empty instant noodle cups and crumpled stock printouts. A phone near his open hand glows red with a stock app. Cold blue window light mixes with red screen glow. Still and silent, no injury visible.",
+      "motion": "very slow pull-up away from the body; the phone screen dims and goes black",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "二十八歲，活活餓死。",
+          "delivery": "平靜、冰冷、停頓收尾"
+        }
+      ],
+      "time": "night"
+    },
+    {
+      "id": "s04",
+      "secs": 4,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 close-up, bright morning daylight through a small dirty window. Lu Yu, now a healthy 23-year-old, short neat black hair, clean shaven, full face, wearing a dark grey zip-up hoodie over a clean white t-shirt, lies on a narrow bed, eyes shut, face turned three-quarters to camera. Warm sunlight across his face, peeling beige wallpaper behind.",
+      "motion": "slow push-in; Lu Yu gasps awake, eyes snapping wide open, and Lu Yu speaks in disbelief",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "我……沒死？",
+          "delivery": "急喘、驚恐、不敢相信"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s05",
+      "secs": 4,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 medium close-up, morning daylight. Young healthy Lu Yu in dark grey hoodie and white t-shirt sits on the edge of the bed, holding up an older-model smartphone near his face; the lock screen shows a date. His face is large and clear, three-quarters to camera, shocked expression. Cluttered studio behind him, monitors off.",
+      "motion": "static camera; he stares at the phone, then lifts his eyes to camera as Lu Yu speaks, breath quickening",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "五年前？我重生了！",
+          "delivery": "震驚轉狂喜、壓低聲音"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s06",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium shot from inside the room toward the flimsy wooden front door, which has just been kicked open and swings wide. Zhang Wei, 23, untidy dyed-yellow fringe, greasy face, flashy bright red streetwear jacket, fake silver chain, baggy black track pants, stands in the doorway with one leg still raised, mocking sneer, harsh hallway fluorescent light behind him.",
+      "motion": "slight handheld push-in; Zhang Wei steps inside toward camera and Zhang Wei speaks, shouting with a grin",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "陸羽！裝死喔？還錢啦！",
+          "delivery": "囂張、大聲、帶痞笑"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s07",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 close-up of Zhang Wei in his bright red jacket and fake silver chain, leaning down toward camera from a slightly low angle, jabbing a finger straight at the lens, dyed-yellow fringe falling over his eyes, contemptuous smirk. Morning light from the side, cluttered room softly blurred behind.",
+      "motion": "static camera; Zhang Wei speaks, jabbing his finger forward on each word",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "欠豪哥的三十萬，今天交出來！",
+          "delivery": "兇狠、拉高音量、咄咄逼人"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s08",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 close-up of young Lu Yu seated on the bed edge, dark grey hoodie, looking up at off-screen Zhang Wei. His face is calm but icy, jaw tight, eyes sharp and piercing, three-quarters to camera. A sliver of red jacket blurred at frame edge. Cool daylight with a hard shadow across half his face.",
+      "motion": "very slow push-in; Lu Yu speaks quietly and coldly, fists slowly tightening on his knees",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "那支股票，是你報我買的。",
+          "delivery": "低沉、冷、慢，帶壓迫"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s09",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium close-up of Zhang Wei beside the cluttered wooden desk, red jacket, fake silver chain, shrugging with a dismissive sneer, face three-quarters to camera. On the desk near his hand lies a worn brown leather wallet. Daylight from the window behind, dust in the air.",
+      "motion": "static camera; Zhang Wei speaks mockingly, then his eyes drop and he snatches the wallet off the desk with a greedy grin",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "願賭服輸啦！喲，還藏錢？",
+          "delivery": "不屑轉貪婪、拉長尾音"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s10",
+      "secs": 6,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu",
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium two-shot in profile-to-three-quarter angles: Lu Yu in dark grey hoodie on the left lunges forward reaching for the wallet; Zhang Wei in red jacket on the right holds the wallet high out of reach, other hand planted on Lu Yu's chest. Both faces clearly visible, tense. Peeling beige wall right behind Lu Yu. Harsh side light.",
+      "motion": "static camera; Lu Yu speaks desperately, then Zhang Wei speaks and pushes him back against the wall (impact implied, no injury)",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "放下！那是我最後的飯錢！",
+          "delivery": "急、怒、破音"
+        },
+        {
+          "speaker": "zhang_wei",
+          "text": "窮鬼還想吃飯？",
+          "delivery": "輕蔑、冷笑"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s11",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium close-up of Zhang Wei standing in the open doorway, red jacket, fanning five crumpled blue Taiwanese 100-dollar bills in front of his grinning face, the empty brown wallet dropping from his other hand. Hallway fluorescent light behind him, face large and clear facing camera.",
+      "motion": "static camera; Zhang Wei speaks while waving the bills, laughs loudly, turns and slams the door",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "才五百？三天內湊齊，不然你完了！",
+          "delivery": "狂笑、威脅、得意"
+        }
+      ],
+      "time": "day"
+    },
+    {
+      "id": "s12",
+      "secs": 8,
+      "location": "cramped_rental_room",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 close-up of Lu Yu, dark grey hoodie, sitting on the floor with his back against the peeling beige wall, head lowered in shadow, the empty wallet at his feet. The room is suddenly dim; a faint warm golden glow begins to rise from in front of him, catching his cheekbones. Dust particles float in the air.",
+      "motion": "slow push-in; golden light floods his face and reflects in his eyes as he lifts his head in shock, then his gaze turns cold and steady; Lu Yu speaks quietly",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "叮！巴菲特系統，已綁定。",
+          "delivery": "機械音、冰冷、毫無起伏"
+        },
+        {
+          "speaker": "lu_yu",
+          "text": "張偉……我們走著瞧。",
+          "delivery": "低、穩、帶殺氣，最後一字收住"
+        }
+      ],
+      "time": "day"
+    }
+  ]
+}

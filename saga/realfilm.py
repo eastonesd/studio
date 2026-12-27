@@ -32,6 +32,7 @@ LANG = os.environ.get("RF_LANG", "en")  # en＝英語版（DramaBox）；zh＝�
 CLAUDE_MODEL = os.environ.get("RF_CLAUDE_MODEL", "claude-opus-5-5")
 IMAGE_MODEL = os.environ.get("RF_IMAGE_MODEL", "gemini-nano-banana-2.1")
 TTS_MODEL = os.environ.get("RF_TTS_MODEL", "gemini-3.8-flash-tts")
+ENGINE = os.environ.get("RF_ENGINE") or "kling"  # kling＝可靈（付費）；ltx＝LTX-2.5 開源模型，跑 Modal 顯卡
 KLING_BASE = "https://api-singapore.klingai.com"
 KLING_RES = os.environ.get("RF_KLING_RES", "720p")
 GEMINI = "https://generativelanguage.googleapis.com/v1beta"
@@ -277,10 +278,11 @@ Rules:
 - "motion": what moves during the take (one simple action + camera behaviour, e.g. "slow push-in; he lifts his eyes and smirks"). If someone speaks, say "<name> speaks" so the mouth moves.
 - Any shot where a named character speaks on screen must frame that speaker's face large and clear (medium shot or closer, facing camera at least three-quarter), so lip sync works.
 - "lines": spoken lines in this shot, each ≤ 14 words, with "speaker" = character id or "narrator", and "delivery" = a short acting direction in English (e.g. "low, ice-cold, slow"). Total spoken time must fit inside the shot (≈2.6 words per second).
+- "time": day or night; consecutive shots of one scene must share the same time.
 - Use English names: give every character an "en_name" (keep the Chinese surname, e.g. "Chen Feng").
 - Return ONLY JSON:
 {{"title": "...", "logline": "...", "characters": {{"<id>": {{"en_name": "...", "voice_gender": "male|female", "voice_age": "20s|30s|50s", "voice_quality": "e.g. deep gravelly"}}}},
-  "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
+  "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "time": "day|night", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
 
 SCRIPT_SYS_ZH = """你是爆款直式短劇（紅果、ReelShort 類）的首席編劇兼導演，負責把劇本改成台灣觀眾看的寫實真人版。
 台詞用自然的台灣國語口語（繁體中文）：句子短、衝突強、開場 3 秒有鉤子、結尾留懸念。每一鏡都是 9:16 直式的真人實拍畫面。"""
@@ -303,10 +305,11 @@ SCRIPT_TASK_ZH = """把第 {ep} 集改編成約 {secs} 秒的直式寫實真人�
 - "motion"：用英文寫這一鏡的動作與運鏡（一個簡單動作＋鏡頭，例如 "slow push-in; he lifts his eyes and smirks"）。有人說話要寫 "<name> speaks"。
 - 有角色在畫面上說話的鏡頭，說話者的臉要大而清楚（中景以內、至少四分之三側臉朝鏡頭），對嘴才準。
 - "lines"：這一鏡的台詞，每句不超過 18 個字，"speaker" 填角色 id 或 "narrator"，"delivery" 用中文寫簡短表演指示（例如「低沉、冷、慢」）。總台詞時間要塞得進這一鏡（約每秒 4 個字）。字幕會照標點換行，所以一句裡每一小段（標點之間）不要超過 9 個字，要在詞與詞之間斷開。
+- "time"：day 或 night；同一場戲的鏡頭時間要一致。
 - 角色維持原本的中文名字；另給每個角色一個 "en_name"（姓名拼音，例如 "Chen Feng"），只給畫面提示用。
 - 只回傳 JSON：
 {{"title": "劇名：副標", "logline": "...", "characters": {{"<id>": {{"en_name": "...", "voice_gender": "male|female", "voice_age": "20s|30s|50s", "voice_quality": "例如 低沉沙啞"}}}},
-  "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
+  "shots": [{{"id": "s01", "secs": 5, "location": "<location id>", "time": "day|night", "characters": ["<id>"], "frame": "...", "motion": "...", "lines": [{{"speaker": "...", "text": "...", "delivery": "..."}}]}}]}}"""
 
 
 def stage_script(st: Store, slug: str, ep: int, secs: int, force: bool) -> dict:
@@ -408,7 +411,11 @@ def stage_frames(st: Store, slug: str, ep: int, script: dict, cast: dict, redo: 
         who = [c for c in s.get("characters", []) if c in cast]
         desc = "; ".join(f"{names.get(c, {}).get('en_name', chars[c]['name'])} = the person in reference image {i + 1} "
                          f"({chars[c]['appearance']})" for i, c in enumerate(who))
-        prompt = (f"{STYLE}\nVertical 9:16 frame from an episode. Setting: {locs.get(s.get('location'), s.get('location', ''))}.\n"
+        setting, tod = locs.get(s.get("location"), s.get("location", "")), s.get("time", "")
+        if tod:  # 場景設定常寫死日夜，以分鏡的時間為準
+            setting = re.sub(r"[^,]*\b(night|daylight|afternoon|sunlight)\b[^,]*(,|$)", "", setting).strip(" ,")
+            setting += (". It is DAYTIME: every window shows bright daylight, no night sky anywhere" if tod == "day" else ". It is NIGHT: every window is dark, no daylight anywhere")
+        prompt = (f"{STYLE}\nVertical 9:16 frame from an episode. Setting: {setting}.\n"
                   f"Shot: {s['frame']}\n" + (f"Characters (keep faces, hair and wardrobe IDENTICAL to the references): {desc}\n" if who else "")
                   + "Natural candid moment, not posed for the camera unless the shot says so.")
         out = st.dir / name
@@ -772,7 +779,7 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
 # ── 主流程 ─────────────────────────────────────────────────────
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut"])
+    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx"])
     ap.add_argument("--slug", required=True)
     ap.add_argument("--ep", type=int, required=True)
     ap.add_argument("--secs", type=int, default=60)
@@ -788,7 +795,7 @@ def main(argv=None):
     t0 = time.time()
     rep_name = f"ep{a.ep:02d}-report.json"
     report = read_json(st.get(rep_name)) if st.has(rep_name) else {}
-    stages = {"all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"], "post": ["voice", "lipsync", "assemble"]}.get(a.stage, [a.stage])
+    stages = {"all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"] if ENGINE != "ltx" else ["script", "cast", "frames", "voice", "ltx", "assemble"], "post": ["voice", "lipsync", "assemble"]}.get(a.stage, [a.stage])
     script = stage_script(st, a.slug, a.ep, a.secs, "script" in redo)
     try:
         if {"cast", "frames", "lipsync"} & set(stages):
@@ -799,6 +806,9 @@ def main(argv=None):
             report.setdefault("video", {}).update(stage_video(st, a.ep, script, redo))
         if "voice" in stages:
             report["voices"] = stage_voice(st, a.ep, script, redo)
+        if "ltx" in stages:
+            from . import ltx
+            report.setdefault("ltx", {}).update(ltx.stage(st, a.ep, script, redo, sys.modules[__name__]))
         if "lipsync" in stages:
             report.setdefault("lipsync", {}).update(stage_lipsync(st, a.ep, script, cast, redo))
         if "recut" in stages:  # 只重剪，另存新檔，不覆蓋原成片
