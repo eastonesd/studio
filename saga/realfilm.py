@@ -779,7 +779,7 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
 # ── 主流程 ─────────────────────────────────────────────────────
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx"])
+    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx", "reshoot"])
     ap.add_argument("--slug", required=True)
     ap.add_argument("--ep", type=int, required=True)
     ap.add_argument("--secs", type=int, default=60)
@@ -795,7 +795,7 @@ def main(argv=None):
     t0 = time.time()
     rep_name = f"ep{a.ep:02d}-report.json"
     report = read_json(st.get(rep_name)) if st.has(rep_name) else {}
-    stages = {"all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"] if ENGINE != "ltx" else ["script", "cast", "frames", "voice", "ltx", "assemble"], "post": ["voice", "lipsync", "assemble"]}.get(a.stage, [a.stage])
+    stages = {"reshoot": ["script", "ltx", "assemble"], "all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"] if ENGINE != "ltx" else ["script", "cast", "frames", "voice", "ltx", "assemble"], "post": ["voice", "lipsync", "assemble"]}.get(a.stage, [a.stage])
     script = stage_script(st, a.slug, a.ep, a.secs, "script" in redo)
     try:
         if {"cast", "frames", "lipsync"} & set(stages):

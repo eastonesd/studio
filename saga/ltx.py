@@ -12,18 +12,19 @@ FILES = ["diffusion_models/ltx-2.5-22b-dev-transformer-bf16.safetensors", "text_
 COMMIT = "c3a7efb18256cba2d76cc32f5b47811d7c9ad642"          # 驗過能裝能跑的版本
 RATE = 0.000694 + 0.00012    # A100 80GB 每秒＋CPU／記憶體概估（美元）
 W, H, FPS, PAR = 704, 1280, 24, 4
+NEG = 'has_subtitles, subtitles, captions, burned-in text, Chinese characters, watermark, speech bubble, morphing face, extra people, has_subtitles, has_blurbox, transition from black, transition to black, speech_ending_short, blurry, out of focus, overexposed, underexposed, low contrast, washed out colors, excessive noise, grainy texture, poor lighting, flickering, motion blur, distorted proportions, unnatural skin tones, deformed facial features, asymmetrical face, missing facial features, extra limbs, disfigured hands, wrong hand count, artifacts around text, inconsistent perspective, camera shake, incorrect depth of field, background too sharp, background clutter, distracting reflections, harsh shadows, inconsistent lighting direction, color banding, cartoonish rendering, 3D CGI look, unrealistic materials, uncanny valley effect, incorrect ethnicity, wrong gender, exaggerated expressions, wrong gaze direction, mismatched lip sync, silent or muted audio, distorted voice, robotic voice, echo, background noise, off-sync audio, incorrect dialogue, added dialogue, repetitive speech, jittery movement, awkward pauses, incorrect timing, unnatural transitions, inconsistent framing, tilted camera, flat lighting, inconsistent tone, cinematic oversaturation, stylized filters, or AI artifacts.'
 
 PROMPT_SYS = "You write prompts for LTX-2.5, an audio-driven image-to-video model, for a realistic live-action vertical drama. Return JSON only."
 PROMPT_TASK = """For every shot below write ONE prompt (80–150 words, English, one flowing paragraph, present tense). The model already sees the first frame and hears the recorded voice; the prompt must tell it what happens next.
 Lessons from our tests:
-- Open with who speaks and that they speak right away, lips clearly forming every word, and quote the exact line in its original language. State the pauses between phrases. After the last word the mouth closes.
+- Open with who speaks and that they speak right away, lips clearly forming every word. If the line is English, quote it. If it is Chinese, NEVER write Chinese characters or pinyin and never quote it (the model burns garbled subtitles into the picture): write that the person speaks Mandarin and give the meaning and tone in plain English without quotation marks. State the pauses between phrases. After the last word the mouth closes.
 - State the emotion from the very first moment. If the first frame shows a different expression, say it changes immediately.
 - If a hand or object covers the mouth, have it lowered at once so the whole mouth stays visible.
 - With two speakers say who talks first and that the other keeps the mouth closed and listens, then the turn changes.
 - If nobody on screen speaks (narration only): say everyone's mouth stays closed, nobody talks. Never mention or quote narration.
 - The model loves to push in and cut heads and props off: say "The camera is locked on a tripod, no zoom" and which prop or person must stay in frame. Only use a gentle move if the action needs it.
 - One simple action, physically plausible, continuing the first frame. Describe concrete bodies and faces, never abstract ideas. No text, no new people.
-- End with: Realistic live-action footage, natural skin.
+- End with: Realistic live-action footage, natural skin, clean image with no subtitles, no captions, no on-screen text.
 Shots (JSON, "at"/"dur" are seconds in the clip):
 %s
 Return {"<shot id>": "<prompt>", ...}"""
@@ -31,7 +32,8 @@ Return {"<shot id>": "<prompt>", ...}"""
 QC_TASK = """These are 10 frames in order (left to right, top row first) from one generated shot of a realistic drama.
 Intended: %s
 On-screen speech: %s
-Reject ONLY for a defect a viewer would notice: a face morphing into someone else, broken hands or bodies, the speaker's head cut off or mouth hidden for most of the line, clearly wrong emotion, a key action missing, extra people, garbled overlay text, or the speaker's mouth never opening.
+Reject ONLY for a defect a viewer would notice: a face morphing into someone else, broken hands or bodies, the speaker's head cut off or mouth hidden for most of the line, clearly wrong emotion, a face or body turned away for most of the line, extra people, ANY burned-in subtitle or overlay text, or the speaker's mouth never opening.
+The camera moving although it was meant to be static, small missing gestures and a slightly different ending are NOT reasons to reject: an editor will crop and trim.
 Return JSON {"ok": true|false, "why": "<short, in Traditional Chinese>", "fix": "<one English sentence to add to the prompt>"}"""
 
 
@@ -45,7 +47,7 @@ def generate(jobs: list[dict], cap: float, log=print):
                          f"cd /opt/ltx && git fetch -q --depth 1 origin {COMMIT} && git checkout -q {COMMIT} && uv venv --python 3.12 .venv && VIRTUAL_ENV=/opt/ltx/.venv UV_LINK_MODE=copy uv pip install --no-sources "
                          "torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 -e packages/ltx-core -e packages/ltx-pipelines",
                          "/opt/ltx/.venv/bin/python -m ltx_pipelines.a2vid_two_stage --help > /dev/null"))
-    app = modal.App("saga-ltx", image=img); repo, w, h, fps = REPO, W, H, FPS
+    app = modal.App("saga-ltx", image=img); repo, w, h, fps, neg = REPO, W, H, FPS, NEG
 
     @app.function(volumes={"/w": vol}, secrets=[sec], timeout=3600, cpu=4, serialized=True)
     def fetch(files):
@@ -60,7 +62,7 @@ def generate(jobs: list[dict], cap: float, log=print):
         p = subprocess.run(["/opt/ltx/.venv/bin/python", "-m", "ltx_pipelines.a2vid_two_stage", "--transformer-path", m + files[0], "--text-encoder-path", m + files[1],
             "--video-vae-path", m + files[2], "--audio-vae-path", m + files[3], "--spatial-upsampler-path", m + files[4], "--distilled-lora", m + files[5], "1.0",
             "--image", str(d / "f.png"), "0", "1.0", "--audio-path", str(d / "a.wav"), "--num-frames", str(job["frames"]), "--frame-rate", str(fps),
-            "--width", str(w), "--height", str(h), "--seed", str(job["seed"]), "--a2v-guidance-scale", "5.0", "--prompt", job["prompt"], "--output-path", str(d / "o.mp4")],
+            "--width", str(w), "--height", str(h), "--seed", str(job["seed"]), "--a2v-guidance-scale", "5.0", "--negative-prompt", neg, "--prompt", job["prompt"], "--output-path", str(d / "o.mp4")],
             cwd="/opt/ltx", capture_output=True, text=True)
         o = d / "o.mp4"
         return {"id": job["id"], "secs": time.time() - t0, "mp4": o.read_bytes() if o.exists() else b"", "log": (p.stdout + p.stderr)[-1500:]}
@@ -95,6 +97,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
         p = h.shot_plan(st, ep, s); need = max(float(s["secs"]), p["length"] + .35); n = int(-(-(need * FPS) // 8)) * 8 + 1
         p["length"] = n / FPS; plans[s["id"]] = p; p["frames"] = min(n, 241); todo.append(s)
     if not todo: return {}
+    st.drop(f"ep{ep:02d}-edl.json")   # 素材換了，剪輯表要重排
     info = [{"id": s["id"], "first_frame": s["frame"], "action": s["motion"], "emotion_and_lines": [
         {"speaker": nm(x["ln"]["speaker"]) if x["ln"]["speaker"] in s.get("characters", []) else "NARRATION (off screen)", "text": x["ln"]["text"], "acting": x["ln"].get("delivery", ""),
          "at": round(x["at"], 2), "dur": round(x["dur"], 2)} for x in plans[s["id"]]["lines"]]} for s in todo]
@@ -134,7 +137,9 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
         if s["id"] not in best: continue
         for suf in ("", "-ls") if talk(s) else ("",):
             o = st.dir / f"ep{ep:02d}-{s['id']}{suf}.mp4"; o.write_bytes(best[s["id"]].read_bytes()); st.put(o)
-    pj = st.dir / f"ep{ep:02d}-ltx-prompts.json"; pj.write_text(json.dumps(prompts, ensure_ascii=False, indent=1)); st.put(pj)
+    pj = st.dir / f"ep{ep:02d}-ltx-prompts.json"
+    if st.has(pj.name): prompts = {**json.loads(st.get(pj.name).read_text()), **prompts}
+    pj.write_text(json.dumps(prompts, ensure_ascii=False, indent=1)); st.put(pj)
     miss = [s["id"] for s in todo if s["id"] not in best]
     h.log(f"▶ LTX 完成 {len(best)}／{len(todo)} 鏡，顯卡約 {spent:.2f} 美元")
     if miss: raise RuntimeError(f"LTX 還缺 {'、'.join(miss)}（已花約 {spent:.2f} 美元），重跑會接著做")
