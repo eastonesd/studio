@@ -1,5 +1,5 @@
 name: 一句話短片
-# 規格 lines/<id>.json，指令 ops/lineclip.json：先 frames（畫首幀），看過再 motion（開顯卡）
+# 規格 lines/<id>.json，指令 ops/lineclip.json：先 frames（畫首幀），看過再 motion（開顯卡），最後 cut（剪輯上字配樂）
 on:
   push:
     branches: [main]
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - run: sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.txt modal
+      - run: sudo apt-get install -y -q ffmpeg && pip install -q -r requirements.txt modal opencv-python-headless scipy pillow numpy
       - name: 製作
         run: |
           python -m saga.lineclip $(python3 -c "import json;j=json.load(open('ops/lineclip.json'));print(j['stage'],'--id',j['id'],'--usd',j.get('usd',2),'--redo='+j.get('redo',''))") 2>&1 | tee line.log

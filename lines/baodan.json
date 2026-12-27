@@ -1,12 +1,83 @@
 {
-  "line": "爸媽的保單，\n你知道放在哪嗎？",
-  "mark": "東石",
-  "look": "Contemporary Taiwan, an ordinary older family apartment at night: terrazzo floor, dark wooden furniture, iron window grilles, a single warm lamp, deep shadows, muted green and amber tones, quiet and tender, large areas of near-black. Slow cinema, observational, 35mm film.",
-  "shots": [
-    {"id": "a", "secs": 3, "frame": "Low close view of an old dark wooden drawer half open under a single warm lamp. The hand of an adult in their thirties rests on the drawer edge. Inside: worn brown envelopes, a rubber-banded bundle of folded papers, old keys. All paper is turned face down or blank, nothing readable.", "motion": "The hand slowly pulls the drawer a little further open and the fingers begin to lift the first envelope. Dust drifts in the lamp light. The camera creeps forward almost imperceptibly."},
-    {"id": "b", "secs": 3, "frame": "Close view of an elderly Taiwanese woman's wrinkled hands at a wooden table, placing a folded blank cream-coloured paper into an old round plain metal biscuit tin with no printing on it. Warm lamp from the left, the rest falls into darkness.", "motion": "Her hands gently lay the folded paper into the tin and smooth it flat with one palm. Natural slow movement, slight tremble of age. The camera is locked."},
-    {"id": "c", "secs": 3, "frame": "Seen from behind and far away through a dark doorway: an elderly Taiwanese man with grey hair sits alone in an old armchair by a window with iron grilles, faint bluish street light on his shoulder, a lamp far in the corner. Most of the frame is black doorway.", "motion": "The old man breathes slowly and turns his head slightly toward the window. The sheer curtain moves a little in the night air. The camera is locked."},
-    {"id": "d", "secs": 3, "frame": "Extreme close view of a pair of old reading glasses lying on a small stack of folded blank papers on a dark wooden bedside cabinet, warm lamp behind, very shallow depth of field, blurred framed photo with no recognisable faces in the background.", "motion": "The lamp light flickers once very softly; the curtain's shadow slides slowly across the glasses. The camera drifts slowly to the right."},
-    {"id": "e", "secs": 4, "frame": "An adult in their thirties, plain dark sweater, stands with their back to the camera in a dark hallway, looking into their parents' dim, empty bedroom with a neatly made bed. One lamp glows in the room. Wide vertical composition, the person is a silhouette, face not visible.", "motion": "The person stands still, then slowly lowers their shoulders with a quiet breath and leans one hand on the door frame. The camera very slowly pulls back."}
-  ]
+ "mark": "東石　看不懂的保單，我們幫你看",
+ "look": "Contemporary Taiwan, an ordinary older family apartment at night: terrazzo floor, dark wooden furniture, iron window grilles, a single warm lamp, deep shadows, muted green and amber tones, quiet and tender, large areas of near-black. Slow cinema, observational, 35mm film.",
+ "shots": [
+  {
+   "id": "a",
+   "secs": 3,
+   "frame": "Low close view of an old dark wooden drawer half open under a single warm lamp. The hand of an adult in their thirties rests on the drawer edge. Inside: worn brown envelopes, a rubber-banded bundle of folded papers, old keys. All paper is turned face down or blank, nothing readable.",
+   "motion": "The hand slowly pulls the drawer a little further open and the fingers begin to lift the first envelope. Dust drifts in the lamp light. The camera creeps forward almost imperceptibly."
+  },
+  {
+   "id": "b",
+   "secs": 3,
+   "frame": "Close view of an elderly Taiwanese woman's wrinkled hands at a wooden table, placing a folded blank cream-coloured paper into an old round plain metal biscuit tin with no printing on it. Warm lamp from the left, the rest falls into darkness.",
+   "motion": "Her hands gently lay the folded paper into the tin and smooth it flat with one palm. Natural slow movement, slight tremble of age. The camera is locked."
+  },
+  {
+   "id": "c",
+   "secs": 3,
+   "frame": "Seen from behind and far away through a dark doorway: an elderly Taiwanese man with grey hair sits alone in an old armchair by a window with iron grilles, faint bluish street light on his shoulder, a lamp far in the corner. Most of the frame is black doorway.",
+   "motion": "The old man breathes slowly and turns his head slightly toward the window. The sheer curtain moves a little in the night air. The camera is locked."
+  },
+  {
+   "id": "d",
+   "secs": 3,
+   "frame": "Extreme close view of a pair of old reading glasses lying on a small stack of folded blank papers on a dark wooden bedside cabinet, warm lamp behind, very shallow depth of field, blurred framed photo with no recognisable faces in the background.",
+   "motion": "The lamp light flickers once very softly; the curtain's shadow slides slowly across the glasses. The camera drifts slowly to the right."
+  },
+  {
+   "id": "e",
+   "secs": 4,
+   "frame": "An adult in their thirties, plain dark sweater, stands with their back to the camera in a dark hallway, looking into their parents' dim, empty bedroom with a neatly made bed. One lamp glows in the room. Wide vertical composition, the person is a silhouette, face not visible.",
+   "motion": "The person stands still, then slowly lowers their shoulders with a quiet breath and leans one hand on the door frame. The camera very slowly pulls back."
+  }
+ ],
+ "turn": 3,
+ "cut": [
+  {
+   "shot": "e",
+   "from": 2,
+   "to": 68,
+   "text": [
+    "爸爸突然住院了"
+   ]
+  },
+  {
+   "shot": "a",
+   "from": 0,
+   "to": 58,
+   "text": [
+    "要辦理賠",
+    "保單卻找不到"
+   ]
+  },
+  {
+   "shot": "d",
+   "from": 0,
+   "to": 46,
+   "text": [
+    "翻了半天",
+    "只找到老花眼鏡"
+   ]
+  },
+  {
+   "shot": "b",
+   "from": 6,
+   "to": 70,
+   "text": [
+    "原來媽媽收在餅乾盒裡"
+   ]
+  },
+  {
+   "shot": "c",
+   "slow": 1.45,
+   "from": 0,
+   "to": 98,
+   "text": [
+    "今晚就問爸媽一句",
+    "「保單放在哪？」"
+   ]
+  }
+ ]
 }
