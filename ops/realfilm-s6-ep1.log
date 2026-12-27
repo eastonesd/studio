@@ -1,41 +1,5 @@
-▶ LTX 生成 1 鏡（最多 4 張顯卡同時）
-   模型檔就緒（4 秒）
-   ✓ s08：顯卡 176 秒，約 0.15 美元
-   驗收 s08：不通過｜第三格臉部明顯變形，五官拉長，像換了一個人；說台詞時睜大眼、仰頭張嘴，神情像驚訝或激動，不是安靜冰冷的質問。
-   模型檔就緒（3 秒）
-   ✓ s08：顯卡 151 秒，約 0.13 美元
-   驗收 s08：不通過｜前四格出現燒錄的亂碼中文字幕；第九格有明顯疊影溶接，臉部與外套變形成不同樣貌，第一格人物也模糊晃動。
-▶ LTX 完成 1／1 鏡，顯卡約 0.29 美元
-▶ 自動剪輯師看素材、排剪輯表…
-   剪輯表第 1 版：40 段、52.0 秒、待修 0 處
-   畫面完成；各聲軌音量 {'vo': -24.0, 'mus': -13.7, 'fx': -15.4, 'amb': -40.9}
-   HyperFrames 檢查：    "errorCount": 0,
-    "warningCount": 0,
-    "infoCount": 0,
-    "findings": []
-  },
-  "hdr": {
-    "autoPromotion": null,
-    "inspection": "available"
-  },
-  "snapshots": {
-    "enabled": false,
-    "files": [],
-    "times": [],
-    "findingFiles": []
-  },
-  "saved": {
-    "id": "4d062bd6-df01-4796-8d79-97d3ee30c5b8",
-    "revision": null,
-    "report": "/home/runner/work/studio/studio/build/rf/s6/cut01/hf/.hyperframes/artifacts/checks/4d062bd6-df01-4796-8d79-97d3ee30c5b8.json",
-    "attribution": "unversioned"
-  },
-  "_meta": {
-    "version": "0.10.39",
-    "updateAvailable": false
-  }
-}
-
-   145.7 MB · 52.1s video · rendered in 2m 5.4s
-▶ 成片（自動剪輯師）s6-zh-ep01.mp4：52.1 秒，剪輯 9.2 分
-▶ 本集累計可靈扣點：0；耗時 15.5 分
+▶ 首幀 s10（第 1 次）
+   驗收：通過｜驗收略過（JSONDecodeError）
+▶ 首幀 s11（第 1 次）
+   驗收：通過｜Zhang Wei matches the reference in face, blonde hair, red jacket and chains, holding a fan of red NT$100 notes below his chin and an open empty brown wallet in the doorway as briefed.
+▶ 本集累計可靈扣點：0；耗時 1.2 分
