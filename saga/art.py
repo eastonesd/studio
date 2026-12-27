@@ -100,7 +100,7 @@ def _crop(src, crop, out):
 def frames(st, slug, ep, script, cast, redo, h):
     todo = [s for s in script["shots"] if s["id"] in redo or not st.has(f"ep{ep:02d}-{s['id']}.png")]
     if not todo: return {}
-    fresh = not st.has(f"ep{ep:02d}-art.json"); lib = prepare(st, slug, script, h, redo) if fresh or "art" in redo else library(st, slug); A = assign(st, ep, script, lib, h, "art" in redo); rep = {}; nm = lambda c: script.get("characters", {}).get(c, {}).get("en_name", c)
+    fresh = not st.has(f"ep{ep:02d}-art.json"); lib = prepare(st, slug, script, h, redo) if fresh or "art" in redo else library(st, slug); A = assign(st, ep, script, lib, h, "art" in redo); A = A if all(s["id"] in A for s in todo) else assign(st, ep, script, lib, h, True); rep = {}; nm = lambda c: script.get("characters", {}).get(c, {}).get("en_name", c)
     for s in todo:
         i = s["id"]; name = f"ep{ep:02d}-{i}.png"; st.drop(name); a = A.get(i, {}); base, who = h.frame_prompt(slug, script, s, cast); refs = [cast[c] for c in who]; say = []
         if a.get("set") in lib:

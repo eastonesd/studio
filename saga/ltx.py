@@ -111,7 +111,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
     pin = h.ROOT / "series" / st.tag.split("-")[1] / h.LANG / f"ep{ep:02d}-ltx.json"   # 人工指定的提示詞優先
     if pin.exists(): prompts.update({k: v for k, v in json.loads(pin.read_text()).items() if k in prompts})
     h.log(f"▶ LTX 生成 {len(todo)} 鏡（最多 {PAR} 張顯卡同時）")
-    cap, spent, rep, seed = min(float(os.environ.get("RF_LTX_USD") or "4"), ledger.left() - 1.0), 0.0, {}, {}
+    cap, spent, rep, seed = min(float(os.environ.get("RF_LTX_USD") or "4"), ledger.left() - 2.0), 0.0, {}, {}
     talk = lambda s: [x for x in plans[s["id"]]["lines"] if x["ln"]["speaker"] in s.get("characters", [])]
 
     def job(s):

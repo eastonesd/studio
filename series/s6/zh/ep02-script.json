@@ -1,0 +1,294 @@
+{
+  "title": "重生之股神小巴：反向操作，狂買被套垃圾股",
+  "logline": "散戶炒股餓死重生，綁定巴菲特系統，戒貪戒恐打臉全網登頂金融帝國！",
+  "characters": {
+    "lu_yu": {
+      "en_name": "Lu Yu",
+      "voice_gender": "male",
+      "voice_age": "20s",
+      "voice_quality": "清亮偏低、冷靜克制"
+    },
+    "zhang_wei": {
+      "en_name": "Zhang Wei",
+      "voice_gender": "male",
+      "voice_age": "20s",
+      "voice_quality": "尖銳浮誇、油腔滑調"
+    },
+    "chen_tianhao": {
+      "en_name": "Chen Tianhao",
+      "voice_gender": "male",
+      "voice_age": "20s",
+      "voice_quality": "渾厚霸氣、傲慢"
+    },
+    "su_qing": {
+      "en_name": "Su Qing",
+      "voice_gender": "female",
+      "voice_age": "20s",
+      "voice_quality": "溫柔清晰、理性"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium shot, one single continuous photograph. Zhang Wei (23, messy dyed-yellow fringe, flashy bright red streetwear jacket, fake silver chain) stands alone in the cramped rental room with peeling beige wallpaper, contemptuous sneer, looking at someone just beside the camera, his whole face large and clear. His right hand holds one white paper takeaway coffee cup at waist height, tipped over sideways, and a thin stream of brown coffee pours straight down and leaves the bottom edge of the frame. No feet, no floor visible.",
+      "motion": "static camera; Zhang Wei speaks with a sneer while the coffee keeps pouring from the tipped cup and runs dry; he keeps holding the empty cup",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "三千塊夠幹嘛？只配買老子喝剩的酒！",
+          "delivery": "囂張、輕蔑、拉長尾音"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "secs": 3,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [],
+      "frame": "Vertical 9:16 floor-level close-up insert. The camera lies on the worn, dirty floor of the cramped rental room. Only the lower legs of one standing man are visible: dark blue denim jeans and a pair of worn white canvas sneakers. A splash of steaming brown coffee hits the floor right beside the toes, droplets in the air, a small brown puddle. No faces, no other people.",
+      "motion": "static camera; coffee splashes onto the floor beside the sneakers, the puddle spreads a little, the feet do not move",
+      "lines": []
+    },
+    {
+      "id": "s02",
+      "secs": 6,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium close-up of Zhang Wei, red jacket, the empty white paper coffee cup now set down on the old wooden desk beside him. His left hand raises a smartphone to chest height, screen facing camera showing only a bright red line shooting upward and red bars, no readable text. His grinning face is large and clear above the phone. Daylight mixed with blue monitor glow.",
+      "motion": "static camera; Zhang Wei speaks, pushing the phone slightly toward camera with a triumphant smirk",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "跟著豪哥買天龍化工，",
+          "delivery": "得意、炫耀"
+        },
+        {
+          "speaker": "zhang_wei",
+          "text": "讓你見識，什麼叫暴富！",
+          "delivery": "笑著挑釁"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 close-up of Lu Yu (23, short neat black hair, slightly worn dark grey zip-up hoodie over white t-shirt) standing by the desk, head slightly lowered, eyes looking down at the coffee puddle near his feet. Expression calm and icy. Soft daylight from the window on one side of his face, cool blue monitor light on the other.",
+      "motion": "static camera; he slowly lifts his eyes to face camera, three-quarter view; Lu Yu speaks low and steady",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "泡沫吹得越大，摔得越慘。",
+          "delivery": "低沉、冷、慢"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 close-up of Zhang Wei, red jacket, face twisted in anger, brows furrowed. His left hand holds the smartphone down at his side; his right index finger points forward toward camera. Face large and clear, slightly low angle. Daylight and blue screen glow.",
+      "motion": "slow push-in; Zhang Wei speaks, jabbing his finger forward once",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "窮鬼裝什麼懂？",
+          "delivery": "暴躁、拔高音量"
+        },
+        {
+          "speaker": "zhang_wei",
+          "text": "你這輩子，就是窮命！",
+          "delivery": "咬牙、鄙視"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "secs": 6,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 tight close-up of Lu Yu, dark grey hoodie, face calm and still. The room around him dims slightly; a soft warm golden glow rises in front of him, catching his cheekbones and reflecting as tiny gold points in his eyes. Dust particles float in the air. No floating interface.",
+      "motion": "very slow push-in; golden light gently brightens on his face while his gaze sharpens",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "叮！新手任務，克制恐慌。",
+          "delivery": "機械音、冷靜無起伏"
+        },
+        {
+          "speaker": "narrator",
+          "text": "抄底海天冷門股，跌幅九成。",
+          "delivery": "機械音、平穩"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "secs": 4,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 insert close-up of Lu Yu's hand holding an old smartphone with a cracked screen. The screen shows only a long green line plunging steeply down to the bottom and stacked green bars, no readable text. Behind, out of focus, the three desk monitors also glow with green falling charts.",
+      "motion": "slow push-in on the phone screen; his thumb rests still at the edge",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "全網散戶，都在割肉逃命。",
+          "delivery": "低沉、壓迫感"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "zhang_wei",
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 over-the-shoulder medium close-up: Lu Yu's grey-hooded shoulder blurred in the foreground lower corner, Zhang Wei leaning in behind it, his face large and clear, eyes wide as he peers at Lu Yu's cracked phone. Zhang Wei's own phone still in his left hand at his side. Daylight, blue monitor glow.",
+      "motion": "static camera; Zhang Wei's shocked face breaks into mocking laughter; Zhang Wei speaks",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "你瘋了？看這隻垃圾股？",
+          "delivery": "誇張、難以置信"
+        },
+        {
+          "speaker": "zhang_wei",
+          "text": "它馬上就要退市了！",
+          "delivery": "爆笑、嘲諷"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 close-up of Lu Yu, three-quarter view toward camera, holding the cracked phone at chest height, screen tilted away. His jaw is set, eyes cold and resolute. A faint lingering warm golden tint on one cheek, blue monitor light on the other.",
+      "motion": "static camera; Lu Yu speaks without blinking, voice firm",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "別人恐懼的時候，",
+          "delivery": "平靜、篤定"
+        },
+        {
+          "speaker": "lu_yu",
+          "text": "就是我貪婪的時候。",
+          "delivery": "壓低、一字一頓"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 close-up of Zhang Wei, red jacket, phone in his left hand, arms half-crossed, leaning toward camera with an ugly provoking smirk. Face large and clear. Daylight from the dirty window behind him.",
+      "motion": "slow push-in; Zhang Wei leans closer and speaks",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "有種把你僅剩的三千，全砸進去啊！",
+          "delivery": "挑釁、看好戲"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 medium close-up of Lu Yu, dark grey hoodie, face large and clear in the upper frame, holding the cracked phone in both hands at chest height, right thumb hovering over the glowing screen. Eyes calm and decisive. Blue monitor glow and daylight.",
+      "motion": "static camera; his thumb presses firmly on the screen once, then he looks up into camera; Lu Yu speaks",
+      "lines": [
+        {
+          "speaker": "lu_yu",
+          "text": "三千塊，全倉買入。",
+          "delivery": "冷靜、乾脆"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "secs": 5,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "zhang_wei"
+      ],
+      "frame": "Vertical 9:16 medium close-up of Zhang Wei, red jacket, phone in his left hand, bent forward laughing hysterically, face large and clear, tears of laughter at his eyes. The half-open apartment door visible behind him.",
+      "motion": "static camera; Zhang Wei speaks through laughter, then turns toward the door",
+      "lines": [
+        {
+          "speaker": "zhang_wei",
+          "text": "真全買了？笑死！",
+          "delivery": "狂笑、不可置信"
+        },
+        {
+          "speaker": "zhang_wei",
+          "text": "下週等著睡大街吧！",
+          "delivery": "幸災樂禍"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "secs": 7,
+      "location": "cramped_rental_room",
+      "time": "day",
+      "characters": [
+        "lu_yu"
+      ],
+      "frame": "Vertical 9:16 tight close-up of Lu Yu alone, holding the cracked phone at chest height. The phone and the three monitors behind him suddenly flash deep green, an eerie emerald light washing over his face. His expression is still calm.",
+      "motion": "slow push-in; the green glow flickers stronger as his eyes narrow sharply; frame holds on his face",
+      "lines": [
+        {
+          "speaker": "narrator",
+          "text": "突發利空，大盤崩跌！",
+          "delivery": "急促、驚慌"
+        },
+        {
+          "speaker": "narrator",
+          "text": "帳戶浮虧，百分之八！",
+          "delivery": "重音、緊張收尾"
+        }
+      ]
+    }
+  ]
+}

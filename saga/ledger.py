@@ -3,7 +3,7 @@
 import json, os, threading
 
 CLAUDE = {"opus": (4, 20), "sonnet": (2, 10), "haiku": (.5, 2.5)}       # 每百萬 token：輸入、輸出
-GEMINI = {"image": (1, 30), "tts": (1, 20)}                             # 輸入與配音單價取保守值
+GEMINI = {"image": (1.5, 7.5, 30), "tts": (1, 20, 20)}                  # 輸入、思考、圖片／聲音輸出；配音取保守值
 _L, _S = threading.Lock(), {"st": None, "items": {}, "ep": "?", "local": 0.0}
 
 
@@ -16,6 +16,8 @@ def _name(): return f"ledger-{os.environ['RF_BATCH']}.json"
 def open_(st, ep):
     _S.update(ep=f"ep{ep:02d}", st=st, items={})
     if os.environ.get("RF_BATCH") and st.has(_name()): _S["items"] = json.loads(st.get(_name()).read_text())
+    for v in _S["items"].values():
+        if "首幀圖" in v: v["圖片"] = round(v.pop("首幀圖") * .67, 5)   # 舊帳把思考用量算貴了，折算回來
 
 
 def total(): return sum(sum(v.values()) for v in _S["items"].values())
@@ -40,8 +42,8 @@ def claude(model, u):
 
 
 def gemini(model, u):
-    k = "tts" if "tts" in model else "image"; a, b = GEMINI[k]
-    add("首幀圖" if k == "image" else "配音", (u.get("promptTokenCount", 0) * a + (u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)) * b) / 1e6)
+    k = "tts" if "tts" in model else "image"; a, t, b = GEMINI[k]
+    add("圖片" if k == "image" else "配音", (u.get("promptTokenCount", 0) * a + u.get("thoughtsTokenCount", 0) * t + u.get("candidatesTokenCount", 0) * b) / 1e6)
 
 
 def save():
