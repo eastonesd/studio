@@ -1,0 +1,24 @@
+▶ 模型 gemini-nano-banana-3：場景與道具
+   room-day ✓
+   room-night ✓
+   room-door ✓
+   prop-wallet ✓
+   prop-phone ✓
+   prop-notes ✓
+▶ 只換模型
+   s02 第 1 次：通過｜Lu Yu matches the reference in face, hair, grey zip hoodie and white tee, and the frame delivers the hand-on-chest grip, sweat, red side glow and blue window light with no visible deformities or text.
+   s03 第 1 次：通過｜Lu Yu matches the reference in face, hair, grey hoodie and jeans, and lies motionless amid noodle cups and stock printouts beside a red-glowing phone in a realistic, artifact-free overhead shot, with 
+   s05 第 1 次：通過｜Lu Yu's face, hair, and grey hoodie, white tee, and jeans match the reference; he sits on the bed edge holding an older phone near his face with a shocked three-quarter expression, and the cluttered s
+   s09 第 1 次：不通過｜Identity, wardrobe, desk, wallet and window light match, but the key shrug is missing: he stands relaxed with one hand on the desk, and the framing is a medium shot rather than a medium close-up.
+   s10 第 1 次：不通過｜The push is reversed: Lu Yu's grey-sleeved hand is planted on Zhang Wei's chest instead of Zhang Wei's palm holding off Lu Yu, and Zhang Wei is neither leaning back nor looking down at him.
+   s11 第 1 次：通過｜Zhang Wei's identity and wardrobe match the reference, he holds about five red NT$100 notes at chest height with his grinning face clear above them, the open empty brown wallet is present, the doorway
+▶ 換模型＋參考圖
+   s02 第 1 次：通過｜Lu Yu's face, hair, and grey zip hoodie over white tee match the reference, and he grips his hoodie chest under red monitor glow with blue window light, though the framing is looser than a tight close
+   s03 第 1 次：通過｜Lu Yu's face and wardrobe match the reference, and the frame is photoreal with no visible defects; he lies still on a littered floor among noodle cups and printouts, with a red-glowing phone by his op
+   s05 第 1 次：通過｜Lu Yu's face, hair and hoodie/tee outfit match the reference, he sits on the bed holding up an old phone in a cluttered room with monitors off, and the image is photoreal with clean hands; the shot is
+   s09 第 1 次：不通過｜Identity, wardrobe, desk, wallet and window match, but the key action is missing: he stands relaxed with a mild smirk instead of shrugging with a dismissive sneer, and the shot is a wide medium-long f
+   s09 第 2 次：通過｜Zhang Wei's blond hair, red jacket, silver chains and track pants match the reference, the shrug and sneer, desk, wallet and window daylight are all present, and his hands are natural with no visible 
+   s10 第 1 次：不通過｜The hold-off is reversed: Lu Yu's hand is planted on Zhang Wei's chest while Zhang Wei grips Lu Yu's arm, instead of Zhang Wei's palm on Lu Yu's chest, so the brief's key action is wrong.
+   s10 第 2 次：不通過｜Key blocking is wrong: Zhang Wei grips Lu Yu's forearm instead of palming his chest, while Lu Yu's hand is the one on Zhang Wei's chest, and Zhang Wei looks toward camera rather than down at Lu Yu.
+   s11 第 1 次：通過｜Zhang Wei's hair, red jacket, chains and outfit match the reference, and he grins in the doorway holding a fan of red NT$100 notes at chest height and a brown wallet, with natural hands and no overlay
+▶ 完成：20 張，約 0.77 美元
