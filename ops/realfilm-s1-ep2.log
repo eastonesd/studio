@@ -1,31 +1,32 @@
 ▶ 自動剪輯師看素材、排剪輯表…
-   剪輯表第 1 版：42 段、56.4 秒、待修 0 處
-▶ 本集累計可靈扣點：6.95；耗時 4.9 分
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/studio/studio/saga/realfilm.py", line 818, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/studio/studio/saga/realfilm.py", line 805, in main
-    report["recut"] = recut(st, a.slug, a.ep, script, f"{a.slug}-{LANG}-ep{a.ep:02d}-cut.mp4").name
-                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/studio/studio/saga/realfilm.py", line 743, in recut
-    out = auto.make(st, slug, ep, script, LANG, st.dir / name, sys.modules[__name__])
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/studio/studio/saga/cut/auto.py", line 174, in make
-    render.render(segs, M["src"], str(cut)); h.log("   畫面完成；各聲軌音量", sound.mixdown(e, M["wav"], mix))
-                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/studio/studio/saga/cut/sound.py", line 195, in mixdown
-    y=music(k,b-a+(0 if hard else .35));add('mus',fade(y,.02 if k in('standoff','tail') else .1,.04 if hard and k!='tail' else .35),a)
-      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/studio/studio/saga/cut/sound.py", line 103, in music
-    for q,m in((.75,57),(.55,60),(.3,59)):M(S(m,d*q,1.2,.2,900),d*(1-q),.55)
-                                            ^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/studio/studio/saga/cut/sound.py", line 100, in <lambda>
-    S=lambda m,dd,*a:string(m,max(.3,dd),*a)
-                     ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/studio/studio/saga/cut/sound.py", line 48, in string
-    A=int(a*SR);Rr=int(min(r,d*.6)*SR);y[:A]*=np.linspace(0,1,A)[:,None];y[-Rr:]*=np.linspace(1,0,Rr)[:,None];return y*.1
-                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-ValueError: operands could not be broadcast together with shapes (53999,2) (57600,1) (53999,2) 
+   剪輯表第 1 版：42 段、53.4 秒、待修 0 處
+   畫面完成；各聲軌音量 {'vo': -22.5, 'mus': -14.4, 'fx': -15.1, 'amb': -37.1}
+   HyperFrames 檢查：    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "c6d56ce7-5170-4e37-bd4f-639cff8c5676",
+    "revision": null,
+    "report": "/home/runner/work/studio/studio/build/rf/s1/cut02/hf/.hyperframes/artifacts/checks/c6d56ce7-5170-4e37-bd4f-639cff8c5676.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.39",
+    "updateAvailable": false
+  }
+}
+
+   140.7 MB · 53.4s video · rendered in 2m 27.2s
+▶ 本集累計可靈扣點：6.95；耗時 9.8 分
