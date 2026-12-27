@@ -285,11 +285,11 @@ def hf(args: list[str], cwd: Path, timeout: int = 3600) -> subprocess.CompletedP
                           capture_output=True, text=True, timeout=timeout)
 
 
-def render(project: Path, out: Path, quality: str = "delivery") -> Path:
+def render(project: Path, out: Path, quality: str = "delivery", fps: int = FPS) -> Path:
     chk = hf(["check", "--json"], project, 900)
     print("   HyperFrames 檢查：", (chk.stdout or chk.stderr)[-600:], flush=True)
     raw = out.with_suffix(".raw.mp4")
-    r = hf(["render", "--quality", quality, "--fps", str(FPS), "-o", str(raw)], project)
+    r = hf(["render", "--quality", quality, "--fps", str(fps), "-o", str(raw)], project)
     if r.returncode != 0 or not raw.exists():
         raise RuntimeError(f"HyperFrames 出片失敗：{(r.stderr or r.stdout)[-1200:]}")
     for ln in r.stdout.splitlines():
@@ -297,7 +297,7 @@ def render(project: Path, out: Path, quality: str = "delivery") -> Path:
             print("   " + ln.strip(), flush=True)
     # 響度統一到 -16 LUFS（社群平台標準），畫質 CRF 18 壓到合理檔案大小
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-c:v", "libx264", "-preset", "medium",
-                    "-crf", "18", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000",
+                    "-crf", "20", "-maxrate", "8M", "-bufsize", "16M", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
     raw.unlink(missing_ok=True)
     return out

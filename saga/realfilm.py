@@ -737,9 +737,25 @@ def stage_assemble(st: Store, slug: str, ep: int, script: dict) -> Path:
     return out
 
 
+def recut(st: Store, slug: str, ep: int, script: dict, name: str) -> Path:
+    """自動剪輯師（saga/cut）：多鏡位、跨鏡台詞、配樂音效、調色"""
+    from .cut import auto
+    out = auto.make(st, slug, ep, script, LANG, st.dir / name, sys.modules[__name__])
+    st.put(out)
+    return out
+
+
 def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
     """剪輯：預設 HyperFrames（逐字字幕、片頭片尾）；失敗或設定 RF_EDITOR=ffmpeg 時退回 FFmpeg 合成"""
-    if os.environ.get("RF_EDITOR", "hyperframes") != "ffmpeg":
+    if os.environ.get("RF_EDITOR", "auto") == "auto":
+        try:
+            t0 = time.time()
+            out = recut(st, slug, ep, script, f"{slug}-{LANG}-ep{ep:02d}.mp4")
+            log(f"▶ 成片（自動剪輯師）{out.name}：{dur(out):.1f} 秒，剪輯 {(time.time() - t0) / 60:.1f} 分")
+            return out
+        except Exception as e:
+            log(f"   ⚠️ 自動剪輯失敗，退回一鏡一句的剪法：{str(e)[:400]}")
+    if os.environ.get("RF_EDITOR", "auto") != "ffmpeg":
         try:
             from . import hframes
             t0 = time.time()
@@ -756,7 +772,7 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
 # ── 主流程 ─────────────────────────────────────────────────────
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post"])
+    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut"])
     ap.add_argument("--slug", required=True)
     ap.add_argument("--ep", type=int, required=True)
     ap.add_argument("--secs", type=int, default=60)
@@ -785,6 +801,8 @@ def main(argv=None):
             report["voices"] = stage_voice(st, a.ep, script, redo)
         if "lipsync" in stages:
             report.setdefault("lipsync", {}).update(stage_lipsync(st, a.ep, script, cast, redo))
+        if "recut" in stages:  # 只重剪，另存新檔，不覆蓋原成片
+            report["recut"] = recut(st, a.slug, a.ep, script, f"{a.slug}-{LANG}-ep{a.ep:02d}-cut.mp4").name
         if "assemble" in stages:
             report["final"] = finish(st, a.slug, a.ep, script).name
     finally:

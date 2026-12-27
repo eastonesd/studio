@@ -1,5 +1,5 @@
 """颯枷剪輯核心：剪輯表（EDL）→ 影片。每段可裁切推移、變速、調色、手持晃動；台詞跟著畫面走，可跨鏡延續。"""
-import json, subprocess as sp, sys, os
+import subprocess as sp
 import numpy as np, cv2
 W,H,FPS=1080,1920,24
 def grade_lut(name):
@@ -36,9 +36,9 @@ def render(edl,src,out,only=None):
             t=k/FPS
             if s['src']=='black': img=np.zeros((H,W,3),np.uint8)
             else:
-                i=min(len(fr)-1,int((s['in']+t*s.get('sp',1))*ff+.001)); f=fr[i]; h,w=f.shape[:2]
+                i=min(len(fr)-1,int((s.get('in',0)+t*s.get('sp',1))*ff+.001)); f=fr[i]; h,w=f.shape[:2]
                 e=ease(k/max(1,N-1)) if s.get('ease') else k/max(1,N-1)
-                c0=s['c']; c1=s.get('c2',c0); cx,cy,z=[p+(q-p)*e for p,q in zip(c0,c1)]
+                c0=s.get('c',(.5,.5,1)); c1=s.get('c2',c0); cx,cy,z=[p+(q-p)*e for p,q in zip(c0,c1)]
                 hh=s.get('hh',1.0); T=n/FPS
                 dx=hh*(3.2*np.sin(T*1.9)+2.1*np.sin(T*3.7+1)); dy=hh*(2.8*np.sin(T*2.3+2)+1.7*np.sin(T*4.9))
                 if s.get('hit') and t<.45:
