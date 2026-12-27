@@ -1,9 +1,22 @@
-   配音 5.0 秒｜囂張、輕蔑、拉長尾音
-▶ 配音 s01 第 1 句（Orus）
-   配音 2.2 秒｜得意、炫耀
-▶ 配音 s02 第 1 句（Orus）
-   配音 3.7 秒｜笑著挑釁
-▶ 配音 s02 第 2 句（Orus）
-   配音過長（6.1 秒，上限 5.8），重錄
-   配音 5.4 秒｜低沉、冷、慢
-▶ 配音 s03 第 1 句（Algenib）
+   Gemini HTTP 429（第 1 次）：{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. Prepay accounts can move to a higher tier by adding funds at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day, limit: 100, model: gemini-3.8-flash-tts, description: Generate content requests per day limit exceeded on Tier 1. See https://aistudio.google.com/docs/rate-limit
+▶ 記帳：ep02 2.96（claude 1.05、圖片 1.70、配音 0.21）；ep03 1.87（claude 0.67、圖片 1.19）；ep04 2.85（claude 1.15、圖片 1.69）；合計約 7.67 美元
+▶ 本集累計可靈扣點：0；耗時 0.1 分
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 854, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 832, in main
+    report["voices"] = stage_voice(st, a.ep, script, {x[2:] for x in redo if x.startswith("v-")} if a.stage == "retake" else redo)  # retake：v-s10 才重錄 s10 的配音
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 566, in stage_voice
+    tts(ln["text"], v, ln.get("delivery", "natural, dramatic"), out)
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 228, in tts
+    _tts_once(text, voice, out, sty)
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 174, in _tts_once
+    j = gemini(TTS_MODEL, {
+        ^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/studio/studio/saga/realfilm.py", line 141, in gemini
+    raise RuntimeError(f"Gemini {model} 今天的額度用完了：{why[:400]}")
+RuntimeError: Gemini gemini-3.8-flash-tts 今天的額度用完了：{ "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. Prepay accounts can move to a higher tier by adding funds at https://aistudio.google.com/billing. For billing ques
