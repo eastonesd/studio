@@ -136,4 +136,4 @@ jobs:
         run: |
           mkdir -p ops && for f in rf-*.log; do [ -f "$f" ] && cp "$f" "ops/realfilm-${{ steps.p.outputs.slug }}-ep${f#rf-}"; done || true
           git config user.name "saga-bot"; git config user.email "saga-bot@users.noreply.github.com"
-          git add -f ops/*.log; git diff --cached --quiet || (git commit -qm "仿真人產線日誌 [skip ci]" && git pull -q --rebase && git push -q)
+          git add -f ops/*.log; git diff --cached --quiet || (git commit -qm "仿真人產線日誌 [skip ci]" && git pull -q --rebase -X theirs && git push -q)
