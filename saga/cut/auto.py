@@ -169,7 +169,12 @@ def plan(M, script, claude, img_block, work: Path, lang, log=print, note=""):
     best = None
     for k in range(5):
         r = claude(content + ([{"type": "text", "text": note}] if note else []), SYS, 32000); r = r[r.find("{"):r.rfind("}") + 1]
-        try: e = json.loads(r); bad = fix(e, M)
+        try:
+            try: e = json.loads(r)
+            except ValueError:
+                from json_repair import repair_json; e = repair_json(r, return_objects=True)   # 少個逗號就修，不整份重來
+                if not isinstance(e, dict) or not e.get("segs"): raise ValueError("沒有收到完整的 JSON")
+            bad = fix(e, M)
         except Exception as x: log(f"   剪輯表第 {k+1} 版讀不懂：{x}"); note = f"Your last answer was not usable ({x}). Return valid JSON."; continue
         log(f"   剪輯表第 {k+1} 版：{len(e['segs'])} 段、{sum(s['d'] for s in e['segs']):.1f} 秒、待修 {len(bad)} 處" + "".join("\n     · " + b for b in bad[:12]))
         if best is None or len(bad) < best[0]: best = (len(bad), e, bad)
@@ -191,7 +196,12 @@ def make(st, slug, ep, script, lang, out: Path, h, redo=()):
     work = st.dir / f"cut{ep:02d}"; work.mkdir(exist_ok=True); M = gather(st, ep, script, h.shot_plan)
     name = f"ep{ep:02d}-edl.json"; e = None
     if redo and 'edl' in redo: st.drop(name)
-    if st.has(name):
+    pin = h.ROOT / "series" / slug / lang / name   # 人工剪輯表優先，也不再叫 AI 重排
+    if pin.exists():
+        e = read_json(pin); bad = fix(e, M)
+        if bad: raise RuntimeError("人工剪輯表有問題：" + "；".join(bad[:8]))
+        h.log("▶ 使用人工剪輯表")
+    elif st.has(name):
         e = read_json(st.get(name))
         if fix(e, M): e = None
     if not e:
@@ -200,7 +210,7 @@ def make(st, slug, ep, script, lang, out: Path, h, redo=()):
     segs = [dict(s, src=s.get("key", s["src"])) for s in e["segs"]]
     cut, mix = work / "cut.mp4", work / "mix.wav"
     render.render(segs, M["src"], str(cut))
-    for k in range(3):   # 成片目檢：看到亂碼就退回剪輯師重排
+    for k in range(0 if pin.exists() else 3):   # 成片目檢：看到亂碼就退回剪輯師重排
         w = eyeball(segs, cut, h.claude, h.img_block, work, h.log); h.log(f"   成片目檢第 {k+1} 次：" + ("乾淨" if not w else "；".join(f"{i} {x}" for i, x in w.items())[:700]))
         if not w or k == 2: break
         clean = {**e, "segs": [{a: b for a, b in s.items() if a != "key"} for s in e["segs"]]}

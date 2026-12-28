@@ -113,6 +113,8 @@ def claude(content, system: str = "", max_tokens: int = 16000) -> str:
         if r.status_code != 200:
             raise RuntimeError(f"Claude HTTP {r.status_code}: {r.text[:400]}")
         ledger.claude(CLAUDE_MODEL, r.json().get("usage", {}))
+        if r.json().get("stop_reason") == "max_tokens":
+            log(f"   ⚠️ Claude 的回覆被長度上限切斷（{max_tokens}）")
         return "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
     raise RuntimeError("Claude 連續忙線")
 
@@ -314,7 +316,7 @@ SCRIPT_TASK_ZH = """把第 {ep} 集改編成約 {secs} 秒的直式寫實真人�
 - 道具要連戲：同一鏡只給道具一個去向（拿著、收進口袋或放下），不要甩、拋、撒；下一鏡的道具位置要接得上。
 - 角色維持原本的中文名字；另給每個角色一個 "en_name"（姓名拼音，例如 "Chen Feng"），只給畫面提示用。
 - 這是既有劇本：劇情順序、角色關係、關鍵台詞的意思、開場鉤子和結尾懸念都照本集大綱與舊版分鏡，不可新增或刪掉情節；只把舊版較碎的鏡頭合併、台詞修順。
-- 台股漲是紅色、跌是綠色。畫面不要靠螢幕上的文字說故事：手機和螢幕只看得到走勢線、色塊，不寫可讀的字；重要數字放在台詞裡。系統出現時用柔和的金色光映在主角臉上表現，不畫浮空介面。
+- 台股漲是紅色、跌是綠色。畫面不要靠螢幕上的文字說故事：手機和螢幕只看得到走勢線、色塊，不寫可讀的字；重要數字放在台詞裡。系統出現時只拍主角臉部與眼神的反應，不要金光、不畫浮空介面。
 - 不直接拍跳樓、自傷或血；威脅只用台詞和表情。
 - 兩人有肢體接觸時，frame 要寫清楚誰的哪隻手放在誰身上哪裡。每鏡只有一個主要動作。
 - 只回傳 JSON：
@@ -783,8 +785,9 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
             out = recut(st, slug, ep, script, f"{slug}-{LANG}-ep{ep:02d}.mp4")
             log(f"▶ 成片（自動剪輯師）{out.name}：{dur(out):.1f} 秒，剪輯 {(time.time() - t0) / 60:.1f} 分")
             return out
-        except Exception as e:
-            log(f"   ⚠️ 自動剪輯失敗，退回一鏡一句的剪法：{str(e)[:400]}")
+        except Exception as e:   # 不再退回一鏡一句的舊剪法（像簡報）：寧可停下來
+            log(f"   ⛔ 自動剪輯失敗，沒有出片：{str(e)[:400]}")
+            raise
     if os.environ.get("RF_EDITOR", "auto") != "ffmpeg":
         try:
             from . import hframes

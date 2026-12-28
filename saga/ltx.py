@@ -26,6 +26,7 @@ Lessons from our tests:
 - The model loves to push in and cut heads and props off: say "The camera is locked on a tripod, no zoom" and which prop or person must stay in frame. Only use a gentle move if the action needs it.
 - Never mention subtitles, captions, text or writing at all, not even to forbid them.
 - Say where the eyes look, at the height of the other person's face; never at the ceiling or sky.
+- Light on skin never changes: do not ask for a glow, beam or golden light appearing on a face (it comes out as a hard band across the eyes).
 - Props: a held object has exactly one fate in the shot (stays in the hand, or goes into a pocket, or is put down). Never throw, scatter, drop or wave paper or money, and never ask that a prop 'stays in frame' if it is put away.
 - One simple action, physically plausible, continuing the first frame. Describe concrete bodies and faces, never abstract ideas. No new people.
 - End with: Realistic live-action footage, natural skin.
@@ -105,13 +106,14 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
     info = [{"id": s["id"], "first_frame": s["frame"], "action": s["motion"], "emotion_and_lines": [
         {"speaker": nm(x["ln"]["speaker"]) if x["ln"]["speaker"] in s.get("characters", []) else "NARRATION (off screen)", "text": x["ln"]["text"], "acting": x["ln"].get("delivery", ""),
          "at": round(x["at"], 2), "dur": round(x["dur"], 2)} for x in plans[s["id"]]["lines"]]} for s in todo]
+    pin = h.ROOT / "series" / st.tag.split("-")[1] / h.LANG / f"ep{ep:02d}-ltx.json"   # 人工指定的提示詞優先
+    pinned = json.loads(pin.read_text()) if pin.exists() else {}
     content = [{"type": "text", "text": PROMPT_TASK % json.dumps(info, ensure_ascii=False)}]
     for s in todo: content += [{"type": "text", "text": f"First frame of {s['id']}:"}, h.img_block(st.get(f"ep{ep:02d}-{s['id']}.png"), 640)]
-    prompts = h._extract_json(h.claude(content, PROMPT_SYS))
-    pin = h.ROOT / "series" / st.tag.split("-")[1] / h.LANG / f"ep{ep:02d}-ltx.json"   # 人工指定的提示詞優先
-    if pin.exists(): prompts.update({k: v for k, v in json.loads(pin.read_text()).items() if k in prompts})
+    prompts = {} if all(x["id"] in pinned for x in todo) else h._extract_json(h.claude(content, PROMPT_SYS))   # 全部有人工提示詞就不必問
+    prompts.update({x["id"]: pinned[x["id"]] for x in todo if x["id"] in pinned})
     h.log(f"▶ LTX 生成 {len(todo)} 鏡（最多 {PAR} 張顯卡同時）")
-    cap, spent, rep, seed = min(float(os.environ.get("RF_LTX_USD") or "4"), ledger.left() - 2.0), 0.0, {}, {}
+    cap, spent, rep, seed = min(float(os.environ.get("RF_LTX_USD") or "4"), ledger.left() - 0.6), 0.0, {}, {}
     talk = lambda s: [x for x in plans[s["id"]]["lines"] if x["ln"]["speaker"] in s.get("characters", [])]
 
     def job(s):
