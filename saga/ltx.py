@@ -123,6 +123,12 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(raw), "-ar", "48000", "-ac", "2", str(wav)], check=True)
         return {"id": i, "png": png.read_bytes(), "wav": wav.read_bytes(), "frames": plans[i]["frames"], "prompt": prompts[i], "seed": seed.get(i, int(os.environ.get("RF_LTX_SEED") or 7))}
 
+    def face(s):   # 定妝照：抓「中途換了一張臉、換了衣服」
+        out = [{"type": "text", "text": "Casting photos follow. In EVERY frame where a named character's face can be seen it must be this same person, with this haircut and these clothes (check collar, shirt and tie too). A different-looking face or different clothes in any frame = reject."}]
+        for c in s.get("characters", []):
+            if st.has(f"cast-{c}.png"): out += [{"type": "text", "text": f"{nm(c)}:"}, h.img_block(st.get(f"cast-{c}.png"), 512)]
+        return out if len(out) > 1 else []
+
     best, wait = {}, list(todo)
     for rnd in range(2):
         res, usd = generate([job(s) for s in wait], cap - spent, h.log); spent += usd; ledger.add("顯卡", usd); ledger.save(); again = []
@@ -135,7 +141,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
             q = None
             for _ in range(3):   # 驗收一定要有結論，讀不懂就再問
                 try:
-                    q = h._extract_json(h.claude_lite([{"type": "text", "text": QC_TASK % (s["motion"], json.dumps([x["ln"]["text"] for x in talk(s)], ensure_ascii=False) or "none") + "\nInside the JSON strings use no double quotes."}, h.img_block(j, 1500)], max_tokens=1500)); q["ok"]; break
+                    q = h._extract_json(h.claude_lite([{"type": "text", "text": QC_TASK % (s["motion"], json.dumps([x["ln"]["text"] for x in talk(s)], ensure_ascii=False) or "none") + "\nInside the JSON strings use no double quotes."}, h.img_block(j, 1500)] + face(s), max_tokens=1500)); q["ok"]; break
                 except Exception as x: h.log(f"   驗收 {i} 讀不懂（{type(x).__name__}），再問一次"); q = None
             q = q or {"ok": False, "why": "驗收三次都沒有結論", "fix": ""}
             h.log(f"   驗收 {i}：{'通過' if q['ok'] else '不通過'}｜{q.get('why', '')}")
