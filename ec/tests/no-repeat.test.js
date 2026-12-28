@@ -18,7 +18,7 @@ globalThis.fetch = async (u, o = {}) => {
   if (path.endsWith("/threads_publish")) {
     const d = w.box[q.get("creation_id")]; w.n++;
     if (process.env.FAIL_PUBLISH_AT === String(w.n)) { fs.writeFileSync(F, JSON.stringify(w)); return bad(); }
-    const id = "p" + w.n; w.wall.unshift({ id, text: d.text, reply_to: d.reply_to_id, permalink: "https://x/" + id, timestamp: new Date().toISOString() });
+    const id = "p" + w.n; w.wall.unshift({ id, text: d.text.replace("#", ""), reply_to: d.reply_to_id, permalink: "https://x/" + id, timestamp: new Date().toISOString() });
     fs.writeFileSync(F, JSON.stringify(w));
     return process.env.LOSE_REPLY_AT === String(w.n) ? bad() : ok({ id });
   }
@@ -37,7 +37,7 @@ function box() {
   writeFileSync(join(d, "mock.mjs"), MOCK); writeFileSync(join(d, "wall.json"), JSON.stringify({ n: 0, box: {}, wall: [] }));
   mkdirSync(join(d, "content/dongkui"), { recursive: true });
   const at = new Date(Date.now() - 60e3).toISOString();
-  writeFileSync(join(d, "content/dongkui/queue.json"), JSON.stringify([{ id: "a", at, text: "第一篇\n內容" }, { id: "b", at, text: "第二篇內容" }]));
+  writeFileSync(join(d, "content/dongkui/queue.json"), JSON.stringify([{ id: "a", at, text: "第一篇\n內容 #理賠客棧" }, { id: "b", at, text: "第二篇內容" }]));
   writeFileSync(join(d, "content/dongkui/posted.json"), JSON.stringify({ _refreshed: new Date().toISOString() }));
   const run = (args, env = {}) => { try { execFileSync("node", ["--import", "./mock.mjs", ...args], { cwd: d, env: { ...process.env, FAKE_WALL: join(d, "wall.json"), DONGKUI_THREADS_TOKEN: "x", THREADS_ACCESS_TOKEN: "x", ...env }, stdio: "pipe" }); return true; } catch (e) { return false; } };
   const json = (f) => JSON.parse(readFileSync(join(d, f), "utf8"));
