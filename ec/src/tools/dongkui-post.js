@@ -22,9 +22,14 @@ const th = new Threads(token);
 const save = () => fs.writeFileSync(`${DIR}/posted.json`, JSON.stringify(posted, null, 1) + "\n");
 if (process.env.CHECK_ONLY === "1") {
   console.log("✓ 已連上脆帳號：@" + (await th.username()));
+  const wall = await th.mine("threads", "id,text,permalink,timestamp"), n = (t) => String(t || "").replace(/\s+/g, "");
+  console.log(`帳號上最近 ${wall.length} 則主文`);
   for (const p of queue.filter((q) => posted[q.id])) {      // 不發文，只確認「認得出已經發過的」
-    const hit = await findPosted(th, p.text, { hours: 24 * 365 });
-    console.log(`${hit ? (hit.id === String(posted[p.id].id) ? "✓ 認得" : "！同文不同篇 " + hit.permalink) : "✗ 認不出"} ${p.id}`);
+    const hit = await findPosted(th, p.text, { hours: 24 * 365 }), same = wall.find((m) => m.id === String(posted[p.id].id));
+    if (hit) { console.log(`✓ 認得 ${p.id}${same ? "" : "（編號不同）"}`); continue; }
+    if (!same) { console.log(`－ ${p.id} 已經不在帳號上`); continue; }
+    const [x, y] = [n(p.text), n(same.text)]; let i = 0; while (i < x.length && x[i] === y[i]) i++;
+    console.log(`✗ 認不出 ${p.id}：第 ${i} 字起不同，排程「${x.slice(i, i + 20)}」帳號「${y.slice(i, i + 20)}」（${x.length}／${y.length} 字）`);
   }
   process.exit(0);
 }
