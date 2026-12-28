@@ -328,7 +328,7 @@ async function renderSeries(num) {
   const lastPosterDone = [...comments].reverse().find((c) => c.user.type === "Bot" && /海報完成|海報失敗/.test(c.body));
   const postering = Boolean(lastPoster && (!lastPosterDone || new Date(lastPosterDone.created_at) < new Date(lastPoster.created_at)));
   const lastRf = [...comments].reverse().find((c) => c.body.startsWith("/realfilm"));
-  const lastRfDone = [...comments].reverse().find((c) => c.user.type === "Bot" && /可靈寫實版第/.test(c.body));
+  const lastRfDone = [...comments].reverse().find((c) => c.user.type === "Bot" && /(颯枷|可靈)寫實版第/.test(c.body));
   const rfRunning = Boolean(lastRf && (!lastRfDone || new Date(lastRfDone.created_at) < new Date(lastRf.created_at)));
   const raw = `https://raw.githubusercontent.com/${cfg.repo}/main/series/${slug}/poster`;
   const pub = await getJSON(`series/${slug}/published.json`).catch(() => ({}));
@@ -409,7 +409,7 @@ async function renderSeries(num) {
         </details>
       </section>
       <section class="panel" id="rf-panel">
-        <h2>可靈寫實版 <span class="muted small">試做</span></h2>
+        <h2>颯枷寫實版 <span class="muted small">試做</span></h2>
         <p class="muted small" style="margin:-4px 0 14px">真人寫實畫面＋台灣國語配音＋對嘴，一次做一集。可靈按秒扣點，一集約 60 點，約 1 小時完成，做好會在工作紀錄貼連結。</p>
         <div class="row field">
           <div><label for="rf-ep">第幾集</label>${stepper("rf-ep", 1, 1, total, 1)}</div>

@@ -61,7 +61,7 @@ class Store:
         self.dir = WORK / slug
         self.dir.mkdir(parents=True, exist_ok=True)
         subprocess.run(["gh", "release", "view", self.tag], capture_output=True) .returncode == 0 or subprocess.run(
-            ["gh", "release", "create", self.tag, "--title", f"可靈寫實版 {slug}（{LANG}）", "--notes", "realfilm 產線素材與成片",
+            ["gh", "release", "create", self.tag, "--title", f"颯枷寫實版 {slug}（{LANG}）", "--notes", "realfilm 產線素材與成片",
              "--prerelease"], check=True, capture_output=True)
         r = subprocess.run(["gh", "release", "view", self.tag, "--json", "assets", "-q", ".assets[].name"],
                            capture_output=True, text=True, check=True)

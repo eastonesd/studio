@@ -1,4 +1,4 @@
-name: 可靈寫實版
+name: 颯枷寫實版
 
 # Claude 分鏡 → Nano Banana 首幀（Claude 驗收）→ 可靈 3.0 動畫 → Gemini 英語配音 → 合成
 on:
@@ -38,7 +38,7 @@ concurrency:
 
 jobs:
   make:
-    # App 上「可靈寫實版」按鈕：在劇集 Issue 留言 /realfilm <集數> [zh|en]
+    # App 上「颯枷寫實版」按鈕：在劇集 Issue 留言 /realfilm <集數> [zh|en]
     if: >-
       github.event_name != 'issue_comment' ||
       (startsWith(github.event.comment.body, '/realfilm') &&
@@ -125,10 +125,10 @@ jobs:
           UNITS=$(grep -oE '本集累計可靈扣點：[0-9.]+' rf.log | tail -1 | grep -oE '[0-9.]+$')
           if gh release view "$TAG" --json assets -q '.assets[].name' | grep -qx "$S-$L-ep$E.mp4"; then
             URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$S-$L-ep$E.mp4"
-            BODY="🎬 可靈寫實版第 ${{ steps.p.outputs.ep }} 集完成（可靈扣點 ${UNITS:-?}）：$URL"
+            BODY="🎬 颯枷寫實版第 ${{ steps.p.outputs.ep }} 集完成（可靈扣點 ${UNITS:-?}）：$URL"
           else
             WHY=$(grep -E '^RuntimeError:' rf.log | tail -1 | sed 's/^RuntimeError: //')
-            BODY="⚠️ 可靈寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完（可靈已扣 ${UNITS:-0} 點）。${WHY:+原因：$WHY。}日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
+            BODY="⚠️ 颯枷寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完（可靈已扣 ${UNITS:-0} 點）。${WHY:+原因：$WHY。}日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
           fi
           gh issue comment "${{ steps.p.outputs.issue }}" --body "$BODY"
       - name: 回寫日誌
