@@ -1,6 +1,7 @@
 name: 颯枷寫實版
 
-# Claude 分鏡 → Nano Banana 首幀（Claude 驗收）→ 可靈 3.0 動畫 → Gemini 英語配音 → 合成
+# Claude 分鏡 → Nano Banana 首幀（Claude 驗收）→ Gemini 配音 → LTX-2.5 動畫（Modal 顯卡）→ 自動剪輯
+# 引擎一律 ltx；要用可靈只能在 ops/realfilm.json 明寫 "engine":"kling"
 on:
   workflow_dispatch:
     inputs:
@@ -84,7 +85,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json; j = json.load(open("ops/realfilm.json"))
-          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","kling"),("usd","4"),("voice","gemini"),("cast","gemini"),("batch",""),("cap","")]:
+          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","ltx"),("usd","4"),("voice","gemini"),("cast","gemini"),("batch",""),("cap","")]:
               print(f"{k}={j.get(k, d)}")
           PY
           elif [ "${{ github.event_name }}" = "issue_comment" ]; then
@@ -94,11 +95,13 @@ jobs:
             LANG=zh; printf '%s' "$LINE" | grep -qw en && LANG=en
             SECS=$(python3 -c "import json;print(json.load(open('series/$SLUG/bible.json',encoding='utf-8')).get('episode_seconds',60))")
             gh api "repos/${{ github.repository }}/issues/comments/${{ github.event.comment.id }}/reactions" -f content=rocket >/dev/null || true
-            { echo "slug=$SLUG"; echo "ep=${EP:-1}"; echo "stage=all"; echo "redo="; echo "secs=$SECS"; echo "lang=$LANG"; echo "issue=${{ github.event.issue.number }}"; } >> "$GITHUB_OUTPUT"
+            { echo "slug=$SLUG"; echo "ep=${EP:-1}"; echo "stage=all"; echo "redo="; echo "secs=$SECS"; echo "lang=$LANG"; echo "issue=${{ github.event.issue.number }}"
+              echo "engine=ltx"; echo "usd=4"; echo "batch=app-$SLUG-$LANG-ep${EP:-1}"; echo "cap=10"; echo "skip_done=1"; } >> "$GITHUB_OUTPUT"
           else
             echo "slug=${{ inputs.slug }}" >> "$GITHUB_OUTPUT"; echo "ep=${{ inputs.ep }}" >> "$GITHUB_OUTPUT"
             echo "stage=${{ inputs.stage }}" >> "$GITHUB_OUTPUT"; echo "redo=${{ inputs.redo }}" >> "$GITHUB_OUTPUT"
             echo "secs=${{ inputs.secs }}" >> "$GITHUB_OUTPUT"; echo "lang=${{ inputs.lang }}" >> "$GITHUB_OUTPUT"
+            { echo "engine=ltx"; echo "usd=4"; echo "batch=app-${{ inputs.slug }}-${{ inputs.lang }}-ep${{ inputs.ep }}"; echo "cap=10"; echo "skip_done=1"; } >> "$GITHUB_OUTPUT"
           fi
       - name: 製作
         env:
@@ -108,6 +111,7 @@ jobs:
           RF_CAST: ${{ steps.p.outputs.cast }}
           RF_BATCH: ${{ steps.p.outputs.batch }}
           RF_CAP: ${{ steps.p.outputs.cap }}
+          RF_SKIP_DONE: ${{ steps.p.outputs.skip_done }}
         run: |
           # ep 可寫多集："2,3,4"，依序做；每集各有一份日誌
           RC=0; : > rf.log
@@ -122,13 +126,13 @@ jobs:
         run: |
           S="${{ steps.p.outputs.slug }}"; E=$(printf '%02d' "${{ steps.p.outputs.ep }}"); L="${{ steps.p.outputs.lang }}"
           TAG="rf-$S"; [ "$L" != "en" ] && TAG="rf-$S-$L"
-          UNITS=$(grep -oE '本集累計可靈扣點：[0-9.]+' rf.log | tail -1 | grep -oE '[0-9.]+$')
+          COST=$(grep -oE '約 [0-9.]+ 美元' rf.log | tail -1)
           if gh release view "$TAG" --json assets -q '.assets[].name' | grep -qx "$S-$L-ep$E.mp4"; then
             URL="https://github.com/${{ github.repository }}/releases/download/$TAG/$S-$L-ep$E.mp4"
-            BODY="🎬 颯枷寫實版第 ${{ steps.p.outputs.ep }} 集完成（可靈扣點 ${UNITS:-?}）：$URL"
+            BODY="🎬 颯枷寫實版第 ${{ steps.p.outputs.ep }} 集完成${COST:+（${COST}）}：$URL"
           else
-            WHY=$(grep -E '^RuntimeError:' rf.log | tail -1 | sed 's/^RuntimeError: //')
-            BODY="⚠️ 颯枷寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完（可靈已扣 ${UNITS:-0} 點）。${WHY:+原因：$WHY。}日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
+            WHY=$(grep -E '^RuntimeError:|^⛔' rf.log | tail -1 | sed 's/^RuntimeError: //')
+            BODY="⚠️ 颯枷寫實版第 ${{ steps.p.outputs.ep }} 集沒有做完${COST:+（已花 ${COST}）}。${WHY:+原因：$WHY。}日誌：ops/realfilm-$S-ep${{ steps.p.outputs.ep }}.log"
           fi
           gh issue comment "${{ steps.p.outputs.issue }}" --body "$BODY"
       - name: 回寫日誌

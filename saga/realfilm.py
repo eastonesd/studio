@@ -33,7 +33,7 @@ LANG = os.environ.get("RF_LANG", "en")  # en＝英語版（DramaBox）；zh＝�
 CLAUDE_MODEL = os.environ.get("RF_CLAUDE_MODEL", "claude-opus-5-5")
 IMAGE_MODEL = os.environ.get("RF_IMAGE_MODEL", "gemini-nano-banana-3")
 TTS_MODEL = os.environ.get("RF_TTS_MODEL", "gemini-3.8-flash-tts")
-ENGINE = os.environ.get("RF_ENGINE") or "kling"  # kling＝可靈（付費）；ltx＝LTX-2.5 開源模型，跑 Modal 顯卡
+ENGINE = os.environ.get("RF_ENGINE") or "ltx"  # kling＝可靈（付費）；ltx＝LTX-2.5 開源模型，跑 Modal 顯卡
 KLING_BASE = "https://api-singapore.klingai.com"
 KLING_RES = os.environ.get("RF_KLING_RES", "720p")
 GEMINI = "https://generativelanguage.googleapis.com/v1beta"
@@ -823,6 +823,10 @@ def main(argv=None):
     rep_name = f"ep{a.ep:02d}-report.json"
     report = read_json(st.get(rep_name)) if st.has(rep_name) else {}
     stages = {"retake": ["script", "voice", "ltx", "assemble"], "reshoot": ["script", "ltx", "assemble"], "all": ["script", "cast", "frames", "video", "voice", "lipsync", "assemble"] if ENGINE != "ltx" else ["script", "cast", "frames", "voice", "ltx", "assemble"], "post": ["voice", "lipsync", "assemble"], "preview": ["script", "cast", "frames"], "shoot": ["script", "voice", "ltx", "assemble"]}.get(a.stage, [a.stage])
+    final = f"{a.slug}-{LANG}-ep{a.ep:02d}.mp4"
+    if a.stage == "all" and not redo and os.environ.get("RF_SKIP_DONE") and st.has(final):   # App 連點、重按：做好的不再做、不再花錢
+        log(f"▶ {final} 已經做好，不重做；記帳：{ledger.text()}" if ledger.total() else f"▶ {final} 已經做好，不重做")
+        return
     script = stage_script(st, a.slug, a.ep, a.secs, "script" in redo)
     try:
         if {"cast", "frames", "lipsync"} & set(stages):
@@ -853,7 +857,7 @@ def main(argv=None):
         ledger.save()
         log("▶ 記帳：" + ledger.text())
         units = sum(v.get("units", 0) for k in ("video", "lipsync") for v in report.get(k, {}).values())
-        log(f"▶ 本集累計可靈扣點：{units}；耗時 {(time.time() - t0) / 60:.1f} 分")
+        log(f"▶ {f'本集累計可靈扣點：{units}；' if units else ''}耗時 {(time.time() - t0) / 60:.1f} 分")
 
 
 if __name__ == "__main__":

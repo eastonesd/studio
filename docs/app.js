@@ -410,11 +410,11 @@ async function renderSeries(num) {
       </section>
       <section class="panel" id="rf-panel">
         <h2>颯枷寫實版 <span class="muted small">試做</span></h2>
-        <p class="muted small" style="margin:-4px 0 14px">真人寫實畫面＋台灣國語配音＋對嘴，一次做一集。可靈按秒扣點，一集約 60 點，約 1 小時完成，做好會在工作紀錄貼連結。</p>
+        <p class="muted small" style="margin:-4px 0 14px">真人寫實畫面＋台灣國語配音＋對嘴，一次做一集。用小巴的新製程，一集約 7～9 美元（Claude、Gemini、顯卡），到 10 美元自動停。約 1～2 小時完成，做好會在工作紀錄貼連結；做好的集不會重做。</p>
         <div class="row field">
           <div><label for="rf-ep">第幾集</label>${stepper("rf-ep", 1, 1, total, 1)}</div>
         </div>
-        <button class="btn ghost" id="go-rf" type="button" style="width:100%" ${rfRunning ? "disabled" : ""}>${rfRunning ? "可靈製作中…" : "用可靈做這一集"}</button>
+        <button class="btn ghost" id="go-rf" type="button" style="width:100%" ${rfRunning ? "disabled" : ""}>${rfRunning ? "製作中…" : "製作這一集"}</button>
       </section>
       <section class="panel" id="poster-panel">
         <h2>劇集海報</h2>
@@ -513,8 +513,8 @@ async function renderSeries(num) {
     });
     $("#go-rf").addEventListener("click", (e) => {
       const n = Number($("#rf-ep").value);
-      if (!confirm(`用可靈製作第 ${n} 集寫實版？會扣可靈點數（約 60 點）。`)) return;
-      send(e.currentTarget, `/realfilm ${n} zh`, () => { e.currentTarget.textContent = "用可靈做這一集"; });
+      if (!confirm(`製作第 ${n} 集寫實版？約花 7～9 美元，上限 10 美元。`)) return;
+      send(e.currentTarget, `/realfilm ${n} zh`, () => { e.currentTarget.textContent = "製作這一集"; });
     });
     $("#poster-pick").addEventListener("click", (e) => {
       const c = e.target.closest(".chip"); if (!c || postering) return;
