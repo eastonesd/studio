@@ -1,0 +1,309 @@
+{
+ "title": "重生之股神小巴：狂妄對賭，拿前途當籌碼",
+ "logline": "陸羽當眾斷言天豪生物三天內爆雷，陳天豪暴怒掐住他的衣領。張偉趁機踩他表忠心，蘇晴拚命勸他快走。陸羽卻當場提出對賭：輸了自斷雙手，贏了要陳天豪一千萬現金！",
+ "characters": {
+  "lu_yu": {
+   "en_name": "Lu Yu",
+   "voice_gender": "male",
+   "voice_age": "20s",
+   "voice_quality": "清亮偏冷、穩、咬字乾淨"
+  },
+  "chen_tianhao": {
+   "en_name": "Chen Tianhao",
+   "voice_gender": "male",
+   "voice_age": "20s",
+   "voice_quality": "低沉霸氣、帶鼻音的傲慢"
+  },
+  "su_qing": {
+   "en_name": "Su Qing",
+   "voice_gender": "female",
+   "voice_age": "20s",
+   "voice_quality": "溫柔清晰、急時微顫"
+  },
+  "zhang_wei": {
+   "en_name": "Zhang Wei",
+   "voice_gender": "male",
+   "voice_age": "20s",
+   "voice_quality": "尖、油、諂媚"
+  }
+ },
+ "shots": [
+  {
+   "id": "s01",
+   "secs": 5,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "chen_tianhao",
+    "lu_yu"
+   ],
+   "frame": "Vertical 9:16 tight medium two-shot in a luxury securities VIP room. Chen Tianhao, slicked-back dark brown pompadour, navy three-piece suit, wine-red silk tie, gold watch, in the foreground left, face large and three-quarter to camera, sneering with raw malice; his left hand grips the front collar of Lu Yu's dark grey zip-up hoodie at the chest, his right hand holds the lit cigar low by his hip. Lu Yu, short black hair, white t-shirt under the grey hoodie, both hands still in his hoodie pockets, face calm, mid-ground right. Wall of monitors behind shows red and green candlestick blocks with no legible text, overcast city skyline through floor-to-ceiling glass, hard contrasty light.",
+   "motion": "quick push-in onto Chen's face; Chen yanks the collar half an inch closer and speaks through his teeth",
+   "lines": [
+    {
+     "speaker": "chen_tianhao",
+     "text": "一隻臭蟑螂，也敢對我的股票，指手畫腳？",
+     "delivery": "獰笑、咬牙、壓低聲音"
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "secs": 4,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "lu_yu"
+   ],
+   "frame": "Vertical 9:16 close-up of Lu Yu, face large and sharp, three-quarter to camera, eyes level and ice-cold. Chen Tianhao's left hand, gold watch on the wrist, still gripping the collar of Lu Yu's dark grey hoodie at the bottom of frame. Monitors glow softly out of focus behind him, cool overcast daylight on his face.",
+   "motion": "static; Lu Yu does not blink and speaks slowly",
+   "lines": [
+    {
+     "speaker": "lu_yu",
+     "text": "天豪生物的雷，你壓不住。",
+     "delivery": "平靜、低、一字一頓"
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "secs": 6,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "zhang_wei",
+    "chen_tianhao"
+   ],
+   "frame": "Vertical 9:16 medium two-shot. Zhang Wei, messy dyed-yellow fringe, flashy bright red jacket, fake silver chain, has just hurried in from frame right, upper body bent forward toward Chen, obsequious grin, face three-quarter to camera and large. Chen Tianhao in the left mid-ground, turned toward the right side of the picture: his LEFT arm (gold watch) reaches forward out of the bottom left edge of the frame, his RIGHT hand hangs low at his side holding the cigar. Chen glances sideways at Zhang with an irritated scowl, mouth closed, not smiling. Blurred onlookers and marble floor behind.",
+   "motion": "slow pan right following Zhang as he steps in; Zhang speaks, then points off-frame toward Lu Yu",
+   "lines": [
+    {
+     "speaker": "zhang_wei",
+     "text": "豪哥息怒，他就是個送外賣的！",
+     "delivery": "諂媚、急著邀功"
+    },
+    {
+     "speaker": "zhang_wei",
+     "text": "陸羽，還不跪下給豪哥磕頭？",
+     "delivery": "得意、尖酸"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "secs": 4,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "lu_yu",
+    "zhang_wei"
+   ],
+   "frame": "Vertical 9:16 close-up of Lu Yu, face large and three-quarter to camera, turning only his eyes sideways with piercing contempt. Chen's left hand still grips his hoodie collar at the bottom of frame; Lu Yu's hands remain in his pockets. Zhang Wei in his red jacket is soft and blurred in the background, still pointing.",
+   "motion": "static; Lu Yu slides his eyes toward Zhang and speaks coldly",
+   "lines": [
+    {
+     "speaker": "lu_yu",
+     "text": "出賣朋友的狗，也配在這叫？",
+     "delivery": "冷淡、輕蔑、不抬音量"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "secs": 6,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "zhang_wei",
+    "chen_tianhao"
+   ],
+   "frame": "Vertical 9:16 medium two-shot. Chen Tianhao's expression: NOT a smile, NOT friendly. Eyebrows pulled down hard, eyes narrowed and burning, nostrils flared, upper lip curled to bare clenched teeth, neck tendons tight. Chen Tianhao in the foreground left, face large and three-quarter to camera, his LEFT arm (gold watch) reaching forward out of the bottom edge of the frame, the hand itself outside the picture, cigar in his RIGHT hand low at his side. Zhang Wei one step behind him at right, red jacket, face flushed red with humiliation, teeth gritted, both fists clenched, face three-quarter to camera.",
+   "motion": "slow push-in; Zhang speaks; Chen shoves his left hand forward and lets go of the collar, then speaks",
+   "lines": [
+    {
+     "speaker": "zhang_wei",
+     "text": "豪哥，他根本看不起您！",
+     "delivery": "惱羞成怒、煽風點火"
+    },
+    {
+     "speaker": "chen_tianhao",
+     "text": "敢在我地盤撒野，你想怎麼死？",
+     "delivery": "怒極反笑、陰狠"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "secs": 7,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "su_qing",
+    "lu_yu"
+   ],
+   "frame": "Vertical 9:16 medium two-shot. Su Qing, long wavy jet-black hair, beige double-breasted trench coat over a white silk blouse, silver earrings, steps in at frame left; her right hand grips the sleeve of Lu Yu's dark grey hoodie at his left upper arm, face three-quarter to camera, anxious. Lu Yu at frame right, collar slightly rumpled, hands in his hoodie pockets, face three-quarter to camera, calm. Skyline glass behind them.",
+   "motion": "slow push-in; Su speaks toward off-frame Chen, then leans in to Lu Yu and whispers; Lu Yu answers without moving",
+   "lines": [
+    {
+     "speaker": "su_qing",
+     "text": "陳總，別跟他計較。",
+     "delivery": "得體、帶緊張"
+    },
+    {
+     "speaker": "su_qing",
+     "text": "快走，他手眼通天！",
+     "delivery": "壓低聲音、急"
+    },
+    {
+     "speaker": "lu_yu",
+     "text": "手眼通天？是自掘墳墓吧。",
+     "delivery": "淡、篤定"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "secs": 6,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "chen_tianhao",
+    "lu_yu"
+   ],
+   "frame": "Vertical 9:16 medium two-shot across a low glass table holding a crystal ashtray. Chen Tianhao at frame left, bent slightly over the table, face three-quarter to camera, mocking angry laugh, lit cigar in his right hand above the ashtray. Lu Yu at frame right, standing upright, hands in hoodie pockets, face three-quarter to camera. The room behind is hushed, onlookers blurred.",
+   "motion": "static then slight push-in; Chen grinds the cigar out in the ashtray and speaks; Lu Yu speaks clearly across the room",
+   "lines": [
+    {
+     "speaker": "chen_tianhao",
+     "text": "說我會爆雷？憑什麼！",
+     "delivery": "冷笑轉怒"
+    },
+    {
+     "speaker": "lu_yu",
+     "text": "營收造假，大股東在偷偷套現。",
+     "delivery": "平穩、清楚、像在念報告"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "secs": 6,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "su_qing",
+    "chen_tianhao"
+   ],
+   "frame": "Vertical 9:16 medium two-shot. Su Qing in the foreground right, beige trench coat, face large and three-quarter to camera, eyes widening in disbelief. Chen Tianhao in the mid-ground left, both hands now empty at his sides, face three-quarter to camera, pupils tight with a flicker of hidden panic. Stubbed cigar in the crystal ashtray on the glass table between them.",
+   "motion": "static; Su murmurs to herself; Chen's face hardens and he snaps back",
+   "lines": [
+    {
+     "speaker": "su_qing",
+     "text": "這種內幕，他怎麼會知道？",
+     "delivery": "震驚、喃喃自語"
+    },
+    {
+     "speaker": "chen_tianhao",
+     "text": "胡說八道！我的盤穩得很！",
+     "delivery": "強硬否認、拔高音量"
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "secs": 5,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "lu_yu",
+    "chen_tianhao"
+   ],
+   "frame": "Vertical 9:16 over-the-shoulder shot from behind Chen Tianhao's navy suit shoulder at the left edge, Lu Yu facing camera in the center, face large and three-quarter to camera, hands in hoodie pockets, faint cold smile. Monitors with red and green blocks glow behind Lu Yu.",
+   "motion": "Lu Yu takes half a step forward and speaks; slow rack focus to Chen as he turns his head into a three-quarter profile and scoffs",
+   "lines": [
+    {
+     "speaker": "lu_yu",
+     "text": "不敢認？那就跟我賭一場。",
+     "delivery": "挑釁、冷"
+    },
+    {
+     "speaker": "chen_tianhao",
+     "text": "跟我賭？你拿什麼當籌碼！",
+     "delivery": "嗤笑、居高臨下"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "secs": 5,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "lu_yu",
+    "su_qing"
+   ],
+   "frame": "Vertical 9:16 close-up of Lu Yu, face large and three-quarter to camera, hands just out of his hoodie pockets at chest height, palms open. Su Qing behind his shoulder in the background, beige trench coat, face three-quarter to camera and in focus enough to read, going pale.",
+   "motion": "slow push-in; Lu Yu raises both open hands into frame, steady, and speaks; Su's hand flies to her mouth as she cries out",
+   "lines": [
+    {
+     "speaker": "lu_yu",
+     "text": "三天內沒腰斬，我當場自斷雙手。",
+     "delivery": "平靜到可怕、不帶情緒"
+    },
+    {
+     "speaker": "su_qing",
+     "text": "陸羽，你瘋了嗎！",
+     "delivery": "驚慌、聲音發抖"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "secs": 5,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "zhang_wei",
+    "lu_yu"
+   ],
+   "frame": "Vertical 9:16 medium two-shot. Zhang Wei in the background left, red jacket, jaw dropped, face three-quarter to camera. Lu Yu in the foreground right, hands lowered back to his sides, face large and three-quarter to camera, eyes locked on someone off-frame left.",
+   "motion": "slow zoom-out; Zhang gasps and speaks; Lu Yu ignores him and speaks toward off-frame Chen",
+   "lines": [
+    {
+     "speaker": "zhang_wei",
+     "text": "自斷雙手？這傢伙瘋了！",
+     "delivery": "傻眼、拔高音"
+    },
+    {
+     "speaker": "lu_yu",
+     "text": "我贏了，你給我一千萬現金。",
+     "delivery": "冷、狠、不容商量"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "secs": 6,
+   "location": "brokerage_vip_room",
+   "time": "day",
+   "characters": [
+    "chen_tianhao",
+    "lu_yu"
+   ],
+   "frame": "Vertical 9:16 medium close two-shot across the glass table. Both men are STANDING, nobody is sitting. Chen Tianhao at frame left, bent forward over the table toward Lu Yu, his face very large in the upper half of the frame and three-quarter to camera. Chen's expression: a menacing madman's grin, NOT friendly: wide staring eyes under lowered eyebrows, teeth bared and clenched, veins on the temple. His right hand is raised at chest height holding a single folded paper check with no legible writing. Lu Yu at frame right, standing upright, back partly to camera, only shoulder and three-quarter profile, motionless. Crystal ashtray with one crushed cigar stub on the table at the bottom, overcast skyline behind.",
+   "motion": "slow push-in on Chen; Chen speaks, slaps the check flat onto the glass table with his palm, holds it there and leans closer as he delivers the threat",
+   "lines": [
+    {
+     "speaker": "chen_tianhao",
+     "text": "好！老子陪你玩命！",
+     "delivery": "狂笑、興奮"
+    },
+    {
+     "speaker": "chen_tianhao",
+     "text": "三天後跌不到腰斬，老子廢了你雙手！",
+     "delivery": "壓低、陰狠、一字一字砸"
+    }
+   ]
+  }
+ ]
+}
