@@ -1,33 +1,4 @@
-▶ 使用人工剪輯表
-   畫面完成；各聲軌音量 {'vo': -21.9, 'mus': -13.9, 'fx': -16.0, 'amb': -37.6}
-   HyperFrames 檢查：    "errorCount": 0,
-    "warningCount": 0,
-    "infoCount": 0,
-    "findings": []
-  },
-  "hdr": {
-    "autoPromotion": null,
-    "inspection": "available"
-  },
-  "snapshots": {
-    "enabled": false,
-    "files": [],
-    "times": [],
-    "findingFiles": []
-  },
-  "saved": {
-    "id": "428a1401-4b2c-4966-9ed0-2766c3d1a7fc",
-    "revision": null,
-    "report": "/home/runner/work/studio/studio/build/rf/s6/cut03/hf/.hyperframes/artifacts/checks/428a1401-4b2c-4966-9ed0-2766c3d1a7fc.json",
-    "attribution": "unversioned"
-  },
-  "_meta": {
-    "version": "0.10.39",
-    "updateAvailable": false
-  }
-}
-
-   206.3 MB · 1m 5.5s video · rendered in 3m 16.6s
-▶ 成片（自動剪輯師）s6-zh-ep03.mp4：65.5 秒，剪輯 8.1 分
+   重新混音，各聲軌音量 {'vo': -23.7, 'mus': -13.9, 'fx': -16.0, 'amb': -43.8}
+▶ 只換聲音 s6-zh-ep03.mp4
 ▶ 記帳：ep02 7.03（claude 2.98、圖片 1.70、配音 0.24、顯卡 2.11）；ep03 8.98（claude 4.90、圖片 1.19、配音 0.03、顯卡 2.86）；ep04 7.83（claude 2.85、圖片 1.69、配音 0.05、顯卡 3.24）；合計約 23.84 美元
-▶ 本集累計可靈扣點：0；耗時 8.2 分
+▶ 本集累計可靈扣點：0；耗時 1.4 分
