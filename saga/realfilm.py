@@ -805,7 +805,7 @@ def finish(st: Store, slug: str, ep: int, script: dict) -> Path:
 # ── 主流程 ─────────────────────────────────────────────────────
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx", "reshoot", "retake", "preview", "shoot"])
+    ap.add_argument("stage", choices=["all", "script", "cast", "frames", "video", "voice", "lipsync", "assemble", "post", "recut", "ltx", "reshoot", "retake", "preview", "shoot", "remix"])
     ap.add_argument("--slug", required=True)
     ap.add_argument("--ep", type=int, required=True)
     ap.add_argument("--secs", type=int, default=60)
@@ -840,6 +840,9 @@ def main(argv=None):
             report.setdefault("lipsync", {}).update(stage_lipsync(st, a.ep, script, cast, redo))
         if "recut" in stages:  # 只重剪，另存新檔，不覆蓋原成片
             report["recut"] = recut(st, a.slug, a.ep, script, f"{a.slug}-{LANG}-ep{a.ep:02d}-cut.mp4", redo).name
+        if "remix" in stages:  # 只換聲音
+            from .cut import auto
+            log("▶ 只換聲音 " + auto.remix(st, a.slug, a.ep, script, LANG, sys.modules[__name__]).name)
         if "assemble" in stages:
             report["final"] = finish(st, a.slug, a.ep, script).name
     finally:

@@ -90,7 +90,7 @@ def ambience(k,d,src):
         l=int(rng.uniform(.5,1.3)*SR)
         if len(src)<=l+1 or len(y)<=l*1.3:break
         i=rng.integers(0,len(src)-l);z=src[i:i+l][::-1]*np.hanning(l);r=rng.uniform(.82,1.25);z=np.interp(np.arange(0,l-1,r),np.arange(l),z);j=rng.integers(0,len(y)-len(z));p=rng.uniform(.2,.8);y[j:j+len(z)]+=np.stack([z*p,z*(1-p)],1)
-    return flt(rev(y,HALL,.7)[:len(y)],220,2300)*(.2 if k=='crowd' else .07)
+    return flt(rev(y,ROOM,.25)[:len(y)],220,1500)*(.11 if k=='crowd' else .045)
 def music(k,d):
     """一段配樂，長度 d 秒"""
     N=int(d*SR);out=np.zeros((N+SR*4,2))
@@ -162,8 +162,6 @@ def mixdown(edl,wavs,out):
         r=sp.run(['ffmpeg','-loglevel','error','-i',str(p),'-af','highpass=f=75,acompressor=threshold=-20dB:ratio=3:attack=8:release=120','-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout
         x=np.frombuffer(r,np.float32).astype(float);a=np.abs(x)>.02;voc[n]=x*(.11/np.sqrt((x[a]**2).mean())) if a.any() else x
     sc=sorted(edl.get('scenes',[]),key=lambda c:st[c['from']])
-    scene=lambda T:next((c for c in reversed(sc) if st[c['from']]<=T+1e-3),{'amb':'room'})
-    sp_of={'rain':(OUT,.12),'street':(OUT,.10),'car':(ROOM,.08),'office':(ROOM,.10),'room':(ROOM,.10),'none':(ROOM,.10),'crowd':(HALL,.20),'crowd_far':(HALL,.16)}
     prev=None
     for i,s in enumerate(segs):
         if not s.get('vo'):prev=None;continue
@@ -177,9 +175,9 @@ def mixdown(edl,wavs,out):
             e=voc[n][int((a+l)*SR):int((a+l)*SR)+k];x=np.concatenate([x,e*np.linspace(1,0,len(e))])
         else:x[-k:]*=np.linspace(1,0,k)
         x[:k]*=np.linspace(0,1,k)
-        I,w=sp_of.get(scene(st[s['id']]).get('amb'),(ROOM,.1))
-        if s.get('muffle'):x=flt(x,None,1100)*1.1;I,w=HALL,.5
-        add('vo',rev(x,I,w),st[s['id']]+dl);prev=(n,a+l)
+        # 台詞一律乾聲（主人 115/12/28：殘響聽起來像電影院回音）；只有隔牆說話才加一點悶與空間
+        if s.get('muffle'):x=rev(flt(x,None,1100)*1.1,ROOM,.25)
+        add('vo',x,st[s['id']]+dl);prev=(n,a+l)
     for c in edl.get('sfx',[]):
         if c['k'] not in SFX_NAMES or c['seg'] not in st:continue
         x,g,w,I=SFX(c['k']);add('fx',rev(x,I,w),st[c['seg']]+c.get('t',0),g*c.get('g',1))
@@ -197,7 +195,7 @@ def mixdown(edl,wavs,out):
     for i,u in enumerate(v):
         tg=min(1,u/.035);e+=(tg-e)*(.25 if tg>e else .012);g[i]=e
     g=np.interp(np.arange(N),np.arange(len(g))*240,g)[:,None]
-    o=mix['vo']*2.2+mix['mus']*.30*(1-.5*g)+mix['fx']*.42*(1-.25*g)+mix['amb']*.9*(1-.3*g)
+    o=mix['vo']*2.6+mix['mus']*.30*(1-.5*g)+mix['fx']*.42*(1-.25*g)+mix['amb']*.9*(1-.3*g)
     o=np.tanh(o[:int(TOT*SR)]*1.1)/1.1
     sp.run(['ffmpeg','-loglevel','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000',str(out)],input=o.astype(np.float32).tobytes(),check=True)
     return {k:round(float(rms(x)),1) for k,x in mix.items()}

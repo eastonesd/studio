@@ -225,3 +225,16 @@ def make(st, slug, ep, script, lang, out: Path, h, redo=()):
         w = main.upper().split(); k = (len(w) + 1) // 2; title, sub, end, es = [" ".join(w[:k])] + ([" ".join(w[k:])] if w[k:] else []), bible["title"].split("：")[0], "TO BE CONTINUED", "待續"
     overlay.project(e, M["dur"], cut, mix, work / "hf", title, sub, end, es, lang, voiced=M["voiced"])
     return hframes.render(work / "hf", out, fps=24)
+
+
+def remix(st, slug, ep, script, lang, h):
+    """只換聲音：畫面與字幕沿用正式檔，照同一份剪輯表重混一次。不叫 AI、不花錢"""
+    from ..paths import read_json
+    M = gather(st, ep, script, h.shot_plan); name = f"ep{ep:02d}-edl.json"; pin = h.ROOT / "series" / slug / lang / name
+    e = read_json(pin if pin.exists() else st.get(name)); bad = fix(e, M)
+    if bad: raise RuntimeError("剪輯表對不上素材：" + "；".join(bad[:5]))
+    final = f"{slug}-{lang}-ep{ep:02d}.mp4"; mix, tmp = st.dir / f"mix{ep:02d}.wav", st.dir / f"remix{ep:02d}.mp4"; src = st.get(final)
+    if abs(probe(src) - sum(s["d"] for s in e["segs"])) > .4: raise RuntimeError("正式檔長度和剪輯表不符，請先重剪")
+    h.log("   重新混音，各聲軌音量", sound.mixdown(e, M["wav"], mix))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-i", str(mix), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(src); st.put(src); return src
