@@ -1,7 +1,33 @@
-▶ LTX 生成 1 鏡（最多 4 張顯卡同時）
-   模型檔就緒（6 秒）
-   ✓ s09：顯卡 230 秒，約 0.20 美元
-   驗收 s09：通過｜陸羽先開口、陳天豪閉口聆聽，之後陸羽閉嘴、陳天豪帶嘲笑回話；兩人長相與服裝一致，臉部可見，無字幕、多餘人物或明顯肢體破綻。
-▶ LTX 完成 1／1 鏡，顯卡約 0.20 美元
+▶ 使用人工剪輯表
+   畫面完成；各聲軌音量 {'vo': -23.0, 'mus': -12.7, 'fx': -17.3, 'amb': -44.0}
+   HyperFrames 檢查：    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "a555a6c3-4ba5-4f1b-808a-9a28d417ed64",
+    "revision": null,
+    "report": "/home/runner/work/studio/studio/build/rf/s6/cut05/hf/.hyperframes/artifacts/checks/a555a6c3-4ba5-4f1b-808a-9a28d417ed64.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.39",
+    "updateAvailable": false
+  }
+}
+
+   208.2 MB · 1m 11.2s video · rendered in 3m 21.9s
+▶ 成片（自動剪輯師）s6-zh-ep05.mp4：71.2 秒，剪輯 8.6 分
 ▶ 記帳：ep05 7.26（claude 0.61、圖片 2.37、claude省錢款 1.71、配音 0.04、顯卡 2.52）；合計約 7.26 美元
-▶ 耗時 4.7 分
+▶ 耗時 8.7 分
