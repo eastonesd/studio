@@ -84,6 +84,12 @@ def prepare(st, slug, script, h, redo=()):
 
 
 def assign(st, ep, script, lib, h, force):
+    """人工指定的構圖（series/<劇>/<語言>/epNN-art.json，只寫要改的鏡）優先"""
+    A = _assign(st, ep, script, lib, h, force); pin = h.ROOT / "series" / st.tag.split("-")[1] / h.LANG / f"ep{ep:02d}-art.json"
+    return {**A, **json.loads(pin.read_text())} if pin.exists() else A
+
+
+def _assign(st, ep, script, lib, h, force):
     name = f"ep{ep:02d}-art.json"
     if st.has(name) and not force: return json.loads(st.get(name).read_text())
     content = []

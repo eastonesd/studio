@@ -1,0 +1,23 @@
+{
+ "s09": {
+  "size": "medium",
+  "angle": "eye level",
+  "set": "set-brokerage_vip_room-day",
+  "crop": [
+   0.6,
+   0.5,
+   1.6
+  ],
+  "props": [],
+  "after": "s07",
+  "contacts": [
+   "The two men do not touch each other.",
+   "Lu Yu's hands are in his hoodie pockets."
+  ],
+  "count": [
+   "Exactly two people.",
+   "Both faces are visible: two eyes of Chen Tianhao and two eyes of Lu Yu can be seen. Nobody is seen from behind.",
+   "No cigar in anyone's hand."
+  ]
+ }
+}
