@@ -51,11 +51,8 @@ jobs:
           if [ -n "${{ inputs.slug }}" ]; then node src/tools/promo-post.js "promo/${{ inputs.slug }}.json" ${{ inputs.dry && '--dry' || '' }}
           else node src/tools/promo-post.js --due; fi
       - name: 記錄
-        if: ${{ !inputs.dry }}
+        if: ${{ always() && !inputs.dry }}   # 主文發出後才失敗，也要記下來
         run: |
           git config user.name "eastone-ecommerce"
           git config user.email "eastone-ecommerce@users.noreply.github.com"
-          git add dashboard/data
-          git diff --cached --quiet && exit 0
-          git commit -m "promo: ${{ inputs.slug || 'scheduled' }}"
-          git pull --rebase -q && git push
+          ../scripts/push-record.sh "promo: ${{ inputs.slug || 'scheduled' }}" dashboard/data

@@ -10,6 +10,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { Threads } from "../threads.js";
 import * as store from "../storage.js";
+import { findPosted } from "../already.js";
 
 const [arg, flag] = process.argv.slice(2);
 import { loadConfig } from "../config.js";
@@ -43,15 +44,24 @@ if (flag === "--dry") { console.log("試跑：不發布\n" + pkg.text + "\n---\n
 
 const posts = store.load("posts");
 if (posts.some((p) => p.promo === pkg.slug)) throw new Error(`${pkg.slug} 已經發過了`);
-const post_id = await threads.publishVideo(pkg.text, video, null, { topic: pkg.topic });
-await new Promise((r) => setTimeout(r, 3000));
-const reply_id = await threads.publishText(pkg.reply, post_id);
-const permalink = await threads.permalink(post_id);
-posts.push({
+const dup = await findPosted(threads, pkg.text);
+const post_id = dup ? dup.id : await threads.publishVideo(pkg.text, video, null, { topic: pkg.topic });
+if (dup) console.log(`↷ 帳號上已經有同一篇，不再發，只補紀錄：${dup.permalink}`);
+const rec = {
   sub_id: `promo-${pkg.slug}`, promo: pkg.slug, item_id: `promo-${pkg.slug}`, name: pkg.name, keyword: pkg.keyword || "帶貨片",
   price: pkg.price || 0, commission_rate: 0, expected_commission: 0, score: 0, short_link: pkg.link, text: pkg.text,
   reply: pkg.reply, topic: pkg.topic || null,
-  video: pkg.video_url, post_id, reply_id, permalink, posted_at: new Date().toISOString(), metrics: {}, orders: 0, commission: 0,
-});
+  video: pkg.video_url, post_id, reply_id: null, permalink: "", posted_at: dup?.timestamp || new Date().toISOString(), metrics: {}, orders: 0, commission: 0,
+};
+posts.push(rec); store.save("posts", posts);            // 主文一發出去就先存，後面留言失敗也不會重發主文
+if (dup) {
+  const same = (await threads.conversation(post_id)).find((r) => r.is_reply_owned_by_me && String(r.text || "").trim() === pkg.reply.trim());
+  if (same) rec.reply_id = same.id;
+}
+if (!rec.reply_id) {
+  await new Promise((r) => setTimeout(r, 3000));
+  rec.reply_id = await threads.publishText(pkg.reply, post_id);
+}
+rec.permalink = await threads.permalink(post_id);
 store.save("posts", posts);
-console.log(`✓ 已發布 ${permalink}`);
+console.log(`✓ 已發布 ${rec.permalink}`);

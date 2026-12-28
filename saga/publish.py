@@ -280,7 +280,18 @@ class Instagram:
             raise RuntimeError("；".join(errors + [f"影片傳送失敗：HTTP {up.status_code} {up.text[:200]}"]))
         return cid
 
+    def find(self, caption: str) -> str | None:
+        """帳號上最近 50 則裡，說明文字相同的那一則（上次發出去但沒收到回覆時，用來避免重發）。"""
+        r = requests.get(f"{self.G}/{self.uid}/media", params={"fields": "id,caption", "limit": 50, "access_token": self.token}, timeout=30)
+        if not r.ok:
+            raise RuntimeError(f"查不到帳號現有貼文，先不發：HTTP {r.status_code}")
+        want = "".join(caption.split())
+        return next((m["id"] for m in r.json().get("data", []) if "".join((m.get("caption") or "").split()) == want), None)
+
     def post(self, file: Path, caption: str, cover: str | None, video_url: str | None = None) -> str:
+        if hit := self.find(caption):
+            print("  ↷ 帳號上已經有這一集，不再發，只補紀錄", flush=True)
+            return hit
         cid = self._container(file, caption, cover, video_url)
         for _ in range(60):  # Instagram 轉檔，最多等 10 分鐘
             time.sleep(10)
@@ -405,12 +416,13 @@ def publish(slug: str, eps: list[int], platforms: list[str], folder: Path, limit
                 if plat == "youtube":
                     title, desc = youtube_text(bible, ep, n)
                     vid = client.upload(file, title, desc, _tags(bible))
+                    done[str(n)] = vid
+                    _save(slug, state)          # 一上傳完就先記：縮圖或播放清單失敗，重跑也不會再傳一次
                     # 劇的統一封面（series/<slug>/poster/thumb.jpg）優先，沒有才用該集截圖
                     thumb = paths.series_dir(slug) / "poster" / "thumb.jpg"
                     client.thumbnail(vid, thumb if thumb.exists() else folder / f"{slug}-ep{n:02d}.jpg")
                     if playlist:
                         client.add(playlist, vid, n - 1)
-                    done[str(n)] = vid
                     if not rep["ok"]:
                         rep["privacy"] = client.privacy(vid)
                 else:

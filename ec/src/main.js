@@ -91,15 +91,12 @@ export async function post(cfg, modes, source, threads) {
       continue;
     }
     try {
-      let post_id, reply_id = null;
-      if (cfg.posting.link_in_reply) {
-        post_id = await threads.publishText(text, null, { topic });
-        reply_id = await publishReply(threads, reply, post_id, meme, base);
-      } else post_id = await threads.publishText(`${text}\n${link}`, null, { topic });
-      posts.push({
-        ...base, post_id, reply_id, permalink: await threads.permalink(post_id),
-        posted_at: iso(), metrics: {}, orders: 0, commission: 0,
-      });
+      const post_id = await threads.publishText(cfg.posting.link_in_reply ? text : `${text}\n${link}`, null, { topic });
+      const rec = { ...base, post_id, reply_id: null, permalink: "", posted_at: iso(), metrics: {}, orders: 0, commission: 0 };
+      posts.push(rec); store.save("posts", posts);      // 主文一發出去就先存，留言失敗也不會再發一次
+      if (cfg.posting.link_in_reply) rec.reply_id = await publishReply(threads, reply, post_id, meme, rec);
+      rec.permalink = await threads.permalink(post_id);
+      store.save("posts", posts);
       console.log(`[post] ✓ ${p.name}`);
       await sleep(20_000); // 連發間隔，降低被判定洗版的風險
     } catch (e) {

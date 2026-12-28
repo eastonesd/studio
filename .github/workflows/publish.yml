@@ -48,6 +48,8 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 排隊中的執行也要拿最新上架紀錄，不然同一集會上兩次
       - name: 解析指令
         id: args
         env:
