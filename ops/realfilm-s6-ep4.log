@@ -1,10 +1,32 @@
-▶ LTX 生成 1 鏡（最多 4 張顯卡同時）
-   模型檔就緒（4 秒）
-   ✓ s07：顯卡 219 秒，約 0.19 美元
-   驗收 s07：不通過｜後半段人物低頭閉眼、表情痛苦後轉為苦笑，不再凝視畫外的陳，情緒與動作明顯不符；背景人物消失、場景跳變，臉上也沒有暖金色光漸亮。
-   模型檔就緒（5 秒）
-   ✓ s07：顯卡 220 秒，約 0.19 美元
-   驗收 s07：通過｜臉部一致，緩慢推近，視線最終定在畫外，暖金色光逐漸升起，無字幕或肢體錯誤。
-▶ LTX 完成 1／1 鏡，顯卡約 0.38 美元
+▶ 使用人工剪輯表
+   畫面完成；各聲軌音量 {'vo': -21.3, 'mus': -12.8, 'fx': -17.2, 'amb': -34.6}
+   HyperFrames 檢查：    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "c435bf9e-5366-43f1-a060-aab289c87312",
+    "revision": null,
+    "report": "/home/runner/work/studio/studio/build/rf/s6/cut04/hf/.hyperframes/artifacts/checks/c435bf9e-5366-43f1-a060-aab289c87312.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.10.39",
+    "updateAvailable": false
+  }
+}
+
+   195.5 MB · 1m 7.7s video · rendered in 2m 24.9s
 ▶ 記帳：ep02 7.03（claude 2.98、圖片 1.70、配音 0.24、顯卡 2.11）；ep03 8.98（claude 4.90、圖片 1.19、配音 0.03、顯卡 2.86）；ep04 7.83（claude 2.85、圖片 1.69、配音 0.05、顯卡 3.24）；合計約 23.84 美元
-▶ 本集累計可靈扣點：0；耗時 8.4 分
+▶ 本集累計可靈扣點：0；耗時 6.6 分
