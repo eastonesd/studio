@@ -205,16 +205,16 @@ def make(st, slug, ep, script, lang, out: Path, h, redo=()):
         e = read_json(st.get(name))
         if fix(e, M): e = None
     if not e:
-        h.log("▶ 自動剪輯師看素材、排剪輯表…"); e = plan(M, script, h.claude, h.img_block, work, lang, h.log)
+        h.log("▶ 自動剪輯師看素材、排剪輯表…"); e = plan(M, script, h.claude_lite, h.img_block, work, lang, h.log)
         (st.dir / name).write_text(json.dumps(e, ensure_ascii=False)); st.put(st.dir / name)
     segs = [dict(s, src=s.get("key", s["src"])) for s in e["segs"]]
     cut, mix = work / "cut.mp4", work / "mix.wav"
     render.render(segs, M["src"], str(cut))
     for k in range(0 if pin.exists() else 3):   # 成片目檢：看到亂碼就退回剪輯師重排
-        w = eyeball(segs, cut, h.claude, h.img_block, work, h.log); h.log(f"   成片目檢第 {k+1} 次：" + ("乾淨" if not w else "；".join(f"{i} {x}" for i, x in w.items())[:700]))
+        w = eyeball(segs, cut, h.claude_lite, h.img_block, work, h.log); h.log(f"   成片目檢第 {k+1} 次：" + ("乾淨" if not w else "；".join(f"{i} {x}" for i, x in w.items())[:700]))
         if not w or k == 2: break
         clean = {**e, "segs": [{a: b for a, b in s.items() if a != "key"} for s in e["segs"]]}
-        e = plan(M, script, h.claude, h.img_block, work, lang, h.log, "Your previous list:\n" + json.dumps(clean, ensure_ascii=False) + "\n\nThe rendered cut was checked. Fix only these segments (other crop, other moment, other take) and return the full JSON:\n- " + "\n- ".join(f"{i}: {x}" for i, x in w.items()))
+        e = plan(M, script, h.claude_lite, h.img_block, work, lang, h.log, "Your previous list:\n" + json.dumps(clean, ensure_ascii=False) + "\n\nThe rendered cut was checked. Fix only these segments (other crop, other moment, other take) and return the full JSON:\n- " + "\n- ".join(f"{i}: {x}" for i, x in w.items()))
         (st.dir / name).write_text(json.dumps(e, ensure_ascii=False)); st.put(st.dir / name)
         segs = [dict(s, src=s.get("key", s["src"])) for s in e["segs"]]; render.render(segs, M["src"], str(cut))
     h.log("   畫面完成；各聲軌音量", sound.mixdown(e, M["wav"], mix))

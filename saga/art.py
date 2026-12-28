@@ -44,9 +44,9 @@ Return JSON only (no double quotes inside strings): {"size_seen": "...", "angle_
 Fail it if ANY: the framing is off by two or more steps of the scale (e.g. medium instead of close-up is one step: allowed; wide instead of close-up: fail); a top-down or low-angle shot is drawn from eye level; a touch or an object is with the wrong person; a wrong number of important objects or people; a named character's face, hair or clothes clearly differ from the photo; deformed hands or bodies; it looks painted or CGI; readable text or a watermark; the key action or expression is missing. Small deviations in furniture or light pass."""
 
 
-def _json(h, content, tokens=8000):
+def _json(h, content, tokens=8000, ask=None):
     for k in range(3):
-        try: return h._extract_json(h.claude(content, "Return JSON only.", max_tokens=tokens))
+        try: return h._extract_json((ask or h.claude)(content, "Return JSON only.", max_tokens=tokens))
         except Exception as x: h.log(f"   美術組回覆讀不懂（{type(x).__name__}），再問一次")
     raise RuntimeError("美術組三次都沒有給出可用的回覆")
 
@@ -116,7 +116,7 @@ def frames(st, slug, ep, script, cast, redo, h):
             c = []
             for x in who: c += [{"type": "text", "text": f"Photo of {nm(x)}:"}, h.img_block(cast[x], 512)]
             c += [{"type": "text", "text": "Candidate frame:"}, h.img_block(out, 1280), {"type": "text", "text": QC % (a.get("size"), a.get("angle"), s["frame"], a.get("contacts") or "none", a.get("count") or "none")}]
-            try: q = _json(h, c, 2500)
+            try: q = _json(h, c, 2500, h.claude_lite)
             except RuntimeError: q = {"pass": False, "faults": ["驗收沒有結論"], "fix": ""}
             f = [str(x) for x in q.get("faults", [])]; h.log(f"▶ 首幀 {i}（第 {k + 1} 次）：{'通過' if q.get('pass') else '不通過'}｜{'；'.join(f)[:260]}"); rep.setdefault(i, []).append(("✓ " if q.get("pass") else "✗ ") + "；".join(f))
             if best is None or q.get("pass") or len(f) < best[0]: best = (len(f), out)

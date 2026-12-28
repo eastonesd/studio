@@ -85,7 +85,7 @@ jobs:
           if [ "${{ github.event_name }}" = "push" ]; then
             python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json; j = json.load(open("ops/realfilm.json"))
-          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","ltx"),("usd","4"),("voice","gemini"),("cast","gemini"),("batch",""),("cap","")]:
+          for k, d in [("slug","s1"),("ep","1"),("stage","all"),("redo",""),("secs","60"),("lang","en"),("engine","ltx"),("usd","4"),("voice","gemini"),("cast","gemini"),("batch",""),("cap",""),("lite","")]:
               print(f"{k}={j.get(k, d)}")
           PY
           elif [ "${{ github.event_name }}" = "issue_comment" ]; then
@@ -111,6 +111,7 @@ jobs:
           RF_CAST: ${{ steps.p.outputs.cast }}
           RF_BATCH: ${{ steps.p.outputs.batch }}
           RF_CAP: ${{ steps.p.outputs.cap }}
+          RF_LITE_MODEL: ${{ steps.p.outputs.lite }}
           RF_SKIP_DONE: ${{ steps.p.outputs.skip_done }}
         run: |
           # ep 可寫多集："2,3,4"，依序做；每集各有一份日誌

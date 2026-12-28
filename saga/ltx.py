@@ -135,7 +135,7 @@ def stage(st, ep: int, script: dict, redo: set, h) -> dict:
             q = None
             for _ in range(3):   # 驗收一定要有結論，讀不懂就再問
                 try:
-                    q = h._extract_json(h.claude([{"type": "text", "text": QC_TASK % (s["motion"], json.dumps([x["ln"]["text"] for x in talk(s)], ensure_ascii=False) or "none") + "\nInside the JSON strings use no double quotes."}, h.img_block(j, 1500)], max_tokens=1500)); q["ok"]; break
+                    q = h._extract_json(h.claude_lite([{"type": "text", "text": QC_TASK % (s["motion"], json.dumps([x["ln"]["text"] for x in talk(s)], ensure_ascii=False) or "none") + "\nInside the JSON strings use no double quotes."}, h.img_block(j, 1500)], max_tokens=1500)); q["ok"]; break
                 except Exception as x: h.log(f"   驗收 {i} 讀不懂（{type(x).__name__}），再問一次"); q = None
             q = q or {"ok": False, "why": "驗收三次都沒有結論", "fix": ""}
             h.log(f"   驗收 {i}：{'通過' if q['ok'] else '不通過'}｜{q.get('why', '')}")

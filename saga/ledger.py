@@ -38,7 +38,7 @@ def add(kind, usd):
 
 
 def claude(model, u):
-    a, b = next((v for k, v in CLAUDE.items() if k in model), CLAUDE["opus"]); add("claude", ((u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0)) * a + u.get("output_tokens", 0) * b) / 1e6)
+    a, b = next((v for k, v in CLAUDE.items() if k in model), CLAUDE["opus"]); add("claude" if "opus" in model else "claude省錢款", ((u.get("input_tokens", 0) + u.get("cache_creation_input_tokens", 0)) * a + u.get("output_tokens", 0) * b) / 1e6)
 
 
 def gemini(model, u):
