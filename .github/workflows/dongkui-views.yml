@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       check:
-        description: "只抓最新一篇印出來、不存（1＝是）"
+        description: "只抓最新一篇印出來、不存（1＝是；2＝抓最新一篇並存）"
         default: "0"
 
 concurrency: dongkui-views
