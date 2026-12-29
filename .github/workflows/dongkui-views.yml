@@ -1,0 +1,35 @@
+name: dongkui-views
+
+# dongkui.c 貼文觀看數，發文後 26 小時內每小時記一次（115/12/29 發文時間測試：07:00 對 12:00）。
+# 由 Supabase 排程經 gh-dispatch 觸發；只讀不發文，數字存 Supabase，不寫回 repo。
+on:
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "只抓最新一篇印出來、不存（1＝是）"
+        default: "0"
+
+concurrency: dongkui-views
+
+defaults:
+  run:
+    working-directory: ec
+
+jobs:
+  views:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci || npm install
+      - name: Record views
+        env:
+          DONGKUI_THREADS_TOKEN: ${{ secrets.DONGKUI_THREADS_TOKEN }}
+          CHECK_ONLY: ${{ github.event.inputs.check }}
+        run: node src/tools/dongkui-views.js

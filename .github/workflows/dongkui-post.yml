@@ -1,6 +1,7 @@
 name: dongkui-post
 
 # dongkui.c 排程發文：每天早上 07:00 檢查一次，週三、週日有貼文就發（主人 115/12/26 改早上 7 點）。GitHub 排程可能晚幾分鐘。
+# 115/12/29 測試：116/1/6、1/10 兩篇改 12:00 發，由 Supabase 排程 dongkui-post-noon 觸發。
 # 貼文內容在 content/dongkui/queue.json；發過的記在 posted.json。
 on:
   schedule:
