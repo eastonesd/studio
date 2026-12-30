@@ -24,7 +24,13 @@ const cfg = {
   get token() { return SIGNED ? "signed-in" : ""; },
 };
 const CFGA = window.JARVIS_CONFIG || {};
-const SB = window.supabase && CFGA.supabaseUrl ? window.supabase.createClient(CFGA.supabaseUrl, CFGA.supabaseKey) : null;
+const SB = window.supabase && CFGA.supabaseUrl ? window.supabase.createClient(CFGA.supabaseUrl, CFGA.supabaseKey, { auth: { experimental: { passkey: true } } }) : null;
+// 115/12/30：手機先 Face ID，失敗才密碼＋驗證碼；離開 15 分鐘要重新驗證（和亞瑟、助理台同一套）
+const LOGIN = SB && window.AuroraLogin ? AuroraLogin.auth(SB, async (u) => {
+  if (u.id === CFGA.ownerId) return { ok: true };
+  const { data, error } = await SB.from("staff_assistants").select("principal").eq("assistant", u.id).maybeSingle();
+  return data && data.principal === CFGA.ownerId ? { ok: true } : error ? "沒有連上線，請再試一次。" : "這個帳號沒有工坊權限。";
+}, { relock: 15, open: (done, sub) => accountLogin(done, sub) }) : null;
 let SIGNED = false;
 store.del("token");   // 舊的 GitHub 金鑰不再需要，從這台裝置清掉
 
@@ -766,18 +772,13 @@ async function renderPromo() {
 }
 
 // 115/12/18：用亞瑟帳號登入（極光登入，和亞瑟、東石交易一樣）；GitHub 金鑰內建在伺服器
-function accountLogin() {
-  if (!SB || !window.AuroraLogin) return;
-  AuroraLogin.open({ mark: "工", brand: "東石工坊", title: "歡迎回來", sub: "請用 A.R.T.H.U.R. 的帳號登入。", hello: "歡迎回來",
-    check: async (email, password) => {
-      const { error } = await SB.auth.signInWithPassword({ email, password });
-      if (error) return "身分不符，請再確認一次。";
-      SIGNED = true;
-      try { await gh("/repos/{repo}"); return true; }
-      catch (err) { await SB.auth.signOut({ scope: "local" }); SIGNED = false; return err.status === 403 ? "這個帳號沒有工坊權限。" : (err.message || "連不上伺服器，請再試一次。"); }
-    },
-    onDone: () => { location.hash = "#/home"; route(); refreshFactory(); } });
+function accountLogin(done, sub) {
+  if (!LOGIN) return;
+  AuroraLogin.open({ mark: "工", brand: "東石工坊", title: "歡迎回來", sub: typeof sub === "string" ? sub : "請用 A.R.T.H.U.R. 的帳號登入。", hello: "歡迎回來",
+    check: LOGIN.check, face: LOGIN.face, ready: LOGIN.ready,
+    onDone: () => { if (typeof done === "function") return done(); SIGNED = true; keepLock(); location.hash = "#/home"; route(); refreshFactory(); } });
 }
+async function keepLock() { const { data: { session } } = await SB.auth.getSession(); if (session) LOGIN.watch(session.user.id, accountLogin, () => refreshFactory()); }
 
 function renderSettings() {
   const first = !SIGNED;
@@ -801,7 +802,7 @@ function renderSettings() {
       b.onclick = async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; b.hidden = true; };
     }
   }
-  $("#signin")?.addEventListener("click", accountLogin);
+  $("#signin")?.addEventListener("click", () => accountLogin());
   $("#logout")?.addEventListener("click", async () => { await SB?.auth.signOut({ scope: "local" }); SIGNED = false; toast("已登出"); route(); });
 }
 
@@ -809,7 +810,7 @@ function renderSettings() {
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 setInterval(() => { if (!document.hidden) refreshFactory(); }, 60000);
 (async () => {
-  try { const { data: { session } } = SB ? await SB.auth.getSession() : { data: { session: null } }; SIGNED = !!session; } catch { SIGNED = false; }
+  try { if (LOGIN) await LOGIN.resume(); const { data: { session } } = SB ? await SB.auth.getSession() : { data: { session: null } }; SIGNED = !!session; if (SIGNED && LOGIN) keepLock(); } catch { SIGNED = false; }
   route(); refreshFactory();
 })();
 if (window.EastonePTR) EastonePTR({ onRefresh: () => Promise.all([refreshFactory(), route()]) });   // 手機版下拉更新（115/12/12）
