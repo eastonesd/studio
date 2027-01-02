@@ -1,13 +1,42 @@
 {
-  "slug": "s1",
-  "playlist": "Iron Cell Revenge: Blood for Blood (English)",
-  "tags": ["short drama", "revenge drama", "drama series", "mini drama", "Iron Cell Revenge", "comeback", "billionaire", "betrayal", "SAGA"],
+  "slug": "s6",
+  "lang": "zh",
+  "playlist": "《重生之股神小巴》寫實版",
+  "tags": [
+    "短劇",
+    "重生",
+    "逆襲",
+    "股市",
+    "爽劇",
+    "AI短劇",
+    "重生之股神小巴",
+    "SAGA故事放映室"
+  ],
   "episodes": [
-    {"ep": 1,
-     "title": "Iron Cell Revenge EP01 | Framed, Jailed, and Back for Blood #shortdrama",
-     "desc": "Framed by his own brother and locked away for five years, Chen Feng walks out of prison with an empire waiting at the gate — and a list of everyone who betrayed him.\n\nEP01 of Iron Cell Revenge: Blood for Blood. Next episode on the channel.\n\n#shortdrama #revenge #drama #minidrama #IronCellRevenge\n\nAI-generated drama by SAGA | Story Room."},
-    {"ep": 2,
-     "title": "Iron Cell Revenge EP02 | She Called Him a Beggar. Big Mistake. #shortdrama",
-     "desc": "Zhao Meiling throws the 'beggar' out of her engagement party — not knowing who he is now. Ten seconds later, her guards are on the floor and her secrets are in his hands.\n\nEP02 of Iron Cell Revenge: Blood for Blood. Watch EP01 first in the playlist.\n\n#shortdrama #revenge #drama #minidrama #IronCellRevenge\n\nAI-generated drama by SAGA | Story Room."}
+    {
+      "ep": 1,
+      "title": "《重生之股神小巴》EP01｜餓死重生，股神系統降臨 #短劇",
+      "desc": "全部爆倉，帳戶歸零。散戶陸羽倒在滿地泡麵碗之間，再睜開眼，竟回到五年前被逼債的那一天。\n\n《重生之股神小巴》寫實版，下一集請看播放清單。\n\n劇情純屬虛構，不構成任何投資建議。\n影像與配音皆為 AI 生成內容。\n\n#短劇 #重生 #逆襲 #股市 #AI短劇"
+    },
+    {
+      "ep": 2,
+      "title": "《重生之股神小巴》EP02｜反向操作，狂買被套垃圾股 #短劇",
+      "desc": "「三千塊夠幹嘛？」全網都在割肉逃命，陸羽卻把身上僅剩的三千元，全押在一檔沒人要的爛股上。\n\n《重生之股神小巴》寫實版，下一集請看播放清單。\n\n劇情純屬虛構，不構成任何投資建議。\n影像與配音皆為 AI 生成內容。\n\n#短劇 #重生 #逆襲 #股市 #AI短劇"
+    },
+    {
+      "ep": 3,
+      "title": "《重生之股神小巴》EP03｜首戰打臉，地天板暴賺十倍 #短劇",
+      "desc": "張偉借錢追的妖股一字跌停，陸羽手上的冷門股卻從地板拉到天花板。第一巴掌，打得又響又脆。\n\n《重生之股神小巴》寫實版，下一集請看播放清單。\n\n劇情純屬虛構，不構成任何投資建議。\n影像與配音皆為 AI 生成內容。\n\n#短劇 #重生 #逆襲 #股市 #AI短劇"
+    },
+    {
+      "ep": 4,
+      "title": "《重生之股神小巴》EP04｜莊家陳天豪，視人命如草芥 #短劇",
+      "desc": "資本大鱷陳天豪現身，把輸光的散戶踩在腳下。陸羽站在人群裡，看見了他頭上的泡沫倒數。\n\n《重生之股神小巴》寫實版，下一集請看播放清單。\n\n劇情純屬虛構，不構成任何投資建議。\n影像與配音皆為 AI 生成內容。\n\n#短劇 #重生 #逆襲 #股市 #AI短劇"
+    },
+    {
+      "ep": 5,
+      "title": "《重生之股神小巴》EP05｜狂妄對賭，拿前途當籌碼 #短劇",
+      "desc": "「一隻臭蟑螂，也敢對我的股票指手畫腳？」陸羽被掐著衣領，平靜開口：三天，賭不賭？\n\n《重生之股神小巴》寫實版，下一集請看播放清單。\n\n劇情純屬虛構，不構成任何投資建議。\n影像與配音皆為 AI 生成內容。\n\n#短劇 #重生 #逆襲 #股市 #AI短劇"
+    }
   ]
 }
