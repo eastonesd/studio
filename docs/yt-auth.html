@@ -25,7 +25,7 @@
   <div id="start">
     <p>讓東石影音重新取得 SAGA 頻道的上架與數據權限。整個過程約 1 分鐘：</p>
     <ol>
-      <li>按下面的按鈕，選 <b>SAGA 頻道</b>的 Google 帳號。</li>
+      <li>按下面的按鈕，選 <b>eastone.sd@gmail.com</b>（頻道 @eastone.studio），不要選私人帳號。</li>
       <li>如果出現「Google 尚未驗證這個應用程式」，按「進階」→「前往（不安全）」。這是自家的應用程式，可以放心。</li>
       <li>權限全部勾選，按「繼續／允許」。</li>
       <li>回到這頁看到「完成」就好了，Discord 也會通知。</li>
@@ -65,7 +65,10 @@
       if (!sess) { say("請先在這台裝置登入東石工坊，再回到這頁按一次「重新授權」。"); return; }
       const r = await fetch(FN, { method: "POST", headers: { Authorization: "Bearer " + sess.access_token, "Content-Type": "application/json" }, body: "{}" });
       const j = await r.json().catch(() => ({}));
-      if (j.url) { location.href = j.url; return; }
+      if (j.url) {   // 每次都讓人挑帳號，免得 Google 直接沿用已登入的私人帳號
+        const u = new URL(j.url); u.searchParams.set("prompt", "select_account consent");
+        location.href = u.href; return;
+      }
       say(j.error || "無法開始授權，請稍後再試。");
     } catch { say("連線失敗，請檢查網路後再試一次。"); }
     finally { busy = false; goBtn.textContent = "重新授權"; }

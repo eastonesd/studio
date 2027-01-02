@@ -104,8 +104,35 @@ def exchange_code() -> str:
     ch = items[0]
     lock = ROOT / ".yt" / "channel.json"
     want_id = json.loads(lock.read_text("utf-8")).get("id") if lock.exists() else None
-    if (want_id and ch["id"] != want_id) or (not want_id and CHANNEL_MARK not in ch["snippet"]["title"]):
+    # 換頻道（主人 116/01/02）：.yt/next.json 寫好要換去的頻道代號，那個頻道授權成功才把鎖換過去，在那之前舊頻道照常用
+    nxt = ROOT / ".yt" / "next.json"
+    want_next = json.loads(nxt.read_text("utf-8")).get("handle", "").lower() if nxt.exists() else ""
+    moving = bool(want_next) and ch["id"] != want_id and ch["snippet"].get("customUrl", "").lower() == want_next
+    if moving:
+        pass
+    elif want_next and ch["id"] == want_id:
+        raise RuntimeError(f"這次選到的還是舊頻道「{ch['snippet']['title']}」，請重按一次並改選 {want_next} 的帳號（舊授權沒有變動）")
+    elif (want_id and ch["id"] != want_id) or (not want_id and CHANNEL_MARK not in ch["snippet"]["title"]):
         raise RuntimeError(f"授權的頻道是「{ch['snippet']['title']}」，不是 SAGA 頻道，已拒絕")
     TOKEN_FILE.write_text(json.dumps(seal(j["refresh_token"])) + "\n", "utf-8")
     lock.write_text(json.dumps({"id": ch["id"], "title": ch["snippet"]["title"]}, ensure_ascii=False) + "\n", "utf-8")
+    if moving:
+        nxt.unlink()
     return ch["snippet"]["title"]
+
+
+FIRST_CHANNEL = "UC7tFdgfD3xnKsYqMIWj2ZcQ"     # 116/01/02 以前的紀錄沒寫頻道，都是在這個舊頻道
+
+
+def channel_id() -> str:
+    """目前鎖定的頻道 ID"""
+    lock = ROOT / ".yt" / "channel.json"
+    return json.loads(lock.read_text("utf-8"))["id"] if lock.exists() else FIRST_CHANNEL
+
+
+def check_series(state: dict) -> None:
+    """同一部劇只上在同一個頻道：已經在別的頻道上過的劇先停下，不讓它從中間的集數開始出現在新頻道。"""
+    now = channel_id()
+    if state.get("youtube") and state.get("youtube_channel", FIRST_CHANNEL) != now:
+        raise RuntimeError(f"這部劇前 {len(state['youtube'])} 集在舊頻道，沒有上傳。要在新頻道從第 1 集重上，請先跟亞瑟說")
+    state["youtube_channel"] = now

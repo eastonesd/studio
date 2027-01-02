@@ -387,6 +387,9 @@ def publish(slug: str, eps: list[int], platforms: list[str], folder: Path, limit
         if not todo and not (plat == "youtube" and state.get("youtube_playlist")):
             continue
         try:
+            if plat == "youtube":
+                from .ytauth import check_series
+                check_series(state)
             client = YouTube() if plat == "youtube" else Instagram()
         except (KeyError, RuntimeError) as e:
             rep["note"] = f"沒上傳：{'缺少金鑰 ' + str(e) if isinstance(e, KeyError) else e}"

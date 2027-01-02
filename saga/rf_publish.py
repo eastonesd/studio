@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from .publish import YouTube
+from .ytauth import check_series
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -17,6 +18,7 @@ def main() -> int:
     slug = job["slug"]
     state_p = ROOT / "series" / slug / "en" / "published.json"
     state = json.loads(state_p.read_text()) if state_p.exists() else {"youtube": {}}
+    check_series(state)
     yt = YouTube()
     pl = state.get("playlist") or yt.playlist(job["playlist"])
     if pl:
