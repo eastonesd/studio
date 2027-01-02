@@ -25,12 +25,12 @@ const cfg = {
 };
 const CFGA = window.JARVIS_CONFIG || {};
 const SB = window.supabase && CFGA.supabaseUrl ? window.supabase.createClient(CFGA.supabaseUrl, CFGA.supabaseKey, { auth: { experimental: { passkey: true } } }) : null;
-// 115/12/30：手機先 Face ID，失敗才密碼＋驗證碼；離開 15 分鐘要重新驗證（和亞瑟、助理台同一套）
+// 115/12/30：密碼＋驗證碼；116/1/3 起綁定一次就一直登入（和亞瑟、助理台同一套）
 const LOGIN = SB && window.AuroraLogin ? AuroraLogin.auth(SB, async (u) => {
   if (u.id === CFGA.ownerId) return { ok: true };
   const { data, error } = await SB.from("staff_assistants").select("principal").eq("assistant", u.id).maybeSingle();
   return data && data.principal === CFGA.ownerId ? { ok: true } : error ? "沒有連上線，請再試一次。" : "這個帳號沒有工坊權限。";
-}, { relock: 15, open: (done, sub) => accountLogin(done, sub) }) : null;
+}, { open: (done, sub) => accountLogin(done, sub) }) : null;
 let SIGNED = false;
 store.del("token");   // 舊的 GitHub 金鑰不再需要，從這台裝置清掉
 

@@ -76,7 +76,7 @@
     busy = true; msg.hidden = true; goBtn.textContent = "準備中…";
     try {
       const sess = SB ? (await SB.auth.getSession()).data.session : null;
-      if (!sess) { say("這台裝置還沒登入工坊，或離開超過 15 分鐘已經鎖上。"); const a = document.createElement("a"); a.href = "./"; a.textContent = "去登入，再回這頁按一次"; msg.append(a); return; }
+      if (!sess) { say("這台裝置還沒登入工坊。"); const a = document.createElement("a"); a.href = "./"; a.textContent = "去登入，再回這頁按一次"; msg.append(a); return; }
       const r = await fetch(FN, { method: "POST", headers: { Authorization: "Bearer " + sess.access_token, "Content-Type": "application/json" }, body: "{}" });
       const j = await r.json().catch(() => ({}));
       if (j.url) {   // 每次都讓人挑帳號，免得 Google 直接沿用已登入的私人帳號
