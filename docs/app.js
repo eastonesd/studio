@@ -614,12 +614,13 @@ async function renderHome() {
       <div class="mini"><small>下一個排程</small><b id="nextSch">—</b></div></div>
     </div></div>`;
   const card = $(".line-card.saga");
-  renderEcCard().catch(() => { $("#ecCard").innerHTML = `<div class="hd"><b>分潤線</b><small>EC</small></div><p class="note">暫時讀不到東石電商的資料。</p>`; setTodo([]); });
+  renderEcCard().catch(() => { if (!$("#ecCard")) return; $("#ecCard").innerHTML = `<div class="hd"><b>分潤線</b><small>EC</small></div><p class="note">暫時讀不到東石電商的資料。</p>`; setTodo([]); });
   const [issues, money, sched] = await Promise.all([
     gh("/repos/{repo}/issues?labels=%E6%96%B0%E5%8A%87&state=open&per_page=10").then((a) => a.filter((i) => !i.pull_request)).catch(() => []),
     getJSON("stats/monetization.json").catch(() => null),
     getJSON("schedule/publish.json").catch(() => []),
   ]);
+  if (!card.isConnected) return;   // 資料還沒到人就切到別頁了，不必再填（116/01/02 紅框的原因）
   const yt = money?.raw?.youtube;
   if (yt) $("#ytViews").textContent = `${Number(yt.views_total || 0).toLocaleString("zh-TW")} 次`;
   const next = (sched || []).filter((x) => !x.done && new Date(x.at) > new Date()).sort((a, b) => new Date(a.at) - new Date(b.at))[0];
@@ -665,6 +666,7 @@ function setTodo(items) {
 async function renderEcCard() {
   const [meta, posts, patrol, engage, drafts] = await Promise.all([ecGet("meta.json"), ecGet("posts.json").catch(() => []),
     ecGet("patrol.json").catch(() => null), ecGet("engage.json").catch(() => null), ecGet("drafts.json").catch(() => [])]);
+  if (!$("#ecCard")) return;   // 已經切到別頁
   const last = (posts || []).map((x) => x.posted_at).filter(Boolean).sort().pop();
   const idle = !last || Date.now() - new Date(last) > 7 * 864e5;
   const recent = [...(posts || [])].sort((a, b) => String(b.posted_at).localeCompare(String(a.posted_at))).slice(0, 6);

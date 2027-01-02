@@ -2,39 +2,53 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+  // 正式網址是 studio.eastone.tw；登入只存在那裡，從舊網址進來的一律轉過去
+  if (location.hostname === "eastonesd.github.io") location.replace("https://studio.eastone.tw/yt-auth" + location.search);
+  window.THEME_NATIVE = true;
+</script>
+<script src="https://arthur.eastone.tw/theme.js?v=11"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>YouTube 重新授權</title>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#001227; --card:#0b2140; --ink:#eef2f8; --dim:#9fb0c8; --gold:#e8c063; }
-  body { margin:0; min-height:100vh; background:var(--bg); color:var(--ink);
-         font:16px/1.7 "Noto Sans TC", system-ui, sans-serif; display:grid; place-items:center; }
-  main { width:min(560px, calc(100% - 32px)); background:var(--card); border-radius:14px; padding:28px; }
-  h1 { margin:0 0 6px; font-size:22px; color:var(--gold); }
-  p, li { color:var(--dim); }
-  ol { padding-left:20px; }
-  a.btn { display:block; margin-top:18px; padding:13px; border-radius:8px; background:var(--gold);
-          color:#1a1300; font-weight:700; text-align:center; text-decoration:none; }
-  a.btn:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
-  .ok { color:#8fe3a8; } .err { color:#ff9b8f; }
+  :root { --bg:#1a1a1a; --ink:#dddddd; --dim:#a3a3a3; --gold:#d0b172; --on:#1a1a1a; --line:#3a3a3a; --err:#ff8f86; }
+  :root[data-theme="light"] { --bg:#f8f4ea; --ink:#1f1b14; --dim:#655c4b; --gold:#8a6a2a; --on:#fffdf8; --line:#d9cdb2; --err:#b3261e; }
+  * { box-sizing:border-box; touch-action:pan-x pan-y; }
+  body { margin:0; min-height:100dvh; background:var(--bg); color:var(--ink);
+         font:17px/1.8 "LXGW WenKai TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
+  main { max-width:600px; margin:0 auto; padding:calc(env(safe-area-inset-top, 0px) + 56px) 24px 48px; }
+  h1 { margin:0 0 12px; font-size:28px; line-height:1.4; font-weight:700; }
+  p { margin:0 0 16px; color:var(--dim); }
+  ol { margin:24px 0; padding:0; list-style:none; counter-reset:n; border-top:1px solid var(--line); }
+  li { counter-increment:n; display:grid; grid-template-columns:32px 1fr; padding:14px 0; border-bottom:1px solid var(--line); }
+  li::before { content:counter(n); color:var(--gold); }
+  b { color:var(--gold); }
+  a { color:var(--gold); }
+  a.btn { display:block; padding:13px; background:var(--gold); color:var(--on); font-weight:700;
+          text-align:center; text-decoration:none; }
+  a:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+  #msg { margin-top:16px; } [hidden] { display:none !important; }
+  .ok { color:var(--ink); } .err { color:var(--err); }
 </style>
 </head>
 <body>
 <main>
-  <h1>YouTube 重新授權</h1>
+  <h1>把 YouTube 接到東石</h1>
   <div id="start">
-    <p>讓東石影音重新取得 SAGA 頻道的上架與數據權限。整個過程約 1 分鐘：</p>
+    <p>授權之後，工坊才能上架影片、讀取觀看數。約 1 分鐘。</p>
     <ol>
-      <li>按下面的按鈕，選 <b>eastone.sd@gmail.com</b>（頻道 @eastone.studio），不要選私人帳號。</li>
-      <li>如果出現「Google 尚未驗證這個應用程式」，按「進階」→「前往（不安全）」。這是自家的應用程式，可以放心。</li>
-      <li>權限全部勾選，按「繼續／允許」。</li>
-      <li>回到這頁看到「完成」就好了，Discord 也會通知。</li>
+      <li><span>按下面的按鈕，選 <b>eastone.sd@gmail.com</b>（頻道 @eastone.studio），不要選私人帳號。</span></li>
+      <li><span>如果出現「Google 尚未驗證這個應用程式」，按「進階」→「前往（不安全）」。這是自家的應用程式，可以放心。</span></li>
+      <li><span>權限全部勾選，按「繼續／允許」。</span></li>
+      <li><span>回到這頁看到「完成」就好了，Discord 也會通知。</span></li>
     </ol>
     <a class="btn" id="go" href="#" role="button">重新授權</a>
     <p class="err" id="msg" role="alert" hidden></p>
   </div>
   <div id="ok" hidden>
-    <p class="ok">✅ 已收到 Google 的授權，正在存檔。</p>
+    <p class="ok">已收到 Google 的授權，正在存檔。</p>
     <p>約 1 分鐘後 Discord 會通知結果。看到「重新授權完成」就代表恢復正常，這頁可以關掉了。</p>
   </div>
   <div id="cancel" hidden>
@@ -62,7 +76,7 @@
     busy = true; msg.hidden = true; goBtn.textContent = "準備中…";
     try {
       const sess = SB ? (await SB.auth.getSession()).data.session : null;
-      if (!sess) { say("請先在這台裝置登入東石工坊，再回到這頁按一次「重新授權」。"); return; }
+      if (!sess) { say("這台裝置還沒登入工坊，或離開超過 15 分鐘已經鎖上。"); const a = document.createElement("a"); a.href = "./"; a.textContent = "去登入，再回這頁按一次"; msg.append(a); return; }
       const r = await fetch(FN, { method: "POST", headers: { Authorization: "Bearer " + sess.access_token, "Content-Type": "application/json" }, body: "{}" });
       const j = await r.json().catch(() => ({}));
       if (j.url) {   // 每次都讓人挑帳號，免得 Google 直接沿用已登入的私人帳號

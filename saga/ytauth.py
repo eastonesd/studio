@@ -81,7 +81,7 @@ def access_token() -> str:
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
         "refresh_token": refresh_token(), "grant_type": "refresh_token"}, timeout=30)
     if not r.ok:
-        raise RuntimeError(f"YouTube 授權失敗（請打開 https://eastonesd.github.io/studio/yt-auth.html 重新授權）：{r.text[:200]}")
+        raise RuntimeError(f"YouTube 授權失敗（請打開 https://studio.eastone.tw/yt-auth 重新授權）：{r.text[:200]}")
     return r.json()["access_token"]
 
 
